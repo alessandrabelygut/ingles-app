@@ -1,0 +1,235 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "order": 5,
+  "title": "Na cidade: pedindo direções",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "There is / There are (present & past)",
+  "lessons": [
+    {
+      "id": "b1-05-l1",
+      "title": "O que tem por aqui?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-05-l1-v1",
+          "term": "Is there",
+          "sentence": "Is there a pharmacy near the hotel?",
+          "translationPt": "Tem / Existe"
+        },
+        {
+          "id": "b1-05-l1-v2",
+          "term": "There are",
+          "sentence": "There are two supermarkets on this street.",
+          "translationPt": "Tem / Existem (plural)"
+        },
+        {
+          "id": "b1-05-l1-v3",
+          "term": "around the corner",
+          "sentence": "There is a bakery around the corner.",
+          "translationPt": "virando a esquina"
+        },
+        {
+          "id": "b1-05-l1-v4",
+          "term": "opposite",
+          "sentence": "The bank is opposite the train station.",
+          "translationPt": "em frente a"
+        },
+        {
+          "id": "b1-05-l1-v5",
+          "term": "next to",
+          "sentence": "The bus stop is next to the post office.",
+          "translationPt": "ao lado de"
+        },
+        {
+          "id": "b1-05-l1-v6",
+          "term": "nearby",
+          "sentence": "Are there any good restaurants nearby?",
+          "translationPt": "por perto"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-05-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"___ two supermarkets on this street.\"",
+          "options": [
+            "There are",
+            "There is",
+            "It has"
+          ],
+          "answer": "There are",
+          "explanationPt": "Plural usa THERE ARE. Cuidado: \"it has\" não é usado para \"tem\" no sentido de existir."
+        },
+        {
+          "id": "b1-05-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a pergunta.",
+          "sentence": "___ there a pharmacy near the hotel?",
+          "answer": "Is",
+          "explanationPt": "Pergunta no singular: IS THERE...?"
+        },
+        {
+          "id": "b1-05-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The bank is opposite the station.",
+          "options": [
+            "The bank is opposite the station.",
+            "The bank is next to the station.",
+            "The bank is inside the station."
+          ],
+          "answer": "The bank is opposite the station.",
+          "explanationPt": "OPPOSITE = em frente (do outro lado). NEXT TO = ao lado."
+        },
+        {
+          "id": "b1-05-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Are there",
+            "any good restaurants",
+            "nearby?"
+          ],
+          "answer": "Are there any good restaurants nearby?",
+          "explanationPt": "Pergunta no plural: ARE THERE ANY + substantivo?"
+        },
+        {
+          "id": "b1-05-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "There is a bus stop near here.",
+          "target": "negative",
+          "answer": "There isn't a bus stop near here.",
+          "explanationPt": "Negativa: THERE ISN'T (singular) / THERE AREN'T (plural)."
+        },
+        {
+          "id": "b1-05-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "There is a bakery ___ the corner.",
+          "options": [
+            "around",
+            "in",
+            "on"
+          ],
+          "answer": "around",
+          "explanationPt": "AROUND THE CORNER = virando a esquina, bem perto."
+        }
+      ]
+    },
+    {
+      "id": "b1-05-l2",
+      "title": "Como chego lá?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-05-l2-v1",
+          "term": "go straight ahead",
+          "sentence": "Go straight ahead for two blocks.",
+          "translationPt": "siga em frente"
+        },
+        {
+          "id": "b1-05-l2-v2",
+          "term": "turn left",
+          "sentence": "Turn left at the traffic lights.",
+          "translationPt": "vire à esquerda"
+        },
+        {
+          "id": "b1-05-l2-v3",
+          "term": "traffic lights",
+          "sentence": "Stop at the traffic lights and cross the street.",
+          "translationPt": "semáforo"
+        },
+        {
+          "id": "b1-05-l2-v4",
+          "term": "There was",
+          "sentence": "There was a big queue at the ticket office.",
+          "translationPt": "Havia (singular)"
+        },
+        {
+          "id": "b1-05-l2-v5",
+          "term": "There were",
+          "sentence": "There were a lot of tourists at the cathedral.",
+          "translationPt": "Havia (plural)"
+        },
+        {
+          "id": "b1-05-l2-v6",
+          "term": "How far",
+          "sentence": "How far is the museum from here?",
+          "translationPt": "A que distância"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-05-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"___ a lot of tourists at the cathedral yesterday.\"",
+          "options": [
+            "There were",
+            "There was",
+            "There are"
+          ],
+          "answer": "There were",
+          "explanationPt": "Passado plural: THERE WERE. Singular: THERE WAS."
+        },
+        {
+          "id": "b1-05-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Turn ___ at the traffic lights. (esquerda)",
+          "answer": "left",
+          "explanationPt": "TURN LEFT = vire à esquerda; TURN RIGHT = vire à direita."
+        },
+        {
+          "id": "b1-05-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Go straight ahead for two blocks, then turn right.",
+          "options": [
+            "Siga reto dois quarteirões e vire à direita",
+            "Vire à direita agora e ande dois quarteirões",
+            "Volte dois quarteirões"
+          ],
+          "answer": "Siga reto dois quarteirões e vire à direita",
+          "explanationPt": "STRAIGHT AHEAD = em frente. THEN = depois."
+        },
+        {
+          "id": "b1-05-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "How far",
+            "is the museum",
+            "from here?"
+          ],
+          "answer": "How far is the museum from here?",
+          "explanationPt": "HOW FAR pergunta a distância."
+        },
+        {
+          "id": "b1-05-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "There was a queue at the ticket office.",
+          "target": "question",
+          "answer": "Was there a queue at the ticket office?",
+          "explanationPt": "Pergunta no passado: WAS THERE / WERE THERE...?"
+        },
+        {
+          "id": "b1-05-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The museum is two kilometres ___ here.",
+          "options": [
+            "from",
+            "of",
+            "to"
+          ],
+          "answer": "from",
+          "explanationPt": "Distância a partir de um ponto: FROM here."
+        }
+      ]
+    }
+  ]
+}

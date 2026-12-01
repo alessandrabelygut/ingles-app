@@ -1,0 +1,86 @@
+[
+  {
+    "id": "m-b1-restaurant",
+    "level": "B1",
+    "unitId": "b1-06",
+    "title": "Pedido no restaurante",
+    "contextPt": "Você está num restaurante em Munique com um colega. Peça a mesa, pergunte o que o garçom recomenda, peça água da torneira e, no final, peça a conta e pergunte se pode pagar com cartão.",
+    "vocabTargets": [
+      "I'd like",
+      "What would you recommend?",
+      "some",
+      "any",
+      "the bill",
+      "Can I pay by card?"
+    ],
+    "selfCheck": [
+      "Fiz pelo menos 2 pedidos educados (I'd like / Could I...).",
+      "Usei SOME ou ANY corretamente.",
+      "Pedi a conta.",
+      "Falei/escrevi pelo menos 4 frases."
+    ]
+  },
+  {
+    "id": "m-b1-directions",
+    "level": "B1",
+    "unitId": "b1-05",
+    "title": "Perdido na cidade",
+    "contextPt": "Você saiu do hotel e não acha a estação de trem. Pergunte a alguém na rua onde fica, quanto tempo leva a pé e se há uma farmácia no caminho. Depois repita as instruções para confirmar.",
+    "vocabTargets": [
+      "Is there...?",
+      "How far",
+      "turn left",
+      "go straight ahead",
+      "next to",
+      "opposite"
+    ],
+    "selfCheck": [
+      "Fiz pelo menos 2 perguntas.",
+      "Usei IS THERE / ARE THERE.",
+      "Repeti as direções com 2 expressões (turn, straight ahead...).",
+      "Agradeci no final."
+    ]
+  },
+  {
+    "id": "m-b1-week-plan",
+    "level": "B1",
+    "unitId": "b1-07",
+    "title": "Minha semana na Alemanha",
+    "contextPt": "Um colega alemão liga e pergunta como vai ser sua semana. Conte o que já está planejado (going to), o que ainda vai decidir e prometa enviar o roteiro.",
+    "vocabTargets": [
+      "I'm going to",
+      "I'll",
+      "itinerary",
+      "probably",
+      "day off"
+    ],
+    "selfCheck": [
+      "Usei BE GOING TO para pelo menos 2 planos.",
+      "Usei WILL para uma decisão ou promessa.",
+      "Mencionei dias ou horários.",
+      "Falei/escrevi por pelo menos 45 segundos ou 5 frases."
+    ]
+  },
+  {
+    "id": "m-b1-explain-equipment",
+    "level": "B1",
+    "unitId": "b1-13",
+    "title": "Apresente o equipamento",
+    "contextPt": "Um visitante estrangeiro chega ao setor. Mostre o autoclave e explique 3 partes dele usando \"which/that/who/where\", e diga quem opera e o que cada um faz.",
+    "vocabTargets": [
+      "which",
+      "that",
+      "who",
+      "where",
+      "control panel",
+      "door seal",
+      "probe"
+    ],
+    "selfCheck": [
+      "Usei pelo menos 3 orações relativas.",
+      "Expliquei a função de 3 partes.",
+      "Falei quem opera o equipamento.",
+      "Usei o Simple Present."
+    ]
+  }
+]

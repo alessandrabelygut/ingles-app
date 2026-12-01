@@ -1,0 +1,240 @@
+{
+  "id": "b1-12",
+  "level": "B1",
+  "order": 12,
+  "title": "Trabalho: reuniões e agenda",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Future Continuous + will for arrangements",
+  "lessons": [
+    {
+      "id": "b1-12-l1",
+      "title": "Nesta hora amanhã…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-12-l1-v1",
+          "term": "I'll be working",
+          "sentence": "I'll be working at the plant all day tomorrow.",
+          "translationPt": "estarei trabalhando"
+        },
+        {
+          "id": "b1-12-l1-v2",
+          "term": "schedule",
+          "sentence": "My schedule is very busy next week.",
+          "translationPt": "agenda / cronograma"
+        },
+        {
+          "id": "b1-12-l1-v3",
+          "term": "to attend",
+          "sentence": "I'll be attending the kick-off meeting on Monday.",
+          "translationPt": "participar de"
+        },
+        {
+          "id": "b1-12-l1-v4",
+          "term": "kick-off meeting",
+          "sentence": "The kick-off meeting starts at nine.",
+          "translationPt": "reunião de abertura"
+        },
+        {
+          "id": "b1-12-l1-v5",
+          "term": "time zone",
+          "sentence": "Remember, we'll be in a different time zone.",
+          "translationPt": "fuso horário"
+        },
+        {
+          "id": "b1-12-l1-v6",
+          "term": "available",
+          "sentence": "Will you be available on Tuesday afternoon?",
+          "translationPt": "disponível"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-12-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Ação em andamento num momento do futuro:",
+          "options": [
+            "This time tomorrow I'll be flying to Munich.",
+            "This time tomorrow I'll fly to Munich now.",
+            "This time tomorrow I flying to Munich."
+          ],
+          "answer": "This time tomorrow I'll be flying to Munich.",
+          "explanationPt": "Future Continuous: WILL BE + verbo-ing."
+        },
+        {
+          "id": "b1-12-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I'll be ___ the kick-off meeting on Monday. (attend)",
+          "answer": "attending",
+          "explanationPt": "WILL BE + -ING."
+        },
+        {
+          "id": "b1-12-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Will you be available on Tuesday afternoon?",
+          "options": [
+            "Will you be available on Tuesday afternoon?",
+            "Will you available on Tuesday afternoon?",
+            "Are you be available Tuesday?"
+          ],
+          "answer": "Will you be available on Tuesday afternoon?",
+          "explanationPt": "Pergunta educada sobre agenda: Will you be available...?"
+        },
+        {
+          "id": "b1-12-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'll be working",
+            "at the plant",
+            "all day",
+            "tomorrow"
+          ],
+          "answer": "I'll be working at the plant all day tomorrow",
+          "explanationPt": "Ação longa em andamento no futuro: will be working."
+        },
+        {
+          "id": "b1-12-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "We'll be using the new loggers.",
+          "target": "negative",
+          "answer": "We won't be using the new loggers.",
+          "explanationPt": "Negativa: WON'T BE + -ING."
+        },
+        {
+          "id": "b1-12-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "We'll be ___ a different time zone.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in",
+          "explanationPt": "IN a time zone."
+        }
+      ]
+    },
+    {
+      "id": "b1-12-l2",
+      "title": "Marcando horários",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-12-l2-v1",
+          "term": "to schedule",
+          "sentence": "Let's schedule a call for Thursday.",
+          "translationPt": "agendar"
+        },
+        {
+          "id": "b1-12-l2-v2",
+          "term": "to reschedule",
+          "sentence": "Can we reschedule the meeting to 3 p.m.?",
+          "translationPt": "remarcar"
+        },
+        {
+          "id": "b1-12-l2-v3",
+          "term": "agenda",
+          "sentence": "I'll send the agenda before the meeting.",
+          "translationPt": "pauta"
+        },
+        {
+          "id": "b1-12-l2-v4",
+          "term": "to run late",
+          "sentence": "Sorry, I'm running late. I'll be there in ten minutes.",
+          "translationPt": "estar atrasado"
+        },
+        {
+          "id": "b1-12-l2-v5",
+          "term": "to join",
+          "sentence": "I'll join the call from the hotel.",
+          "translationPt": "entrar (na chamada)"
+        },
+        {
+          "id": "b1-12-l2-v6",
+          "term": "minutes",
+          "sentence": "Who will write the minutes?",
+          "translationPt": "ata da reunião"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-12-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "O que é \"agenda\" numa reunião em inglês?",
+          "options": [
+            "A pauta (lista de assuntos)",
+            "O calendário pessoal",
+            "A ata"
+          ],
+          "answer": "A pauta (lista de assuntos)",
+          "explanationPt": "Falso cognato: AGENDA = pauta. Calendário = schedule / calendar."
+        },
+        {
+          "id": "b1-12-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Can we ___ the meeting to 3 p.m.? (remarcar)",
+          "answer": "reschedule",
+          "explanationPt": "RESCHEDULE = remarcar.",
+          "accept": [
+            "move"
+          ]
+        },
+        {
+          "id": "b1-12-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Sorry, I'm running late. I'll be there in ten minutes.",
+          "options": [
+            "Estou atrasada; chego em dez minutos",
+            "Estou adiantada; chego em dez minutos",
+            "A reunião vai durar dez minutos"
+          ],
+          "answer": "Estou atrasada; chego em dez minutos",
+          "explanationPt": "RUN LATE = estar atrasado. IN TEN MINUTES = daqui a dez minutos."
+        },
+        {
+          "id": "b1-12-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Let's",
+            "schedule",
+            "a call",
+            "for Thursday"
+          ],
+          "answer": "Let's schedule a call for Thursday",
+          "explanationPt": "LET'S + verbo = vamos..."
+        },
+        {
+          "id": "b1-12-l2-e5",
+          "type": "transform",
+          "prompt": "Transforme em PERGUNTA começando com \"Who\".",
+          "source": "Someone will write the minutes.",
+          "target": "question",
+          "answer": "Who will write the minutes?",
+          "explanationPt": "Quando WHO é o sujeito, não precisa de auxiliar extra: Who will write...?"
+        },
+        {
+          "id": "b1-12-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I'll join the call ___ the hotel.",
+          "options": [
+            "from",
+            "in",
+            "by"
+          ],
+          "answer": "from",
+          "explanationPt": "Origem/local de onde você entra: FROM the hotel."
+        }
+      ]
+    }
+  ]
+}

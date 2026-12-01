@@ -1,0 +1,241 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "title": "Planos da viagem",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Be going to vs Will",
+  "lessons": [
+    {
+      "id": "b1-07-l1",
+      "title": "O que já está planejado",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-07-l1-v1",
+          "term": "I'm going to",
+          "sentence": "I'm going to visit the factory on Monday.",
+          "translationPt": "eu vou (plano decidido)"
+        },
+        {
+          "id": "b1-07-l1-v2",
+          "term": "itinerary",
+          "sentence": "I sent you my itinerary for the week.",
+          "translationPt": "roteiro"
+        },
+        {
+          "id": "b1-07-l1-v3",
+          "term": "to rent a car",
+          "sentence": "We're going to rent a car in Munich.",
+          "translationPt": "alugar um carro"
+        },
+        {
+          "id": "b1-07-l1-v4",
+          "term": "to stay",
+          "sentence": "I'm going to stay at a hotel near the plant.",
+          "translationPt": "ficar / hospedar-se"
+        },
+        {
+          "id": "b1-07-l1-v5",
+          "term": "day off",
+          "sentence": "I'm going to have a day off on Saturday.",
+          "translationPt": "dia de folga"
+        },
+        {
+          "id": "b1-07-l1-v6",
+          "term": "to book",
+          "sentence": "She's going to book the tickets tonight.",
+          "translationPt": "reservar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-07-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Plano já decidido. Qual frase usar?",
+          "options": [
+            "I'm going to visit the factory on Monday.",
+            "I'll visit the factory on Monday, I think.",
+            "I visit going to the factory."
+          ],
+          "answer": "I'm going to visit the factory on Monday.",
+          "explanationPt": "Planos já combinados: BE GOING TO."
+        },
+        {
+          "id": "b1-07-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We're going ___ rent a car in Munich.",
+          "answer": "to",
+          "explanationPt": "Estrutura: BE GOING TO + verbo."
+        },
+        {
+          "id": "b1-07-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "She's going to book the tickets tonight.",
+          "options": [
+            "She's going to book the tickets tonight.",
+            "She goes to book the tickets tonight.",
+            "She booked the tickets tonight."
+          ],
+          "answer": "She's going to book the tickets tonight.",
+          "explanationPt": "SHE'S GOING TO = ela vai (plano)."
+        },
+        {
+          "id": "b1-07-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'm going to",
+            "stay",
+            "at a hotel",
+            "near the plant"
+          ],
+          "answer": "I'm going to stay at a hotel near the plant",
+          "explanationPt": "BE GOING TO + verbo + complemento."
+        },
+        {
+          "id": "b1-07-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "You're going to rent a car.",
+          "target": "question",
+          "answer": "Are you going to rent a car?",
+          "explanationPt": "Pergunta: inverta o verbo TO BE: Are you going to...?"
+        },
+        {
+          "id": "b1-07-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I sent you my itinerary ___ the week.",
+          "options": [
+            "for",
+            "of",
+            "to"
+          ],
+          "answer": "for",
+          "explanationPt": "Roteiro PARA a semana: FOR the week."
+        }
+      ]
+    },
+    {
+      "id": "b1-07-l2",
+      "title": "Decisões na hora e promessas",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-07-l2-v1",
+          "term": "I'll",
+          "sentence": "It's cold. I'll take a jacket.",
+          "translationPt": "eu vou (decisão agora)"
+        },
+        {
+          "id": "b1-07-l2-v2",
+          "term": "I promise",
+          "sentence": "I promise I'll call you when I land.",
+          "translationPt": "eu prometo"
+        },
+        {
+          "id": "b1-07-l2-v3",
+          "term": "probably",
+          "sentence": "It'll probably rain in Munich in March.",
+          "translationPt": "provavelmente"
+        },
+        {
+          "id": "b1-07-l2-v4",
+          "term": "to land",
+          "sentence": "I'll text you when the plane lands.",
+          "translationPt": "pousar"
+        },
+        {
+          "id": "b1-07-l2-v5",
+          "term": "won't",
+          "sentence": "Don't worry, I won't be late.",
+          "translationPt": "não vou (futuro)"
+        },
+        {
+          "id": "b1-07-l2-v6",
+          "term": "to pick up",
+          "sentence": "I'll pick you up at the airport.",
+          "translationPt": "buscar (alguém)"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-07-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Você decide AGORA, ao ver que está frio:",
+          "options": [
+            "I'll take a jacket.",
+            "I'm going to take a jacket since last week.",
+            "I take a jacket tomorrow ago."
+          ],
+          "answer": "I'll take a jacket.",
+          "explanationPt": "Decisão no momento da fala: WILL."
+        },
+        {
+          "id": "b1-07-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Don't worry, I ___ be late. (não vou)",
+          "answer": "won't",
+          "explanationPt": "WON'T = will not.",
+          "accept": [
+            "will not"
+          ]
+        },
+        {
+          "id": "b1-07-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I'll pick you up at the airport.",
+          "options": [
+            "Eu vou te buscar no aeroporto",
+            "Eu vou te deixar no aeroporto",
+            "Eu peguei você no aeroporto"
+          ],
+          "answer": "Eu vou te buscar no aeroporto",
+          "explanationPt": "PICK UP alguém = buscar."
+        },
+        {
+          "id": "b1-07-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "It'll",
+            "probably",
+            "rain",
+            "in Munich",
+            "in March"
+          ],
+          "answer": "It'll probably rain in Munich in March",
+          "explanationPt": "PROBABLY fica depois de WILL: it will probably rain."
+        },
+        {
+          "id": "b1-07-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I will call you when I land.",
+          "target": "negative",
+          "answer": "I won't call you when I land.",
+          "explanationPt": "Negativa de WILL: WON'T + verbo."
+        },
+        {
+          "id": "b1-07-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I'll text you ___ the plane lands.",
+          "options": [
+            "when",
+            "if",
+            "while"
+          ],
+          "answer": "when",
+          "explanationPt": "Momento certo no futuro: WHEN (quando). Depois de WHEN, use presente: when it lands."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "order": 4,
+  "title": "Rotina no hotel",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Frequency adverbs (always, usually, once a week)",
+  "lessons": [
+    {
+      "id": "b1-04-l1",
+      "title": "Com que frequência?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-04-l1-v1",
+          "term": "usually",
+          "sentence": "I usually have breakfast at the hotel at 7.",
+          "translationPt": "geralmente"
+        },
+        {
+          "id": "b1-04-l1-v2",
+          "term": "hardly ever",
+          "sentence": "I hardly ever take a taxi in Europe.",
+          "translationPt": "quase nunca"
+        },
+        {
+          "id": "b1-04-l1-v3",
+          "term": "once a week",
+          "sentence": "The hotel changes the towels once a week.",
+          "translationPt": "uma vez por semana"
+        },
+        {
+          "id": "b1-04-l1-v4",
+          "term": "twice a day",
+          "sentence": "The shuttle bus goes to the airport twice a day.",
+          "translationPt": "duas vezes por dia"
+        },
+        {
+          "id": "b1-04-l1-v5",
+          "term": "every morning",
+          "sentence": "I check my emails every morning before work.",
+          "translationPt": "toda manhã"
+        },
+        {
+          "id": "b1-04-l1-v6",
+          "term": "room service",
+          "sentence": "We rarely order room service because it is expensive.",
+          "translationPt": "serviço de quarto"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-04-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Onde fica o advérbio de frequência?",
+          "options": [
+            "I usually have breakfast at 7.",
+            "I have usually breakfast at 7.",
+            "Usually I have at 7 breakfast."
+          ],
+          "answer": "I usually have breakfast at 7.",
+          "explanationPt": "Advérbios como USUALLY vêm antes do verbo principal: I usually have..."
+        },
+        {
+          "id": "b1-04-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The shuttle bus goes to the airport ___ a day. (2x)",
+          "answer": "twice",
+          "explanationPt": "Duas vezes = TWICE. Três vezes em diante: three times, four times..."
+        },
+        {
+          "id": "b1-04-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "I hardly ever take a taxi.",
+          "options": [
+            "I hardly ever take a taxi.",
+            "I hardly take a taxi ever.",
+            "I always take a taxi."
+          ],
+          "answer": "I hardly ever take a taxi.",
+          "explanationPt": "HARDLY EVER = quase nunca. Fica antes do verbo: I hardly ever take..."
+        },
+        {
+          "id": "b1-04-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "She",
+            "is",
+            "always",
+            "late",
+            "for breakfast"
+          ],
+          "answer": "She is always late for breakfast",
+          "explanationPt": "Com o verbo TO BE, o advérbio vem DEPOIS dele: She is always late."
+        },
+        {
+          "id": "b1-04-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "He usually works on Saturdays.",
+          "target": "negative",
+          "answer": "He doesn't usually work on Saturdays.",
+          "explanationPt": "Negativa no presente com he/she: DOESN'T + verbo normal. O advérbio fica entre doesn't e o verbo."
+        },
+        {
+          "id": "b1-04-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "We visit the museum ___ Sundays.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on",
+          "explanationPt": "Dias da semana usam ON: on Sundays, on Monday."
+        }
+      ]
+    },
+    {
+      "id": "b1-04-l2",
+      "title": "Perguntando sobre hábitos",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-04-l2-v1",
+          "term": "How often",
+          "sentence": "How often do you travel for work?",
+          "translationPt": "Com que frequência"
+        },
+        {
+          "id": "b1-04-l2-v2",
+          "term": "front desk",
+          "sentence": "Ask the front desk for an extra pillow.",
+          "translationPt": "recepção"
+        },
+        {
+          "id": "b1-04-l2-v3",
+          "term": "wake-up call",
+          "sentence": "Could I have a wake-up call at 6 a.m.?",
+          "translationPt": "chamada para despertar"
+        },
+        {
+          "id": "b1-04-l2-v4",
+          "term": "housekeeping",
+          "sentence": "Housekeeping cleans the room every day.",
+          "translationPt": "arrumação / camareiras"
+        },
+        {
+          "id": "b1-04-l2-v5",
+          "term": "on weekends",
+          "sentence": "The gym is closed on weekends.",
+          "translationPt": "nos fins de semana"
+        },
+        {
+          "id": "b1-04-l2-v6",
+          "term": "from time to time",
+          "sentence": "From time to time I eat at the hotel restaurant.",
+          "translationPt": "de vez em quando"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-04-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual pergunta está correta?",
+          "options": [
+            "How often do you travel for work?",
+            "How often you travel for work?",
+            "How many often do you travel?"
+          ],
+          "answer": "How often do you travel for work?",
+          "explanationPt": "HOW OFTEN + do/does + sujeito + verbo."
+        },
+        {
+          "id": "b1-04-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "___ often does housekeeping clean the room?",
+          "answer": "How",
+          "explanationPt": "HOW OFTEN pergunta a frequência."
+        },
+        {
+          "id": "b1-04-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Could I have a wake-up call at six?",
+          "options": [
+            "Pedir para ser acordado às seis",
+            "Pedir um táxi às seis",
+            "Perguntar se o café é às seis"
+          ],
+          "answer": "Pedir para ser acordado às seis",
+          "explanationPt": "WAKE-UP CALL = ligação da recepção para despertar."
+        },
+        {
+          "id": "b1-04-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "From time to time",
+            "I",
+            "eat",
+            "at the hotel restaurant"
+          ],
+          "answer": "From time to time I eat at the hotel restaurant",
+          "explanationPt": "Expressões longas de frequência costumam ir no início ou no fim da frase."
+        },
+        {
+          "id": "b1-04-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "You travel for work.",
+          "target": "question",
+          "answer": "Do you travel for work?",
+          "explanationPt": "Pergunta no presente: DO + you + verbo."
+        },
+        {
+          "id": "b1-04-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The gym is closed ___ weekends.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on",
+          "explanationPt": "No inglês americano: ON weekends. (No britânico também se ouve AT the weekend.)"
+        }
+      ]
+    }
+  ]
+}

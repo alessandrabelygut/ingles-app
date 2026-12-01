@@ -1,0 +1,242 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "order": 9,
+  "title": "Pedidos educados e conselhos",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Would / Should",
+  "lessons": [
+    {
+      "id": "b1-09-l1",
+      "title": "Would you…? I would like…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-09-l1-v1",
+          "term": "I'd like",
+          "sentence": "I'd like a table for two, please.",
+          "translationPt": "eu gostaria"
+        },
+        {
+          "id": "b1-09-l1-v2",
+          "term": "Would you mind",
+          "sentence": "Would you mind opening the window?",
+          "translationPt": "Você se importaria de"
+        },
+        {
+          "id": "b1-09-l1-v3",
+          "term": "Would you like",
+          "sentence": "Would you like some coffee?",
+          "translationPt": "Você gostaria"
+        },
+        {
+          "id": "b1-09-l1-v4",
+          "term": "a window seat",
+          "sentence": "I'd like a window seat, please.",
+          "translationPt": "assento na janela"
+        },
+        {
+          "id": "b1-09-l1-v5",
+          "term": "an aisle seat",
+          "sentence": "Could I change to an aisle seat?",
+          "translationPt": "assento no corredor"
+        },
+        {
+          "id": "b1-09-l1-v6",
+          "term": "to recommend",
+          "sentence": "What would you recommend?",
+          "translationPt": "recomendar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-09-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual é a forma mais educada?",
+          "options": [
+            "I'd like a table for two, please.",
+            "I want a table for two.",
+            "Give me a table for two."
+          ],
+          "answer": "I'd like a table for two, please.",
+          "explanationPt": "I'D LIKE (= I would like) é mais educado que I want."
+        },
+        {
+          "id": "b1-09-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Would you mind ___ the window? (open)",
+          "answer": "opening",
+          "explanationPt": "Depois de WOULD YOU MIND use verbo com -ING."
+        },
+        {
+          "id": "b1-09-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "What would you recommend?",
+          "options": [
+            "What would you recommend?",
+            "What do you recommended?",
+            "What will you recommending?"
+          ],
+          "answer": "What would you recommend?",
+          "explanationPt": "Pedir recomendação ao garçom: What would you recommend?"
+        },
+        {
+          "id": "b1-09-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'd like",
+            "a window seat,",
+            "please"
+          ],
+          "answer": "I'd like a window seat, please",
+          "explanationPt": "I'D LIKE + substantivo."
+        },
+        {
+          "id": "b1-09-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "O garçom oferece café. Qual pergunta ele faz?",
+          "options": [
+            "Would you like some coffee?",
+            "Do you like some coffee?",
+            "Would you want coffee?"
+          ],
+          "answer": "Would you like some coffee?",
+          "explanationPt": "Oferta educada: WOULD YOU LIKE...? (Do you like = você gosta, em geral.)"
+        },
+        {
+          "id": "b1-09-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Could I change ___ an aisle seat?",
+          "options": [
+            "to",
+            "for",
+            "in"
+          ],
+          "answer": "to",
+          "explanationPt": "Mudar PARA: change TO."
+        }
+      ]
+    },
+    {
+      "id": "b1-09-l2",
+      "title": "Dando conselhos",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-09-l2-v1",
+          "term": "should",
+          "sentence": "You should buy the train ticket online.",
+          "translationPt": "deveria"
+        },
+        {
+          "id": "b1-09-l2-v2",
+          "term": "shouldn't",
+          "sentence": "You shouldn't leave your bag alone.",
+          "translationPt": "não deveria"
+        },
+        {
+          "id": "b1-09-l2-v3",
+          "term": "to carry cash",
+          "sentence": "You should carry some cash in Germany.",
+          "translationPt": "levar dinheiro vivo"
+        },
+        {
+          "id": "b1-09-l2-v4",
+          "term": "in advance",
+          "sentence": "You should book the hotel in advance.",
+          "translationPt": "com antecedência"
+        },
+        {
+          "id": "b1-09-l2-v5",
+          "term": "to validate",
+          "sentence": "You should validate your ticket before boarding.",
+          "translationPt": "validar"
+        },
+        {
+          "id": "b1-09-l2-v6",
+          "term": "What should I",
+          "sentence": "What should I wear to the meeting?",
+          "translationPt": "O que eu deveria"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-09-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Conselho: comprar passagem pela internet.",
+          "options": [
+            "You should buy the ticket online.",
+            "You should to buy the ticket online.",
+            "You should buying the ticket online."
+          ],
+          "answer": "You should buy the ticket online.",
+          "explanationPt": "SHOULD + verbo sem TO."
+        },
+        {
+          "id": "b1-09-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "You ___ leave your bag alone. (conselho negativo)",
+          "answer": "shouldn't",
+          "explanationPt": "SHOULDN'T = should not.",
+          "accept": [
+            "should not"
+          ]
+        },
+        {
+          "id": "b1-09-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "You should validate your ticket before boarding.",
+          "options": [
+            "Você deveria validar o bilhete antes de embarcar",
+            "Você deve comprar o bilhete no trem",
+            "Você não precisa validar o bilhete"
+          ],
+          "answer": "Você deveria validar o bilhete antes de embarcar",
+          "explanationPt": "VALIDATE = validar (carimbar) o bilhete."
+        },
+        {
+          "id": "b1-09-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "You should",
+            "book",
+            "the hotel",
+            "in advance"
+          ],
+          "answer": "You should book the hotel in advance",
+          "explanationPt": "IN ADVANCE = com antecedência."
+        },
+        {
+          "id": "b1-09-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "I should wear a suit to the meeting.",
+          "target": "question",
+          "answer": "Should I wear a suit to the meeting?",
+          "explanationPt": "Pergunta: SHOULD + sujeito + verbo."
+        },
+        {
+          "id": "b1-09-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "You should carry some cash ___ Germany.",
+          "options": [
+            "in",
+            "at",
+            "to"
+          ],
+          "answer": "in",
+          "explanationPt": "País: IN Germany."
+        }
+      ]
+    }
+  ]
+}

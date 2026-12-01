@@ -1,0 +1,242 @@
+{
+  "id": "b1-14",
+  "level": "B1",
+  "order": 14,
+  "title": "Imprevistos: se acontecer…",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Zero and First Conditionals",
+  "lessons": [
+    {
+      "id": "b1-14-l1",
+      "title": "Regras e fatos (zero conditional)",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-14-l1-v1",
+          "term": "If you press",
+          "sentence": "If you press this button, the door opens.",
+          "translationPt": "Se você apertar"
+        },
+        {
+          "id": "b1-14-l1-v2",
+          "term": "to get lost",
+          "sentence": "If I get lost, I use the map on my phone.",
+          "translationPt": "se perder"
+        },
+        {
+          "id": "b1-14-l1-v3",
+          "term": "fine",
+          "sentence": "If you travel without a ticket, you pay a fine.",
+          "translationPt": "multa"
+        },
+        {
+          "id": "b1-14-l1-v4",
+          "term": "signal",
+          "sentence": "If there's no signal, the app doesn't work.",
+          "translationPt": "sinal (celular)"
+        },
+        {
+          "id": "b1-14-l1-v5",
+          "term": "to heat up",
+          "sentence": "If you heat water to 100 degrees, it boils.",
+          "translationPt": "aquecer"
+        },
+        {
+          "id": "b1-14-l1-v6",
+          "term": "emergency exit",
+          "sentence": "If the alarm rings, use the emergency exit.",
+          "translationPt": "saída de emergência"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-14-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Fato geral: \"Se você aperta o botão, a porta abre.\"",
+          "options": [
+            "If you press the button, the door opens.",
+            "If you will press the button, the door opens.",
+            "If you pressed the button, the door will open."
+          ],
+          "answer": "If you press the button, the door opens.",
+          "explanationPt": "Zero conditional (fatos): IF + presente, presente."
+        },
+        {
+          "id": "b1-14-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "If you travel without a ticket, you ___ a fine. (pay)",
+          "answer": "pay",
+          "explanationPt": "Regra geral: presente nas duas partes."
+        },
+        {
+          "id": "b1-14-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "If there's no signal, the app doesn't work.",
+          "options": [
+            "If there's no signal, the app doesn't work.",
+            "If there's no signal, the app won't working.",
+            "If no signal, app not work."
+          ],
+          "answer": "If there's no signal, the app doesn't work.",
+          "explanationPt": "Fato: presente + presente."
+        },
+        {
+          "id": "b1-14-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "If the alarm rings,",
+            "use",
+            "the emergency exit"
+          ],
+          "answer": "If the alarm rings, use the emergency exit",
+          "explanationPt": "Instrução: IF + presente, imperativo."
+        },
+        {
+          "id": "b1-14-l1-e5",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "If I get lost, I use the map on my phone.",
+          "options": [
+            "Quando me perco, uso o mapa do celular",
+            "Perdi o celular com o mapa",
+            "Vou comprar um mapa se me perder"
+          ],
+          "answer": "Quando me perco, uso o mapa do celular",
+          "explanationPt": "GET LOST = se perder."
+        },
+        {
+          "id": "b1-14-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "If you heat water ___ 100 degrees, it boils.",
+          "options": [
+            "to",
+            "at",
+            "in"
+          ],
+          "answer": "to",
+          "explanationPt": "Aquecer ATÉ uma temperatura: heat TO 100 degrees."
+        }
+      ]
+    },
+    {
+      "id": "b1-14-l2",
+      "title": "Planos B (first conditional)",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-14-l2-v1",
+          "term": "If the train is late",
+          "sentence": "If the train is late, I'll take a taxi.",
+          "translationPt": "Se o trem atrasar"
+        },
+        {
+          "id": "b1-14-l2-v2",
+          "term": "unless",
+          "sentence": "I'll walk unless it rains.",
+          "translationPt": "a menos que"
+        },
+        {
+          "id": "b1-14-l2-v3",
+          "term": "to miss",
+          "sentence": "If we don't hurry, we'll miss the train.",
+          "translationPt": "perder (transporte)"
+        },
+        {
+          "id": "b1-14-l2-v4",
+          "term": "backup plan",
+          "sentence": "We need a backup plan in case of a strike.",
+          "translationPt": "plano B"
+        },
+        {
+          "id": "b1-14-l2-v5",
+          "term": "as soon as",
+          "sentence": "I'll call you as soon as I arrive.",
+          "translationPt": "assim que"
+        },
+        {
+          "id": "b1-14-l2-v6",
+          "term": "to hurry",
+          "sentence": "Let's hurry, the shop closes at eight.",
+          "translationPt": "apressar-se"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-14-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "If the train is late, I'll take a taxi.",
+            "If the train will be late, I'll take a taxi.",
+            "If the train is late, I take a taxi tomorrow will."
+          ],
+          "answer": "If the train is late, I'll take a taxi.",
+          "explanationPt": "First conditional: IF + presente, WILL + verbo. Nunca WILL depois de IF."
+        },
+        {
+          "id": "b1-14-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "If we don't hurry, we ___ miss the train.",
+          "answer": "'ll",
+          "explanationPt": "Resultado futuro: WILL (ou 'll).",
+          "accept": [
+            "will"
+          ]
+        },
+        {
+          "id": "b1-14-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "I'll call you as soon as I arrive.",
+          "options": [
+            "I'll call you as soon as I arrive.",
+            "I'll call you as soon as I'll arrive.",
+            "I call you as soon I arrive."
+          ],
+          "answer": "I'll call you as soon as I arrive.",
+          "explanationPt": "Depois de AS SOON AS use presente: as soon as I arrive."
+        },
+        {
+          "id": "b1-14-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'll walk",
+            "unless",
+            "it rains"
+          ],
+          "answer": "I'll walk unless it rains",
+          "explanationPt": "UNLESS = a menos que (= if... not)."
+        },
+        {
+          "id": "b1-14-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "If it rains, we will stay at the hotel.",
+          "target": "negative",
+          "answer": "If it rains, we won't stay at the hotel.",
+          "explanationPt": "Negativa na parte do resultado: WON'T."
+        },
+        {
+          "id": "b1-14-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "We need a backup plan ___ case of a strike.",
+          "options": [
+            "in",
+            "on",
+            "for"
+          ],
+          "answer": "in",
+          "explanationPt": "IN CASE OF = em caso de."
+        }
+      ]
+    }
+  ]
+}

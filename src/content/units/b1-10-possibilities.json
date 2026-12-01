@@ -1,0 +1,248 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "title": "Possibilidades: talvez sim, talvez não",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "May / Might / Could (possibility)",
+  "lessons": [
+    {
+      "id": "b1-10-l1",
+      "title": "Pode ser que…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-10-l1-v1",
+          "term": "might",
+          "sentence": "The flight might be delayed because of the snow.",
+          "translationPt": "pode ser que / talvez"
+        },
+        {
+          "id": "b1-10-l1-v2",
+          "term": "may",
+          "sentence": "There may be a strike at the airport next week.",
+          "translationPt": "pode (possibilidade)"
+        },
+        {
+          "id": "b1-10-l1-v3",
+          "term": "strike",
+          "sentence": "Trains might not run during the strike.",
+          "translationPt": "greve"
+        },
+        {
+          "id": "b1-10-l1-v4",
+          "term": "weather forecast",
+          "sentence": "The weather forecast says it might snow.",
+          "translationPt": "previsão do tempo"
+        },
+        {
+          "id": "b1-10-l1-v5",
+          "term": "just in case",
+          "sentence": "Take an umbrella, just in case.",
+          "translationPt": "por via das dúvidas"
+        },
+        {
+          "id": "b1-10-l1-v6",
+          "term": "to get cancelled",
+          "sentence": "Our meeting might get cancelled.",
+          "translationPt": "ser cancelado"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-10-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual frase expressa possibilidade?",
+          "options": [
+            "The flight might be delayed.",
+            "The flight must be delayed.",
+            "The flight might to be delayed."
+          ],
+          "answer": "The flight might be delayed.",
+          "explanationPt": "MIGHT + verbo sem TO = talvez/pode ser que."
+        },
+        {
+          "id": "b1-10-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Trains ___ not run during the strike. (talvez não)",
+          "answer": "might",
+          "explanationPt": "Negativa de possibilidade: MIGHT NOT.",
+          "accept": [
+            "may"
+          ]
+        },
+        {
+          "id": "b1-10-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Take an umbrella, just in case.",
+          "options": [
+            "Take an umbrella, just in case.",
+            "Take an umbrella, in case just.",
+            "Take an umbrella, just case."
+          ],
+          "answer": "Take an umbrella, just in case.",
+          "explanationPt": "JUST IN CASE = por via das dúvidas."
+        },
+        {
+          "id": "b1-10-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "There",
+            "may be",
+            "a strike",
+            "at the airport",
+            "next week"
+          ],
+          "answer": "There may be a strike at the airport next week",
+          "explanationPt": "MAY BE (separado) = pode haver. MAYBE (junto) = talvez."
+        },
+        {
+          "id": "b1-10-l1-e5",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The weather forecast says it might snow.",
+          "options": [
+            "A previsão diz que pode nevar",
+            "A previsão diz que vai nevar com certeza",
+            "A previsão diz que não vai nevar"
+          ],
+          "answer": "A previsão diz que pode nevar",
+          "explanationPt": "MIGHT indica possibilidade, não certeza."
+        },
+        {
+          "id": "b1-10-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The flight might be delayed ___ of the snow.",
+          "options": [
+            "because",
+            "since",
+            "due"
+          ],
+          "answer": "because",
+          "explanationPt": "BECAUSE OF + substantivo (because of the snow)."
+        }
+      ]
+    },
+    {
+      "id": "b1-10-l2",
+      "title": "Talvez no trabalho",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-10-l2-v1",
+          "term": "maybe",
+          "sentence": "Maybe we can finish the report today.",
+          "translationPt": "talvez"
+        },
+        {
+          "id": "b1-10-l2-v2",
+          "term": "to be sure",
+          "sentence": "I'm not sure. The results might change.",
+          "translationPt": "ter certeza"
+        },
+        {
+          "id": "b1-10-l2-v3",
+          "term": "to be likely",
+          "sentence": "It's likely that we will need a second cycle.",
+          "translationPt": "ser provável"
+        },
+        {
+          "id": "b1-10-l2-v4",
+          "term": "to postpone",
+          "sentence": "They might postpone the audit.",
+          "translationPt": "adiar"
+        },
+        {
+          "id": "b1-10-l2-v5",
+          "term": "audit",
+          "sentence": "The audit may take two days.",
+          "translationPt": "auditoria"
+        },
+        {
+          "id": "b1-10-l2-v6",
+          "term": "to confirm",
+          "sentence": "Could you confirm the date by Friday?",
+          "translationPt": "confirmar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-10-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "Maybe we can finish today.",
+            "May be we can finish today.",
+            "Might we can finish today."
+          ],
+          "answer": "Maybe we can finish today.",
+          "explanationPt": "No início da frase, \"talvez\" = MAYBE (uma palavra)."
+        },
+        {
+          "id": "b1-10-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "They might ___ the audit. (adiar)",
+          "answer": "postpone",
+          "explanationPt": "POSTPONE = adiar.",
+          "accept": [
+            "delay"
+          ]
+        },
+        {
+          "id": "b1-10-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The audit may take two days.",
+          "options": [
+            "A auditoria pode levar dois dias",
+            "A auditoria levou dois dias",
+            "A auditoria vai ser em dois dias"
+          ],
+          "answer": "A auditoria pode levar dois dias",
+          "explanationPt": "TAKE + tempo = levar/durar."
+        },
+        {
+          "id": "b1-10-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "It's likely",
+            "that",
+            "we will need",
+            "a second cycle"
+          ],
+          "answer": "It's likely that we will need a second cycle",
+          "explanationPt": "IT IS LIKELY THAT = é provável que."
+        },
+        {
+          "id": "b1-10-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "The results might change.",
+          "target": "negative",
+          "answer": "The results might not change.",
+          "explanationPt": "Negativa: MIGHT NOT + verbo."
+        },
+        {
+          "id": "b1-10-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Could you confirm the date ___ Friday?",
+          "options": [
+            "by",
+            "until",
+            "in"
+          ],
+          "answer": "by",
+          "explanationPt": "Prazo final: BY Friday (até sexta, no máximo)."
+        }
+      ]
+    }
+  ]
+}

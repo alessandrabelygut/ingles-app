@@ -1,7 +1,7 @@
 [
-  { "id": "A1", "name": "Iniciante", "totalLessons": 8, "masteredCardsTarget": 100, "totalMissions": 2, "next": "A2" },
-  { "id": "A2", "name": "Básico", "totalLessons": 12, "masteredCardsTarget": 200, "totalMissions": 4, "next": "B1" },
-  { "id": "B1", "name": "Intermediário", "totalLessons": 30, "masteredCardsTarget": 350, "totalMissions": 8, "next": "B2" },
-  { "id": "B2", "name": "Intermediário superior", "totalLessons": 36, "masteredCardsTarget": 500, "totalMissions": 10, "next": "C1" },
-  { "id": "C1", "name": "Avançado", "totalLessons": 36, "masteredCardsTarget": 600, "totalMissions": 12, "next": null }
+  {"id": "A1", "name": "Iniciante", "totalLessons": 8, "masteredCardsTarget": 100, "totalMissions": 2, "next": "A2"},
+  {"id": "A2", "name": "Básico", "totalLessons": 12, "masteredCardsTarget": 200, "totalMissions": 4, "next": "B1"},
+  {"id": "B1", "name": "Intermediário", "totalLessons": 30, "masteredCardsTarget": 150, "totalMissions": 8, "next": "B2"},
+  {"id": "B2", "name": "Intermediário superior", "totalLessons": 36, "masteredCardsTarget": 500, "totalMissions": 10, "next": "C1"},
+  {"id": "C1", "name": "Avançado", "totalLessons": 36, "masteredCardsTarget": 600, "totalMissions": 12, "next": null}
 ]

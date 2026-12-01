@@ -1,0 +1,236 @@
+{
+  "id": "b1-11",
+  "level": "B1",
+  "order": 11,
+  "title": "Mandar fazer: get / have something done",
+  "theme": "daily",
+  "source": "original",
+  "grammar": "Causative verbs (have / get something done)",
+  "lessons": [
+    {
+      "id": "b1-11-l1",
+      "title": "Serviços na viagem",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-11-l1-v1",
+          "term": "to have something cleaned",
+          "sentence": "I had my suit cleaned at the hotel.",
+          "translationPt": "mandar limpar algo"
+        },
+        {
+          "id": "b1-11-l1-v2",
+          "term": "to get something fixed",
+          "sentence": "I need to get my phone screen fixed.",
+          "translationPt": "mandar consertar algo"
+        },
+        {
+          "id": "b1-11-l1-v3",
+          "term": "laundry service",
+          "sentence": "The hotel has a laundry service.",
+          "translationPt": "lavanderia"
+        },
+        {
+          "id": "b1-11-l1-v4",
+          "term": "to get a haircut",
+          "sentence": "I got a haircut before the trip.",
+          "translationPt": "cortar o cabelo"
+        },
+        {
+          "id": "b1-11-l1-v5",
+          "term": "to have something delivered",
+          "sentence": "Can I have the documents delivered to my room?",
+          "translationPt": "mandar entregar algo"
+        },
+        {
+          "id": "b1-11-l1-v6",
+          "term": "charger",
+          "sentence": "I left my charger at home, so I bought a new one.",
+          "translationPt": "carregador"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-11-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Você pagou para a lavanderia limpar o terno.",
+          "options": [
+            "I had my suit cleaned.",
+            "I cleaned my suit.",
+            "I had cleaned my suit by me."
+          ],
+          "answer": "I had my suit cleaned.",
+          "explanationPt": "HAVE/GET + objeto + particípio = mandar alguém fazer."
+        },
+        {
+          "id": "b1-11-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I need to get my phone screen ___. (fix)",
+          "answer": "fixed",
+          "explanationPt": "Particípio: fixed. Estrutura: get + objeto + particípio."
+        },
+        {
+          "id": "b1-11-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Can I have the documents delivered to my room?",
+          "options": [
+            "Can I have the documents delivered to my room?",
+            "Can I deliver the documents to my room?",
+            "Can I have delivered the documents?"
+          ],
+          "answer": "Can I have the documents delivered to my room?",
+          "explanationPt": "HAVE + objeto + DELIVERED = mandar entregar."
+        },
+        {
+          "id": "b1-11-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I",
+            "got",
+            "a haircut",
+            "before the trip"
+          ],
+          "answer": "I got a haircut before the trip",
+          "explanationPt": "GET A HAIRCUT = cortar o cabelo (no cabeleireiro)."
+        },
+        {
+          "id": "b1-11-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "She had her car repaired.",
+          "target": "question",
+          "answer": "Did she have her car repaired?",
+          "explanationPt": "Pergunta: DID + sujeito + HAVE + objeto + particípio."
+        },
+        {
+          "id": "b1-11-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Can I have the documents delivered ___ my room?",
+          "options": [
+            "to",
+            "in",
+            "at"
+          ],
+          "answer": "to",
+          "explanationPt": "Destino da entrega: TO my room."
+        }
+      ]
+    },
+    {
+      "id": "b1-11-l2",
+      "title": "No trabalho",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-11-l2-v1",
+          "term": "to have the sensors calibrated",
+          "sentence": "We have the sensors calibrated every six months.",
+          "translationPt": "mandar calibrar os sensores"
+        },
+        {
+          "id": "b1-11-l2-v2",
+          "term": "to get approved",
+          "sentence": "We need to get the protocol approved first.",
+          "translationPt": "conseguir aprovação"
+        },
+        {
+          "id": "b1-11-l2-v3",
+          "term": "supplier",
+          "sentence": "The supplier calibrates our loggers.",
+          "translationPt": "fornecedor"
+        },
+        {
+          "id": "b1-11-l2-v4",
+          "term": "certificate",
+          "sentence": "We got the calibration certificate yesterday.",
+          "translationPt": "certificado"
+        },
+        {
+          "id": "b1-11-l2-v5",
+          "term": "to get signed",
+          "sentence": "I have to get this report signed by the manager.",
+          "translationPt": "conseguir a assinatura"
+        },
+        {
+          "id": "b1-11-l2-v6",
+          "term": "deadline",
+          "sentence": "The deadline for the report is Friday.",
+          "translationPt": "prazo"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-11-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "A empresa externa calibra os sensores para vocês.",
+          "options": [
+            "We have the sensors calibrated.",
+            "We calibrate the sensors ourselves.",
+            "We have calibrating the sensors."
+          ],
+          "answer": "We have the sensors calibrated.",
+          "explanationPt": "Quando outro faz para você: HAVE + objeto + particípio."
+        },
+        {
+          "id": "b1-11-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We need to get the protocol ___ first. (approve)",
+          "answer": "approved",
+          "explanationPt": "GET + objeto + particípio: get it approved."
+        },
+        {
+          "id": "b1-11-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I have to get this report signed by the manager.",
+          "options": [
+            "Preciso que o gerente assine este relatório",
+            "Preciso assinar o relatório do gerente",
+            "O gerente precisa escrever o relatório"
+          ],
+          "answer": "Preciso que o gerente assine este relatório",
+          "explanationPt": "GET SOMETHING SIGNED = conseguir que alguém assine."
+        },
+        {
+          "id": "b1-11-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We got",
+            "the calibration certificate",
+            "yesterday"
+          ],
+          "answer": "We got the calibration certificate yesterday",
+          "explanationPt": "GOT = passado de GET (receber/conseguir)."
+        },
+        {
+          "id": "b1-11-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "We got the certificate yesterday.",
+          "target": "negative",
+          "answer": "We didn't get the certificate yesterday.",
+          "explanationPt": "Negativa no passado: DIDN'T GET."
+        },
+        {
+          "id": "b1-11-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The deadline ___ the report is Friday.",
+          "options": [
+            "for",
+            "of",
+            "to"
+          ],
+          "answer": "for",
+          "explanationPt": "Prazo PARA algo: deadline FOR."
+        }
+      ]
+    }
+  ]
+}

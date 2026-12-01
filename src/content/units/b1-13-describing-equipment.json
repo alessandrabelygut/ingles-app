@@ -1,0 +1,247 @@
+{
+  "id": "b1-13",
+  "level": "B1",
+  "order": 13,
+  "title": "Trabalho: descrevendo equipamentos",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Relative clauses (who, which, that, where)",
+  "lessons": [
+    {
+      "id": "b1-13-l1",
+      "title": "Which, that, who",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-13-l1-v1",
+          "term": "which",
+          "sentence": "The logger which failed was replaced.",
+          "translationPt": "que (coisas)"
+        },
+        {
+          "id": "b1-13-l1-v2",
+          "term": "who",
+          "sentence": "The technician who runs the cycle is new.",
+          "translationPt": "que / quem (pessoas)"
+        },
+        {
+          "id": "b1-13-l1-v3",
+          "term": "where",
+          "sentence": "This is the room where we store the loggers.",
+          "translationPt": "onde"
+        },
+        {
+          "id": "b1-13-l1-v4",
+          "term": "autoclave",
+          "sentence": "The autoclave that we use is from Germany.",
+          "translationPt": "autoclave"
+        },
+        {
+          "id": "b1-13-l1-v5",
+          "term": "to replace",
+          "sentence": "We replaced the sensor that was broken.",
+          "translationPt": "substituir"
+        },
+        {
+          "id": "b1-13-l1-v6",
+          "term": "control panel",
+          "sentence": "The control panel shows the chamber temperature.",
+          "translationPt": "painel de controle"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-13-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"The technician ___ runs the cycle is new.\"",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": "who",
+          "explanationPt": "Pessoas: WHO (ou THAT). Coisas: WHICH (ou THAT)."
+        },
+        {
+          "id": "b1-13-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "This is the room ___ we store the loggers.",
+          "answer": "where",
+          "explanationPt": "Lugar: WHERE."
+        },
+        {
+          "id": "b1-13-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The logger which failed was replaced.",
+          "options": [
+            "The logger which failed was replaced.",
+            "The logger who failed was replaced.",
+            "The logger which fail replaced."
+          ],
+          "answer": "The logger which failed was replaced.",
+          "explanationPt": "Coisa → WHICH. Passado: failed, was replaced."
+        },
+        {
+          "id": "b1-13-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The autoclave",
+            "that",
+            "we use",
+            "is from Germany"
+          ],
+          "answer": "The autoclave that we use is from Germany",
+          "explanationPt": "THAT serve para coisas e pessoas."
+        },
+        {
+          "id": "b1-13-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Junte: \"We replaced the sensor. It was broken.\"",
+          "options": [
+            "We replaced the sensor that was broken.",
+            "We replaced the sensor who was broken.",
+            "We replaced the sensor where was broken."
+          ],
+          "answer": "We replaced the sensor that was broken.",
+          "explanationPt": "Sensor é coisa: THAT/WHICH."
+        },
+        {
+          "id": "b1-13-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The control panel shows the temperature ___ the chamber.",
+          "options": [
+            "in",
+            "of",
+            "at"
+          ],
+          "answer": "in",
+          "explanationPt": "Temperatura NA câmara: IN the chamber."
+        }
+      ]
+    },
+    {
+      "id": "b1-13-l2",
+      "title": "Explicando o equipamento a um visitante",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-13-l2-v1",
+          "term": "door seal",
+          "sentence": "The door seal is the part that keeps the chamber closed.",
+          "translationPt": "vedação da porta"
+        },
+        {
+          "id": "b1-13-l2-v2",
+          "term": "probe",
+          "sentence": "The probe is the tip that goes inside the container.",
+          "translationPt": "sonda / ponta de medição"
+        },
+        {
+          "id": "b1-13-l2-v3",
+          "term": "display",
+          "sentence": "The display shows the data that the logger recorded.",
+          "translationPt": "tela / visor"
+        },
+        {
+          "id": "b1-13-l2-v4",
+          "term": "to store",
+          "sentence": "This is the software where we store all the results.",
+          "translationPt": "armazenar"
+        },
+        {
+          "id": "b1-13-l2-v5",
+          "term": "operator",
+          "sentence": "The operator who starts the cycle signs the form.",
+          "translationPt": "operador"
+        },
+        {
+          "id": "b1-13-l2-v6",
+          "term": "drain",
+          "sentence": "The drain is where the water leaves the chamber.",
+          "translationPt": "dreno"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-13-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual definição está correta?",
+          "options": [
+            "The probe is the tip that goes inside the container.",
+            "The probe is the tip who goes inside the container.",
+            "The probe is the tip where goes inside."
+          ],
+          "answer": "The probe is the tip that goes inside the container.",
+          "explanationPt": "Coisa (tip) → THAT/WHICH."
+        },
+        {
+          "id": "b1-13-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The operator ___ starts the cycle signs the form.",
+          "answer": "who",
+          "explanationPt": "Pessoa → WHO.",
+          "accept": [
+            "that"
+          ]
+        },
+        {
+          "id": "b1-13-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The door seal is the part that keeps the chamber closed.",
+          "options": [
+            "A vedação é a peça que mantém a câmara fechada",
+            "A porta é a peça que abre a câmara",
+            "A vedação mantém a câmara quente"
+          ],
+          "answer": "A vedação é a peça que mantém a câmara fechada",
+          "explanationPt": "KEEP + adjetivo = manter."
+        },
+        {
+          "id": "b1-13-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "This is",
+            "the software",
+            "where",
+            "we store",
+            "all the results"
+          ],
+          "answer": "This is the software where we store all the results",
+          "explanationPt": "WHERE também vale para \"lugar\" figurado, como um software."
+        },
+        {
+          "id": "b1-13-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Junte: \"This is the drain. The water leaves the chamber there.\"",
+          "options": [
+            "This is the drain where the water leaves the chamber.",
+            "This is the drain which the water leaves there.",
+            "This is the drain who the water leaves."
+          ],
+          "answer": "This is the drain where the water leaves the chamber.",
+          "explanationPt": "THERE (lugar) → WHERE."
+        },
+        {
+          "id": "b1-13-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The probe goes ___ the container.",
+          "options": [
+            "inside",
+            "over",
+            "along"
+          ],
+          "answer": "inside",
+          "explanationPt": "Dentro de: INSIDE."
+        }
+      ]
+    }
+  ]
+}

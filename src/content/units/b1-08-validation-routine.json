@@ -1,0 +1,237 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "order": 8,
+  "title": "Trabalho: rotina de validação",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Present Simple for procedures + Do / Make",
+  "lessons": [
+    {
+      "id": "b1-08-l1",
+      "title": "O que fazemos no dia a dia",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-08-l1-v1",
+          "term": "to calibrate",
+          "sentence": "We calibrate the sensors before each study.",
+          "translationPt": "calibrar"
+        },
+        {
+          "id": "b1-08-l1-v2",
+          "term": "to load",
+          "sentence": "The operators load the racks into the chamber.",
+          "translationPt": "carregar"
+        },
+        {
+          "id": "b1-08-l1-v3",
+          "term": "to record",
+          "sentence": "The system records the data automatically.",
+          "translationPt": "registrar"
+        },
+        {
+          "id": "b1-08-l1-v4",
+          "term": "to check",
+          "sentence": "I always check the logger batteries first.",
+          "translationPt": "verificar"
+        },
+        {
+          "id": "b1-08-l1-v5",
+          "term": "sensor",
+          "sentence": "Each sensor measures the temperature inside a container.",
+          "translationPt": "sensor"
+        },
+        {
+          "id": "b1-08-l1-v6",
+          "term": "batch",
+          "sentence": "This batch has nine thousand containers.",
+          "translationPt": "lote"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-08-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual frase descreve uma rotina?",
+          "options": [
+            "We calibrate the sensors before each study.",
+            "We are calibrate the sensors.",
+            "We calibrating the sensors before each study."
+          ],
+          "answer": "We calibrate the sensors before each study.",
+          "explanationPt": "Rotinas e procedimentos: Simple Present (verbo na forma base; com he/she/it, +s)."
+        },
+        {
+          "id": "b1-08-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The system ___ the data automatically. (record)",
+          "answer": "records",
+          "explanationPt": "Sujeito \"the system\" = it → verbo com -S: records."
+        },
+        {
+          "id": "b1-08-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "I always check the logger batteries first.",
+          "options": [
+            "I always check the logger batteries first.",
+            "I always checked the logger batteries.",
+            "I check always the batteries first."
+          ],
+          "answer": "I always check the logger batteries first.",
+          "explanationPt": "ALWAYS vem antes do verbo: I always check."
+        },
+        {
+          "id": "b1-08-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The operators",
+            "load",
+            "the racks",
+            "into the chamber"
+          ],
+          "answer": "The operators load the racks into the chamber",
+          "explanationPt": "LOAD INTO = carregar para dentro de."
+        },
+        {
+          "id": "b1-08-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "The sensor measures the pressure.",
+          "target": "negative",
+          "answer": "The sensor doesn't measure the pressure.",
+          "explanationPt": "Negativa com he/she/it: DOESN'T + verbo sem -s."
+        },
+        {
+          "id": "b1-08-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "We calibrate the sensors ___ each study.",
+          "options": [
+            "before",
+            "since",
+            "until"
+          ],
+          "answer": "before",
+          "explanationPt": "Antes de cada estudo: BEFORE each study."
+        }
+      ]
+    },
+    {
+      "id": "b1-08-l2",
+      "title": "Do ou make?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-08-l2-v1",
+          "term": "to do a test",
+          "sentence": "We do a leak test every morning.",
+          "translationPt": "fazer um teste"
+        },
+        {
+          "id": "b1-08-l2-v2",
+          "term": "to make a mistake",
+          "sentence": "Everyone makes mistakes when they start.",
+          "translationPt": "cometer um erro"
+        },
+        {
+          "id": "b1-08-l2-v3",
+          "term": "to make a decision",
+          "sentence": "The manager makes the final decision.",
+          "translationPt": "tomar uma decisão"
+        },
+        {
+          "id": "b1-08-l2-v4",
+          "term": "to do the paperwork",
+          "sentence": "I do the paperwork after the cycle.",
+          "translationPt": "fazer a papelada"
+        },
+        {
+          "id": "b1-08-l2-v5",
+          "term": "to make a change",
+          "sentence": "We made a change to the loading pattern.",
+          "translationPt": "fazer uma mudança"
+        },
+        {
+          "id": "b1-08-l2-v6",
+          "term": "to do research",
+          "sentence": "The team does research on new materials.",
+          "translationPt": "pesquisar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-08-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"Everyone ___ mistakes when they start.\"",
+          "options": [
+            "makes",
+            "does",
+            "takes"
+          ],
+          "answer": "makes",
+          "explanationPt": "Erros: MAKE a mistake. Regra geral: MAKE = criar/produzir; DO = executar tarefas."
+        },
+        {
+          "id": "b1-08-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We ___ a leak test every morning. (do/make)",
+          "answer": "do",
+          "explanationPt": "Testes e tarefas: DO a test."
+        },
+        {
+          "id": "b1-08-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The manager makes the final decision.",
+          "options": [
+            "O gerente toma a decisão final",
+            "O gerente faz o teste final",
+            "O gerente muda a decisão final"
+          ],
+          "answer": "O gerente toma a decisão final",
+          "explanationPt": "MAKE A DECISION = tomar uma decisão."
+        },
+        {
+          "id": "b1-08-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I",
+            "do",
+            "the paperwork",
+            "after the cycle"
+          ],
+          "answer": "I do the paperwork after the cycle",
+          "explanationPt": "Papelada é tarefa: DO the paperwork."
+        },
+        {
+          "id": "b1-08-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "We made a change to the loading pattern.",
+          "target": "question",
+          "answer": "Did we make a change to the loading pattern?",
+          "explanationPt": "Pergunta no passado: DID + sujeito + MAKE."
+        },
+        {
+          "id": "b1-08-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "We made a change ___ the loading pattern.",
+          "options": [
+            "to",
+            "in",
+            "on"
+          ],
+          "answer": "to",
+          "explanationPt": "Mudança EM algo: a change TO something."
+        }
+      ]
+    }
+  ]
+}

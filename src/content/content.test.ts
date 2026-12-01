@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { levelFromPlacement, levels, missions, placementTest, units } from './index'
 import { validateContent } from './validate'
+import { checkAnswer } from '../core/exercises/check'
 
 describe('content JSON', () => {
   it('is valid', () => {
@@ -33,5 +34,30 @@ describe('placement test', () => {
   })
   it('maps scores to levels', () => {
     expect([0, 3, 6, 8].map(levelFromPlacement)).toEqual(['A1', 'A2', 'B1', 'B2'])
+  })
+})
+
+describe('level coverage', () => {
+  // Every level that has content must offer enough lessons, cards and missions to reach 100%.
+  for (const level of levels) {
+    const lvlUnits = units.filter((u) => u.level === level.id)
+    if (lvlUnits.length === 0) continue
+    it(`${level.id} has enough content to fill the bar`, () => {
+      const lessons = lvlUnits.flatMap((u) => u.lessons)
+      expect(lessons.length).toBeGreaterThanOrEqual(level.totalLessons)
+      expect(lessons.flatMap((l) => l.vocab).length).toBeGreaterThanOrEqual(level.masteredCardsTarget)
+      expect(missions.filter((m) => m.level === level.id).length).toBeGreaterThanOrEqual(level.totalMissions)
+    })
+  }
+})
+
+describe('every exercise', () => {
+  const all = units.flatMap((u) => u.lessons.flatMap((l) => l.exercises))
+  it('accepts its own answer', () => {
+    expect(all.filter((e) => !checkAnswer(e, e.answer)).map((e) => e.id)).toEqual([])
+  })
+  it('has distinct options', () => {
+    const dup = all.filter((e) => 'options' in e && new Set(e.options).size !== e.options.length)
+    expect(dup.map((e) => e.id)).toEqual([])
   })
 })

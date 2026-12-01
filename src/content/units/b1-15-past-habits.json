@@ -1,0 +1,240 @@
+{
+  "id": "b1-15",
+  "level": "B1",
+  "order": 15,
+  "title": "Antes e agora",
+  "theme": "daily",
+  "source": "original",
+  "grammar": "Used to / Be used to + adjectives vs adverbs",
+  "lessons": [
+    {
+      "id": "b1-15-l1",
+      "title": "O que eu costumava fazer",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-15-l1-v1",
+          "term": "used to",
+          "sentence": "I used to work night shifts.",
+          "translationPt": "costumava"
+        },
+        {
+          "id": "b1-15-l1-v2",
+          "term": "didn't use to",
+          "sentence": "I didn't use to speak English at work.",
+          "translationPt": "não costumava"
+        },
+        {
+          "id": "b1-15-l1-v3",
+          "term": "to be used to",
+          "sentence": "I'm used to waking up early.",
+          "translationPt": "estar acostumado a"
+        },
+        {
+          "id": "b1-15-l1-v4",
+          "term": "to get used to",
+          "sentence": "I'm getting used to the cold weather.",
+          "translationPt": "acostumar-se"
+        },
+        {
+          "id": "b1-15-l1-v5",
+          "term": "night shift",
+          "sentence": "Night shifts are tiring.",
+          "translationPt": "turno da noite"
+        },
+        {
+          "id": "b1-15-l1-v6",
+          "term": "nowadays",
+          "sentence": "Nowadays I work from 8 to 5.",
+          "translationPt": "hoje em dia"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-15-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Hábito no passado que não existe mais:",
+          "options": [
+            "I used to work night shifts.",
+            "I use to work night shifts.",
+            "I was used to work night shifts."
+          ],
+          "answer": "I used to work night shifts.",
+          "explanationPt": "USED TO + verbo = costumava (passado)."
+        },
+        {
+          "id": "b1-15-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I'm used to ___ up early. (wake)",
+          "answer": "waking",
+          "explanationPt": "BE USED TO + verbo-ING = estar acostumado a."
+        },
+        {
+          "id": "b1-15-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "I'm getting used to the cold weather.",
+          "options": [
+            "I'm getting used to the cold weather.",
+            "I'm get used to the cold weather.",
+            "I used to the cold weather."
+          ],
+          "answer": "I'm getting used to the cold weather.",
+          "explanationPt": "GET USED TO = ir se acostumando."
+        },
+        {
+          "id": "b1-15-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I",
+            "didn't use to",
+            "speak English",
+            "at work"
+          ],
+          "answer": "I didn't use to speak English at work",
+          "explanationPt": "Negativa: DIDN'T USE TO (sem -d)."
+        },
+        {
+          "id": "b1-15-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "You used to live in Rio.",
+          "target": "question",
+          "answer": "Did you use to live in Rio?",
+          "explanationPt": "Pergunta: DID + sujeito + USE TO."
+        },
+        {
+          "id": "b1-15-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "___ I work from 8 to 5.",
+          "options": [
+            "Nowadays",
+            "Used to",
+            "Ago"
+          ],
+          "answer": "Nowadays",
+          "explanationPt": "NOWADAYS = hoje em dia (contraste com o passado)."
+        }
+      ]
+    },
+    {
+      "id": "b1-15-l2",
+      "title": "Como você faz: adjetivo ou advérbio?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-15-l2-v1",
+          "term": "careful / carefully",
+          "sentence": "She is careful. She works carefully.",
+          "translationPt": "cuidadoso / cuidadosamente"
+        },
+        {
+          "id": "b1-15-l2-v2",
+          "term": "quick / quickly",
+          "sentence": "He answered quickly.",
+          "translationPt": "rápido / rapidamente"
+        },
+        {
+          "id": "b1-15-l2-v3",
+          "term": "good / well",
+          "sentence": "Your English is good. You speak well.",
+          "translationPt": "bom / bem"
+        },
+        {
+          "id": "b1-15-l2-v4",
+          "term": "fluent / fluently",
+          "sentence": "I want to speak fluently by next year.",
+          "translationPt": "fluente / fluentemente"
+        },
+        {
+          "id": "b1-15-l2-v5",
+          "term": "hard",
+          "sentence": "We worked hard to finish on time.",
+          "translationPt": "muito / duro (trabalhar)"
+        },
+        {
+          "id": "b1-15-l2-v6",
+          "term": "clear / clearly",
+          "sentence": "Please speak slowly and clearly.",
+          "translationPt": "claro / claramente"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-15-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"You speak English very ___.\"",
+          "options": [
+            "well",
+            "good",
+            "goodly"
+          ],
+          "answer": "well",
+          "explanationPt": "Advérbio de GOOD é WELL."
+        },
+        {
+          "id": "b1-15-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "She works ___. (careful)",
+          "answer": "carefully",
+          "explanationPt": "Para descrever COMO alguém faz, use advérbio: adjetivo + -LY."
+        },
+        {
+          "id": "b1-15-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Please speak slowly and clearly.",
+          "options": [
+            "Please speak slowly and clearly.",
+            "Please speak slow and clear.",
+            "Please slowly speak clear."
+          ],
+          "answer": "Please speak slowly and clearly.",
+          "explanationPt": "Advérbios de modo vêm depois do verbo: speak slowly."
+        },
+        {
+          "id": "b1-15-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We",
+            "worked",
+            "hard",
+            "to finish on time"
+          ],
+          "answer": "We worked hard to finish on time",
+          "explanationPt": "HARD já é advérbio (hardly significa \"quase não\")."
+        },
+        {
+          "id": "b1-15-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "He answered quickly.",
+            "He answered quick.",
+            "He quick answered."
+          ],
+          "answer": "He answered quickly.",
+          "explanationPt": "Modo como respondeu: advérbio QUICKLY."
+        },
+        {
+          "id": "b1-15-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I want to speak ___ by next year.",
+          "options": [
+            "fluently",
+            "fluent",
+            "fluency"
+          ],
+          "answer": "fluently",
+          "explanationPt": "Modifica o verbo SPEAK: advérbio FLUENTLY."
+        }
+      ]
+    }
+  ]
+}

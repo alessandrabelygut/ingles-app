@@ -1,0 +1,239 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "title": "No restaurante: quantidades",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Quantifiers + some / any / no",
+  "lessons": [
+    {
+      "id": "b1-06-l1",
+      "title": "Pedindo comida",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-06-l1-v1",
+          "term": "some",
+          "sentence": "Could I have some water, please?",
+          "translationPt": "um pouco de / alguns"
+        },
+        {
+          "id": "b1-06-l1-v2",
+          "term": "any",
+          "sentence": "We don't have any vegetarian dishes today.",
+          "translationPt": "nenhum / algum (negativa, pergunta)"
+        },
+        {
+          "id": "b1-06-l1-v3",
+          "term": "a few",
+          "sentence": "I need a few minutes to decide.",
+          "translationPt": "alguns / poucos (contáveis)"
+        },
+        {
+          "id": "b1-06-l1-v4",
+          "term": "a little",
+          "sentence": "I'd like a little sugar in my coffee.",
+          "translationPt": "um pouco (incontáveis)"
+        },
+        {
+          "id": "b1-06-l1-v5",
+          "term": "the bill",
+          "sentence": "Could we have the bill, please?",
+          "translationPt": "a conta"
+        },
+        {
+          "id": "b1-06-l1-v6",
+          "term": "tap water",
+          "sentence": "Is tap water free here?",
+          "translationPt": "água da torneira"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-06-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"Could I have ___ water, please?\"",
+          "options": [
+            "some",
+            "any",
+            "many"
+          ],
+          "answer": "some",
+          "explanationPt": "Em pedidos e ofertas usamos SOME, mesmo sendo pergunta."
+        },
+        {
+          "id": "b1-06-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We don't have ___ vegetarian dishes today.",
+          "answer": "any",
+          "explanationPt": "Na negativa usamos ANY."
+        },
+        {
+          "id": "b1-06-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "I need a few minutes to decide.",
+          "options": [
+            "I need a few minutes to decide.",
+            "I need a little minutes to decide.",
+            "I need few minute to decide."
+          ],
+          "answer": "I need a few minutes to decide.",
+          "explanationPt": "Minutes é contável: A FEW minutes. A LITTLE é para incontáveis (sugar, time)."
+        },
+        {
+          "id": "b1-06-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Could we",
+            "have",
+            "the bill,",
+            "please?"
+          ],
+          "answer": "Could we have the bill, please?",
+          "explanationPt": "Pedido educado no restaurante: Could we have the bill, please?"
+        },
+        {
+          "id": "b1-06-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"I'd like ___ sugar in my coffee.\"",
+          "options": [
+            "a little",
+            "a few",
+            "many"
+          ],
+          "answer": "a little",
+          "explanationPt": "Sugar é incontável: A LITTLE sugar."
+        },
+        {
+          "id": "b1-06-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Is there ___ milk left?",
+          "options": [
+            "any",
+            "some",
+            "no"
+          ],
+          "answer": "any",
+          "explanationPt": "Pergunta comum (não é oferta): ANY."
+        }
+      ]
+    },
+    {
+      "id": "b1-06-l2",
+      "title": "Muito, pouco, nenhum",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b1-06-l2-v1",
+          "term": "How much",
+          "sentence": "How much is a ticket to the city center?",
+          "translationPt": "Quanto (custa / incontável)"
+        },
+        {
+          "id": "b1-06-l2-v2",
+          "term": "How many",
+          "sentence": "How many people are in your group?",
+          "translationPt": "Quantos (contável)"
+        },
+        {
+          "id": "b1-06-l2-v3",
+          "term": "a lot of",
+          "sentence": "There are a lot of options on the menu.",
+          "translationPt": "muitos / muito"
+        },
+        {
+          "id": "b1-06-l2-v4",
+          "term": "no",
+          "sentence": "There are no tables available right now.",
+          "translationPt": "nenhum"
+        },
+        {
+          "id": "b1-06-l2-v5",
+          "term": "enough",
+          "sentence": "Do we have enough time for dessert?",
+          "translationPt": "suficiente"
+        },
+        {
+          "id": "b1-06-l2-v6",
+          "term": "too much",
+          "sentence": "I ate too much at lunch.",
+          "translationPt": "demais"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-06-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"___ people are in your group?\"",
+          "options": [
+            "How many",
+            "How much",
+            "How long"
+          ],
+          "answer": "How many",
+          "explanationPt": "People é contável (plural): HOW MANY."
+        },
+        {
+          "id": "b1-06-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a pergunta.",
+          "sentence": "___ is a ticket to the city center?",
+          "answer": "How much",
+          "explanationPt": "Preço: HOW MUCH is...?"
+        },
+        {
+          "id": "b1-06-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "There are no tables available right now.",
+          "options": [
+            "Não há mesas livres agora",
+            "Há poucas mesas livres agora",
+            "As mesas estão reservadas para amanhã"
+          ],
+          "answer": "Não há mesas livres agora",
+          "explanationPt": "THERE ARE NO + substantivo = não há nenhum."
+        },
+        {
+          "id": "b1-06-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Do we have",
+            "enough time",
+            "for dessert?"
+          ],
+          "answer": "Do we have enough time for dessert?",
+          "explanationPt": "ENOUGH vem antes do substantivo: enough time."
+        },
+        {
+          "id": "b1-06-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "There are some tables available.",
+          "target": "negative",
+          "answer": "There aren't any tables available.",
+          "explanationPt": "Na negativa SOME vira ANY: there aren't any..."
+        },
+        {
+          "id": "b1-06-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I ate too ___ at lunch.",
+          "options": [
+            "much",
+            "many",
+            "enough"
+          ],
+          "answer": "much",
+          "explanationPt": "Quantidade de comida (incontável): TOO MUCH."
+        }
+      ]
+    }
+  ]
+}
