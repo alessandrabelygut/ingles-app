@@ -1,0 +1,238 @@
+{
+  "id": "b2-06",
+  "level": "B2",
+  "order": 6,
+  "title": "Protocolos na voz passiva",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Passive Voice (present)",
+  "lessons": [
+    {
+      "id": "b2-06-l1",
+      "title": "Como o procedimento é feito",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-06-l1-v1",
+          "term": "is placed",
+          "sentence": "Each logger is placed inside a container.",
+          "translationPt": "é colocado"
+        },
+        {
+          "id": "b2-06-l1-v2",
+          "term": "are positioned",
+          "sentence": "The containers are positioned on a fixed grid.",
+          "translationPt": "são posicionados"
+        },
+        {
+          "id": "b2-06-l1-v3",
+          "term": "is carried out",
+          "sentence": "The study is carried out with a full load.",
+          "translationPt": "é realizado"
+        },
+        {
+          "id": "b2-06-l1-v4",
+          "term": "are labelled",
+          "sentence": "The containers are labelled with their position.",
+          "translationPt": "são identificados"
+        },
+        {
+          "id": "b2-06-l1-v5",
+          "term": "is required",
+          "sentence": "A minimum of three measurements is required.",
+          "translationPt": "é exigido"
+        },
+        {
+          "id": "b2-06-l1-v6",
+          "term": "grid",
+          "sentence": "The loggers are distributed on a systematic grid.",
+          "translationPt": "grade / malha"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-06-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase na voz passiva.",
+          "options": [
+            "Each logger is placed inside a container.",
+            "Each logger places inside a container.",
+            "Each logger is place inside a container."
+          ],
+          "answer": "Each logger is placed inside a container.",
+          "explanationPt": "Passiva: BE + particípio (is placed)."
+        },
+        {
+          "id": "b2-06-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The containers are ___ with their position. (label)",
+          "answer": "labelled",
+          "explanationPt": "Particípio: labelled (britânico) / labeled (americano).",
+          "accept": [
+            "labeled"
+          ]
+        },
+        {
+          "id": "b2-06-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The study is carried out with a full load.",
+          "options": [
+            "The study is carried out with a full load.",
+            "The study carries out with a full load.",
+            "The study is carry out with a full load."
+          ],
+          "answer": "The study is carried out with a full load.",
+          "explanationPt": "CARRY OUT = realizar. Passiva: is carried out."
+        },
+        {
+          "id": "b2-06-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The loggers",
+            "are distributed",
+            "on a systematic grid"
+          ],
+          "answer": "The loggers are distributed on a systematic grid",
+          "explanationPt": "Passiva no plural: ARE + particípio."
+        },
+        {
+          "id": "b2-06-l1-e5",
+          "type": "transform",
+          "prompt": "Reescreva na VOZ PASSIVA.",
+          "source": "We place the loggers inside the containers.",
+          "target": "passive",
+          "answer": "The loggers are placed inside the containers.",
+          "explanationPt": "Na passiva, o objeto (the loggers) vira sujeito + ARE + particípio."
+        },
+        {
+          "id": "b2-06-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "A minimum ___ three measurements is required.",
+          "options": [
+            "of",
+            "for",
+            "from"
+          ],
+          "answer": "of",
+          "explanationPt": "A MINIMUM OF = um mínimo de."
+        }
+      ]
+    },
+    {
+      "id": "b2-06-l2",
+      "title": "Mais estruturas técnicas",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-06-l2-v1",
+          "term": "must be",
+          "sentence": "The hole must be as small as possible.",
+          "translationPt": "deve ser"
+        },
+        {
+          "id": "b2-06-l2-v2",
+          "term": "can be used",
+          "sentence": "The same containers can be used again.",
+          "translationPt": "podem ser usados"
+        },
+        {
+          "id": "b2-06-l2-v3",
+          "term": "is defined",
+          "sentence": "The minimal load is defined as one rack.",
+          "translationPt": "é definido"
+        },
+        {
+          "id": "b2-06-l2-v4",
+          "term": "is inserted",
+          "sentence": "The probe is inserted through the cap.",
+          "translationPt": "é inserida"
+        },
+        {
+          "id": "b2-06-l2-v5",
+          "term": "cap",
+          "sentence": "A small hole is made in the cap.",
+          "translationPt": "tampa"
+        },
+        {
+          "id": "b2-06-l2-v6",
+          "term": "to seal",
+          "sentence": "The septum seals around the sensor.",
+          "translationPt": "vedar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-06-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "The probe is inserted through the cap.",
+            "The probe inserted through the cap.",
+            "The probe is inserting through the cap."
+          ],
+          "answer": "The probe is inserted through the cap.",
+          "explanationPt": "Passiva presente: IS + particípio."
+        },
+        {
+          "id": "b2-06-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The hole must ___ as small as possible.",
+          "answer": "be",
+          "explanationPt": "Passiva com modal: MUST BE + particípio/adjetivo."
+        },
+        {
+          "id": "b2-06-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The minimal load is defined as one rack.",
+          "options": [
+            "A carga mínima é definida como um rack",
+            "A carga mínima tem dez racks",
+            "Um rack é sempre carregado primeiro"
+          ],
+          "answer": "A carga mínima é definida como um rack",
+          "explanationPt": "IS DEFINED AS = é definido como."
+        },
+        {
+          "id": "b2-06-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The same containers",
+            "can be used",
+            "again"
+          ],
+          "answer": "The same containers can be used again",
+          "explanationPt": "Modal + BE + particípio: can be used."
+        },
+        {
+          "id": "b2-06-l2-e5",
+          "type": "transform",
+          "prompt": "Reescreva na VOZ PASSIVA.",
+          "source": "Someone makes a small hole in the cap.",
+          "target": "passive",
+          "answer": "A small hole is made in the cap.",
+          "explanationPt": "Quando não importa quem faz, use a passiva: IS MADE."
+        },
+        {
+          "id": "b2-06-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The probe is inserted ___ the cap.",
+          "options": [
+            "through",
+            "across",
+            "over"
+          ],
+          "answer": "through",
+          "explanationPt": "Atravessando a tampa: THROUGH."
+        }
+      ]
+    }
+  ]
+}

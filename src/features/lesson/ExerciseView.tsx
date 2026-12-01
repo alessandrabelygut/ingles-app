@@ -4,7 +4,7 @@ import { checkAnswer, shuffle } from '../../core/exercises/check'
 import { speak, speechAvailable } from '../../core/speech'
 import { loadSettings } from '../../settings'
 
-const formLabel = { affirmative: 'afirmativa', negative: 'negativa', question: 'pergunta' }
+const formLabel = { affirmative: 'afirmativa', negative: 'negativa', question: 'pergunta', passive: 'voz passiva' }
 
 interface Props {
   exercise: Exercise

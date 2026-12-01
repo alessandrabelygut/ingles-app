@@ -1,0 +1,241 @@
+{
+  "id": "b2-12",
+  "level": "B2",
+  "order": 12,
+  "title": "Phrasal verbs da viagem",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Phrasal Verbs I",
+  "lessons": [
+    {
+      "id": "b2-12-l1",
+      "title": "Em trânsito",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-12-l1-v1",
+          "term": "to check in",
+          "sentence": "We checked in at the hotel at 6 p.m.",
+          "translationPt": "fazer check-in"
+        },
+        {
+          "id": "b2-12-l1-v2",
+          "term": "to check out",
+          "sentence": "We have to check out by eleven.",
+          "translationPt": "fazer check-out"
+        },
+        {
+          "id": "b2-12-l1-v3",
+          "term": "to set off",
+          "sentence": "We set off early to avoid traffic.",
+          "translationPt": "partir / sair"
+        },
+        {
+          "id": "b2-12-l1-v4",
+          "term": "to get on",
+          "sentence": "Get on the train at platform 4.",
+          "translationPt": "embarcar (trem, ônibus)"
+        },
+        {
+          "id": "b2-12-l1-v5",
+          "term": "to get off",
+          "sentence": "Get off at the third stop.",
+          "translationPt": "descer"
+        },
+        {
+          "id": "b2-12-l1-v6",
+          "term": "to take off",
+          "sentence": "The plane took off thirty minutes late.",
+          "translationPt": "decolar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-12-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"Get ___ at the third stop.\"",
+          "options": [
+            "off",
+            "out",
+            "down"
+          ],
+          "answer": "off",
+          "explanationPt": "Descer de trem/ônibus: GET OFF. Entrar: GET ON."
+        },
+        {
+          "id": "b2-12-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We have to check ___ by eleven.",
+          "answer": "out",
+          "explanationPt": "Sair do hotel: CHECK OUT."
+        },
+        {
+          "id": "b2-12-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The plane took off thirty minutes late.",
+          "options": [
+            "The plane took off thirty minutes late.",
+            "The plane took out thirty minutes late.",
+            "The plane take off thirty minutes late."
+          ],
+          "answer": "The plane took off thirty minutes late.",
+          "explanationPt": "TAKE OFF = decolar. Passado: took off."
+        },
+        {
+          "id": "b2-12-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We",
+            "set off",
+            "early",
+            "to avoid traffic"
+          ],
+          "answer": "We set off early to avoid traffic",
+          "explanationPt": "SET OFF = partir para uma viagem."
+        },
+        {
+          "id": "b2-12-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Entrar num táxi:",
+          "options": [
+            "Get into the taxi.",
+            "Get on the taxi.",
+            "Get off the taxi."
+          ],
+          "answer": "Get into the taxi.",
+          "explanationPt": "Carro/táxi: GET INTO / GET OUT OF. Trem/ônibus/avião: GET ON / GET OFF."
+        },
+        {
+          "id": "b2-12-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Get ___ the train at platform 4.",
+          "options": [
+            "on",
+            "in",
+            "up"
+          ],
+          "answer": "on",
+          "explanationPt": "Embarcar no trem: GET ON."
+        }
+      ]
+    },
+    {
+      "id": "b2-12-l2",
+      "title": "Resolvendo coisas",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-12-l2-v1",
+          "term": "to look for",
+          "sentence": "I'm looking for the ticket office.",
+          "translationPt": "procurar"
+        },
+        {
+          "id": "b2-12-l2-v2",
+          "term": "to fill in",
+          "sentence": "Please fill in this form.",
+          "translationPt": "preencher"
+        },
+        {
+          "id": "b2-12-l2-v3",
+          "term": "to run out of",
+          "sentence": "My phone ran out of battery.",
+          "translationPt": "acabar (algo)"
+        },
+        {
+          "id": "b2-12-l2-v4",
+          "term": "to pick up",
+          "sentence": "You can pick up the keys at reception.",
+          "translationPt": "pegar / retirar"
+        },
+        {
+          "id": "b2-12-l2-v5",
+          "term": "to drop off",
+          "sentence": "I dropped off the rental car at the airport.",
+          "translationPt": "deixar / entregar"
+        },
+        {
+          "id": "b2-12-l2-v6",
+          "term": "to find out",
+          "sentence": "Let me find out what time the shop opens.",
+          "translationPt": "descobrir"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-12-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"My phone ran ___ of battery.\"",
+          "options": [
+            "out",
+            "off",
+            "away"
+          ],
+          "answer": "out",
+          "explanationPt": "RUN OUT OF = acabar (a bateria, o dinheiro)."
+        },
+        {
+          "id": "b2-12-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Please fill ___ this form.",
+          "answer": "in",
+          "explanationPt": "FILL IN (britânico) / FILL OUT (americano) = preencher.",
+          "accept": [
+            "out"
+          ]
+        },
+        {
+          "id": "b2-12-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I dropped off the rental car at the airport.",
+          "options": [
+            "Devolvi o carro alugado no aeroporto",
+            "Peguei o carro alugado no aeroporto",
+            "Bati o carro no aeroporto"
+          ],
+          "answer": "Devolvi o carro alugado no aeroporto",
+          "explanationPt": "DROP OFF = deixar/entregar."
+        },
+        {
+          "id": "b2-12-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'm looking for",
+            "the ticket office"
+          ],
+          "answer": "I'm looking for the ticket office",
+          "explanationPt": "LOOK FOR = procurar."
+        },
+        {
+          "id": "b2-12-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "I can pick up the keys at reception.",
+          "target": "question",
+          "answer": "Can I pick up the keys at reception?",
+          "explanationPt": "Pergunta com CAN: inverta: Can I...?"
+        },
+        {
+          "id": "b2-12-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Let me find ___ what time the shop opens.",
+          "options": [
+            "out",
+            "up",
+            "off"
+          ],
+          "answer": "out",
+          "explanationPt": "FIND OUT = descobrir (uma informação)."
+        }
+      ]
+    }
+  ]
+}

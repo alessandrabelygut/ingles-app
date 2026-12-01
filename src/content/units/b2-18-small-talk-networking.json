@@ -1,0 +1,241 @@
+{
+  "id": "b2-18",
+  "level": "B2",
+  "order": 18,
+  "title": "Small talk e networking",
+  "theme": "daily",
+  "source": "original",
+  "grammar": "Question tags + conversation skills",
+  "lessons": [
+    {
+      "id": "b2-18-l1",
+      "title": "Puxando conversa",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-18-l1-v1",
+          "term": "question tag",
+          "sentence": "It's cold today, isn't it?",
+          "translationPt": "pergunta de confirmação (né?)"
+        },
+        {
+          "id": "b2-18-l1-v2",
+          "term": "How was your flight",
+          "sentence": "How was your flight?",
+          "translationPt": "Como foi o voo"
+        },
+        {
+          "id": "b2-18-l1-v3",
+          "term": "to get to know",
+          "sentence": "It's nice to get to know the team.",
+          "translationPt": "conhecer (melhor)"
+        },
+        {
+          "id": "b2-18-l1-v4",
+          "term": "to come from",
+          "sentence": "Where do you come from originally?",
+          "translationPt": "vir de / ser de"
+        },
+        {
+          "id": "b2-18-l1-v5",
+          "term": "by the way",
+          "sentence": "By the way, I'm from the Brazil team.",
+          "translationPt": "a propósito"
+        },
+        {
+          "id": "b2-18-l1-v6",
+          "term": "to keep in touch",
+          "sentence": "Let's keep in touch.",
+          "translationPt": "manter contato"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-18-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"It's cold today, ___?\"",
+          "options": [
+            "isn't it",
+            "doesn't it",
+            "is it"
+          ],
+          "answer": "isn't it",
+          "explanationPt": "Question tag: frase afirmativa com IS → tag negativa ISN'T IT?"
+        },
+        {
+          "id": "b2-18-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "You work in validation, ___ you?",
+          "answer": "don't",
+          "explanationPt": "Afirmativa com verbo comum (work) → DON'T you?"
+        },
+        {
+          "id": "b2-18-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "How was your flight?",
+          "options": [
+            "How was your flight?",
+            "How was your fly?",
+            "How did your flight?"
+          ],
+          "answer": "How was your flight?",
+          "explanationPt": "Pergunta clássica de small talk: How was your flight?"
+        },
+        {
+          "id": "b2-18-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "It's nice",
+            "to get to know",
+            "the team"
+          ],
+          "answer": "It's nice to get to know the team",
+          "explanationPt": "GET TO KNOW = conhecer (aos poucos)."
+        },
+        {
+          "id": "b2-18-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"You haven't been to Brazil, ___?\"",
+          "options": [
+            "have you",
+            "haven't you",
+            "did you"
+          ],
+          "answer": "have you",
+          "explanationPt": "Frase negativa → tag afirmativa: have you?"
+        },
+        {
+          "id": "b2-18-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Let's keep ___ touch.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in",
+          "explanationPt": "KEEP IN TOUCH = manter contato."
+        }
+      ]
+    },
+    {
+      "id": "b2-18-l2",
+      "title": "Mantendo a conversa",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-18-l2-v1",
+          "term": "Really?",
+          "sentence": "Really? That sounds interesting.",
+          "translationPt": "Sério?"
+        },
+        {
+          "id": "b2-18-l2-v2",
+          "term": "That sounds",
+          "sentence": "That sounds like a great plan.",
+          "translationPt": "Parece"
+        },
+        {
+          "id": "b2-18-l2-v3",
+          "term": "What about you",
+          "sentence": "I've been here since Monday. What about you?",
+          "translationPt": "E você?"
+        },
+        {
+          "id": "b2-18-l2-v4",
+          "term": "to catch",
+          "sentence": "Sorry, I didn't catch your name.",
+          "translationPt": "entender / pegar (o que foi dito)"
+        },
+        {
+          "id": "b2-18-l2-v5",
+          "term": "Could you say that again",
+          "sentence": "Could you say that again, please? It was too fast for me.",
+          "translationPt": "Pode repetir"
+        },
+        {
+          "id": "b2-18-l2-v6",
+          "term": "nice talking to you",
+          "sentence": "It was nice talking to you.",
+          "translationPt": "foi bom conversar com você"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-18-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Você não entendeu o nome da pessoa:",
+          "options": [
+            "Sorry, I didn't catch your name.",
+            "Sorry, I didn't take your name.",
+            "Sorry, I don't caught your name."
+          ],
+          "answer": "Sorry, I didn't catch your name.",
+          "explanationPt": "CATCH = entender o que foi dito."
+        },
+        {
+          "id": "b2-18-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "That ___ like a great plan. (parece)",
+          "answer": "sounds",
+          "explanationPt": "THAT SOUNDS + adjetivo / LIKE + substantivo."
+        },
+        {
+          "id": "b2-18-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Could you say that again, please? It was too fast for me.",
+          "options": [
+            "Pode repetir? Foi rápido demais para mim",
+            "Pode falar mais alto?",
+            "Eu já entendi, obrigado"
+          ],
+          "answer": "Pode repetir? Foi rápido demais para mim",
+          "explanationPt": "Pedir para repetir é normal e educado."
+        },
+        {
+          "id": "b2-18-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I've been here",
+            "since Monday.",
+            "What about you?"
+          ],
+          "answer": "I've been here since Monday. What about you?",
+          "explanationPt": "WHAT ABOUT YOU? devolve a pergunta."
+        },
+        {
+          "id": "b2-18-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Como encerrar a conversa com simpatia?",
+          "options": [
+            "It was nice talking to you.",
+            "It was nice to talk with you yesterday.",
+            "Nice talking you."
+          ],
+          "answer": "It was nice talking to you.",
+          "explanationPt": "Despedida: It was nice talking to you."
+        },
+        {
+          "id": "b2-18-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "It was nice talking ___ you.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": "to",
+          "explanationPt": "TALK TO (ou WITH) someone."
+        }
+      ]
+    }
+  ]
+}

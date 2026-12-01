@@ -1,0 +1,239 @@
+{
+  "id": "b2-02",
+  "level": "B2",
+  "order": 2,
+  "title": "Apresentação profissional",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Present Perfect with since / for",
+  "lessons": [
+    {
+      "id": "b2-02-l1",
+      "title": "Há quanto tempo?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-02-l1-v1",
+          "term": "How long have you",
+          "sentence": "How long have you worked in validation?",
+          "translationPt": "Há quanto tempo você"
+        },
+        {
+          "id": "b2-02-l1-v2",
+          "term": "for",
+          "sentence": "I've worked here for eight years.",
+          "translationPt": "há (duração)"
+        },
+        {
+          "id": "b2-02-l1-v3",
+          "term": "since",
+          "sentence": "I've been in this role since 2021.",
+          "translationPt": "desde"
+        },
+        {
+          "id": "b2-02-l1-v4",
+          "term": "role",
+          "sentence": "My role is to plan and review validation studies.",
+          "translationPt": "função / cargo"
+        },
+        {
+          "id": "b2-02-l1-v5",
+          "term": "to be in charge of",
+          "sentence": "I'm in charge of thermal validation.",
+          "translationPt": "ser responsável por"
+        },
+        {
+          "id": "b2-02-l1-v6",
+          "term": "background",
+          "sentence": "My background is in chemical engineering.",
+          "translationPt": "formação / experiência"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-02-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"I've worked here ___ eight years.\"",
+          "options": [
+            "for",
+            "since",
+            "during"
+          ],
+          "answer": "for",
+          "explanationPt": "Duração (8 anos): FOR. Ponto de início (2021): SINCE."
+        },
+        {
+          "id": "b2-02-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I've been in this role ___ 2021.",
+          "answer": "since",
+          "explanationPt": "Ponto no tempo: SINCE."
+        },
+        {
+          "id": "b2-02-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "How long have you worked in validation?",
+          "options": [
+            "How long have you worked in validation?",
+            "How long do you work in validation?",
+            "How long did you worked in validation?"
+          ],
+          "answer": "How long have you worked in validation?",
+          "explanationPt": "Ação que começou no passado e continua: HOW LONG HAVE YOU + particípio."
+        },
+        {
+          "id": "b2-02-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'm",
+            "in charge of",
+            "thermal validation"
+          ],
+          "answer": "I'm in charge of thermal validation",
+          "explanationPt": "BE IN CHARGE OF = ser responsável por."
+        },
+        {
+          "id": "b2-02-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Como dizer \"Trabalho aqui há 8 anos\"?",
+          "options": [
+            "I've worked here for eight years.",
+            "I work here for eight years.",
+            "I work here since eight years."
+          ],
+          "answer": "I've worked here for eight years.",
+          "explanationPt": "Erro comum de brasileiro: com duração até hoje, use Present Perfect + FOR."
+        },
+        {
+          "id": "b2-02-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "My background is ___ chemical engineering.",
+          "options": [
+            "in",
+            "on",
+            "of"
+          ],
+          "answer": "in",
+          "explanationPt": "Formação EM uma área: background IN."
+        }
+      ]
+    },
+    {
+      "id": "b2-02-l2",
+      "title": "Falando da sua experiência",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-02-l2-v1",
+          "term": "to be responsible for",
+          "sentence": "I've been responsible for the sterilization area since 2022.",
+          "translationPt": "ser responsável por"
+        },
+        {
+          "id": "b2-02-l2-v2",
+          "term": "team",
+          "sentence": "I've led a team of four technicians for two years.",
+          "translationPt": "equipe"
+        },
+        {
+          "id": "b2-02-l2-v3",
+          "term": "to lead",
+          "sentence": "I lead the mapping studies in our plant.",
+          "translationPt": "liderar"
+        },
+        {
+          "id": "b2-02-l2-v4",
+          "term": "expertise",
+          "sentence": "Her expertise is temperature mapping.",
+          "translationPt": "especialidade"
+        },
+        {
+          "id": "b2-02-l2-v5",
+          "term": "to join",
+          "sentence": "I joined the company in 2018.",
+          "translationPt": "entrar (na empresa)"
+        },
+        {
+          "id": "b2-02-l2-v6",
+          "term": "ever since",
+          "sentence": "I've loved this job ever since.",
+          "translationPt": "desde então"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-02-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "I joined the company in 2018.",
+            "I've joined the company in 2018.",
+            "I have join the company in 2018."
+          ],
+          "answer": "I joined the company in 2018.",
+          "explanationPt": "Data exata (in 2018): Simple Past."
+        },
+        {
+          "id": "b2-02-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I've ___ a team of four technicians for two years. (lead)",
+          "answer": "led",
+          "explanationPt": "Particípio de LEAD: LED."
+        },
+        {
+          "id": "b2-02-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Her expertise is temperature mapping.",
+          "options": [
+            "A especialidade dela é mapeamento de temperatura",
+            "Ela é especialista em calibração",
+            "Ela aprendeu mapeamento recentemente"
+          ],
+          "answer": "A especialidade dela é mapeamento de temperatura",
+          "explanationPt": "EXPERTISE = especialidade, conhecimento profundo."
+        },
+        {
+          "id": "b2-02-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I've been",
+            "responsible for",
+            "the sterilization area",
+            "since 2022"
+          ],
+          "answer": "I've been responsible for the sterilization area since 2022",
+          "explanationPt": "BE RESPONSIBLE FOR + área."
+        },
+        {
+          "id": "b2-02-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "She has worked here since 2015.",
+          "target": "question",
+          "answer": "Has she worked here since 2015?",
+          "explanationPt": "Pergunta: HAS + she + particípio."
+        },
+        {
+          "id": "b2-02-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I've loved this job ever ___.",
+          "options": [
+            "since",
+            "for",
+            "ago"
+          ],
+          "answer": "since",
+          "explanationPt": "EVER SINCE = desde então."
+        }
+      ]
+    }
+  ]
+}

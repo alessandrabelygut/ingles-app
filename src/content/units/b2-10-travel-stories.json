@@ -1,0 +1,238 @@
+{
+  "id": "b2-10",
+  "level": "B2",
+  "order": 10,
+  "title": "Contando uma história de viagem",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Past Perfect",
+  "lessons": [
+    {
+      "id": "b2-10-l1",
+      "title": "Já tinha acontecido",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-10-l1-v1",
+          "term": "had already left",
+          "sentence": "When we arrived, the train had already left.",
+          "translationPt": "já tinha partido"
+        },
+        {
+          "id": "b2-10-l1-v2",
+          "term": "by the time",
+          "sentence": "By the time I got to the gate, they had closed it.",
+          "translationPt": "quando / até o momento em que"
+        },
+        {
+          "id": "b2-10-l1-v3",
+          "term": "had forgotten",
+          "sentence": "I realised I had forgotten my adapter.",
+          "translationPt": "tinha esquecido"
+        },
+        {
+          "id": "b2-10-l1-v4",
+          "term": "adapter",
+          "sentence": "Germany uses a different plug, so bring an adapter.",
+          "translationPt": "adaptador"
+        },
+        {
+          "id": "b2-10-l1-v5",
+          "term": "boarding",
+          "sentence": "Boarding had started before I arrived.",
+          "translationPt": "embarque"
+        },
+        {
+          "id": "b2-10-l1-v6",
+          "term": "before",
+          "sentence": "I had never seen snow before that trip.",
+          "translationPt": "antes"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-10-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Duas ações no passado; a primeira aconteceu antes:",
+          "options": [
+            "When we arrived, the train had already left.",
+            "When we arrived, the train has already left.",
+            "When we had arrived, the train left already."
+          ],
+          "answer": "When we arrived, the train had already left.",
+          "explanationPt": "Ação mais antiga: HAD + particípio (Past Perfect)."
+        },
+        {
+          "id": "b2-10-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I realised I had ___ my adapter. (forget)",
+          "answer": "forgotten",
+          "explanationPt": "Particípio de FORGET: FORGOTTEN."
+        },
+        {
+          "id": "b2-10-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "By the time I got to the gate, they had closed it.",
+          "options": [
+            "By the time I got to the gate, they had closed it.",
+            "By the time I got to the gate, they closed it before.",
+            "By the time I get to the gate, they had close it."
+          ],
+          "answer": "By the time I got to the gate, they had closed it.",
+          "explanationPt": "BY THE TIME + passado simples, Past Perfect na outra parte."
+        },
+        {
+          "id": "b2-10-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I had never",
+            "seen snow",
+            "before that trip"
+          ],
+          "answer": "I had never seen snow before that trip",
+          "explanationPt": "Experiência até um ponto do passado: HAD NEVER + particípio."
+        },
+        {
+          "id": "b2-10-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "Boarding had started.",
+          "target": "question",
+          "answer": "Had boarding started?",
+          "explanationPt": "Pergunta: HAD + sujeito + particípio."
+        },
+        {
+          "id": "b2-10-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Germany uses a different plug, ___ bring an adapter.",
+          "options": [
+            "so",
+            "because",
+            "although"
+          ],
+          "answer": "so",
+          "explanationPt": "Resultado: SO."
+        }
+      ]
+    },
+    {
+      "id": "b2-10-l2",
+      "title": "Narrando com sequência",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-10-l2-v1",
+          "term": "first",
+          "sentence": "First, we checked in at the hotel.",
+          "translationPt": "primeiro"
+        },
+        {
+          "id": "b2-10-l2-v2",
+          "term": "then",
+          "sentence": "Then we went out for dinner.",
+          "translationPt": "depois"
+        },
+        {
+          "id": "b2-10-l2-v3",
+          "term": "eventually",
+          "sentence": "Eventually, we found a taxi.",
+          "translationPt": "finalmente / por fim"
+        },
+        {
+          "id": "b2-10-l2-v4",
+          "term": "meanwhile",
+          "sentence": "Meanwhile, my colleague was waiting at the station.",
+          "translationPt": "enquanto isso"
+        },
+        {
+          "id": "b2-10-l2-v5",
+          "term": "it turned out",
+          "sentence": "It turned out that the hotel had overbooked.",
+          "translationPt": "acabou que / descobrimos que"
+        },
+        {
+          "id": "b2-10-l2-v6",
+          "term": "to overbook",
+          "sentence": "The airline had overbooked the flight.",
+          "translationPt": "vender acima da capacidade"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-10-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "O que significa \"eventually\"?",
+          "options": [
+            "Finalmente / no fim",
+            "Eventualmente / às vezes",
+            "Imediatamente"
+          ],
+          "answer": "Finalmente / no fim",
+          "explanationPt": "Falso cognato: EVENTUALLY = no fim, finalmente."
+        },
+        {
+          "id": "b2-10-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "It turned ___ that the hotel had overbooked.",
+          "answer": "out",
+          "explanationPt": "IT TURNED OUT THAT = acabou que, descobriu-se que."
+        },
+        {
+          "id": "b2-10-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Meanwhile, my colleague was waiting at the station.",
+          "options": [
+            "Enquanto isso, meu colega esperava na estação",
+            "Depois, meu colega foi para a estação",
+            "Meu colega nunca chegou à estação"
+          ],
+          "answer": "Enquanto isso, meu colega esperava na estação",
+          "explanationPt": "MEANWHILE = enquanto isso."
+        },
+        {
+          "id": "b2-10-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The airline",
+            "had overbooked",
+            "the flight"
+          ],
+          "answer": "The airline had overbooked the flight",
+          "explanationPt": "Past Perfect: had overbooked (antes do problema)."
+        },
+        {
+          "id": "b2-10-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Escolha a ordem natural de uma história:",
+          "options": [
+            "First we checked in, then we went out, and eventually we went to bed.",
+            "Eventually we checked in, first we went out.",
+            "Then we checked in, first we went to bed."
+          ],
+          "answer": "First we checked in, then we went out, and eventually we went to bed.",
+          "explanationPt": "Sequência: FIRST → THEN → EVENTUALLY/FINALLY."
+        },
+        {
+          "id": "b2-10-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "___, we found a taxi after waiting an hour.",
+          "options": [
+            "Eventually",
+            "Actually",
+            "Currently"
+          ],
+          "answer": "Eventually",
+          "explanationPt": "EVENTUALLY = depois de muito tempo, finalmente."
+        }
+      ]
+    }
+  ]
+}

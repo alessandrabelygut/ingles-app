@@ -1,0 +1,239 @@
+{
+  "id": "b2-17",
+  "level": "B2",
+  "order": 17,
+  "title": "Saúde no exterior",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Describing symptoms + have/get",
+  "lessons": [
+    {
+      "id": "b2-17-l1",
+      "title": "Na farmácia",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-17-l1-v1",
+          "term": "headache",
+          "sentence": "I've had a headache since this morning.",
+          "translationPt": "dor de cabeça"
+        },
+        {
+          "id": "b2-17-l1-v2",
+          "term": "sore throat",
+          "sentence": "I have a sore throat and a slight fever.",
+          "translationPt": "dor de garganta"
+        },
+        {
+          "id": "b2-17-l1-v3",
+          "term": "painkiller",
+          "sentence": "Do you have any painkillers?",
+          "translationPt": "analgésico"
+        },
+        {
+          "id": "b2-17-l1-v4",
+          "term": "prescription",
+          "sentence": "Do I need a prescription for this?",
+          "translationPt": "receita médica"
+        },
+        {
+          "id": "b2-17-l1-v5",
+          "term": "allergic",
+          "sentence": "I'm allergic to penicillin.",
+          "translationPt": "alérgico"
+        },
+        {
+          "id": "b2-17-l1-v6",
+          "term": "twice a day",
+          "sentence": "Take one tablet twice a day after meals.",
+          "translationPt": "duas vezes ao dia"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-17-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Como dizer \"Estou com dor de cabeça desde cedo\"?",
+          "options": [
+            "I've had a headache since this morning.",
+            "I have headache since this morning.",
+            "I am with headache since morning."
+          ],
+          "answer": "I've had a headache since this morning.",
+          "explanationPt": "Sintoma que continua: Present Perfect + SINCE. E \"estar com dor\" = HAVE a headache."
+        },
+        {
+          "id": "b2-17-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I'm allergic ___ penicillin.",
+          "answer": "to",
+          "explanationPt": "ALLERGIC TO = alérgico a."
+        },
+        {
+          "id": "b2-17-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Do I need a prescription for this?",
+          "options": [
+            "Do I need a prescription for this?",
+            "Do I need a recipe for this?",
+            "I need prescription for this?"
+          ],
+          "answer": "Do I need a prescription for this?",
+          "explanationPt": "Receita médica = PRESCRIPTION. RECIPE é receita de comida!"
+        },
+        {
+          "id": "b2-17-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Take one tablet",
+            "twice a day",
+            "after meals"
+          ],
+          "answer": "Take one tablet twice a day after meals",
+          "explanationPt": "Instrução de remédio no imperativo."
+        },
+        {
+          "id": "b2-17-l1-e5",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I have a sore throat and a slight fever.",
+          "options": [
+            "Estou com dor de garganta e um pouco de febre",
+            "Estou com tosse e dor nas costas",
+            "Estou com dor de estômago"
+          ],
+          "answer": "Estou com dor de garganta e um pouco de febre",
+          "explanationPt": "SORE THROAT = dor de garganta. SLIGHT = leve."
+        },
+        {
+          "id": "b2-17-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Do you have ___ painkillers?",
+          "options": [
+            "any",
+            "some of",
+            "a"
+          ],
+          "answer": "any",
+          "explanationPt": "Pergunta: ANY."
+        }
+      ]
+    },
+    {
+      "id": "b2-17-l2",
+      "title": "No médico ou em emergência",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-17-l2-v1",
+          "term": "to hurt",
+          "sentence": "My back hurts when I walk.",
+          "translationPt": "doer"
+        },
+        {
+          "id": "b2-17-l2-v2",
+          "term": "to feel dizzy",
+          "sentence": "I feel dizzy and tired.",
+          "translationPt": "sentir tontura"
+        },
+        {
+          "id": "b2-17-l2-v3",
+          "term": "appointment",
+          "sentence": "I would like to make an appointment.",
+          "translationPt": "consulta / horário"
+        },
+        {
+          "id": "b2-17-l2-v4",
+          "term": "health insurance",
+          "sentence": "Here is my travel health insurance.",
+          "translationPt": "seguro saúde"
+        },
+        {
+          "id": "b2-17-l2-v5",
+          "term": "emergency number",
+          "sentence": "The emergency number in Europe is 112.",
+          "translationPt": "número de emergência"
+        },
+        {
+          "id": "b2-17-l2-v6",
+          "term": "to get worse",
+          "sentence": "If it gets worse, go to the hospital.",
+          "translationPt": "piorar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-17-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "My back hurts when I walk.",
+            "My back is hurting me when I am walk.",
+            "I hurt my back when walk."
+          ],
+          "answer": "My back hurts when I walk.",
+          "explanationPt": "HURT = doer: my back hurts."
+        },
+        {
+          "id": "b2-17-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I would like to make an ___. (consulta)",
+          "answer": "appointment",
+          "explanationPt": "APPOINTMENT = consulta marcada."
+        },
+        {
+          "id": "b2-17-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "If it gets worse, go to the hospital.",
+          "options": [
+            "Se piorar, vá ao hospital",
+            "Se melhorar, volte ao hotel",
+            "Vá ao hospital agora"
+          ],
+          "answer": "Se piorar, vá ao hospital",
+          "explanationPt": "GET WORSE = piorar. GET BETTER = melhorar."
+        },
+        {
+          "id": "b2-17-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Here is",
+            "my travel",
+            "health insurance"
+          ],
+          "answer": "Here is my travel health insurance",
+          "explanationPt": "Mostre o seguro: Here is my..."
+        },
+        {
+          "id": "b2-17-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I feel dizzy.",
+          "target": "negative",
+          "answer": "I don't feel dizzy.",
+          "explanationPt": "Negativa no presente: DON'T + verbo."
+        },
+        {
+          "id": "b2-17-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The emergency number ___ Europe is 112.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in",
+          "explanationPt": "Continente/país: IN Europe."
+        }
+      ]
+    }
+  ]
+}

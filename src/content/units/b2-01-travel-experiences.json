@@ -1,0 +1,234 @@
+{
+  "id": "b2-01",
+  "level": "B2",
+  "order": 1,
+  "title": "Experiências de viagem",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Present Perfect (experiences)",
+  "lessons": [
+    {
+      "id": "b2-01-l1",
+      "title": "Você já…?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-01-l1-v1",
+          "term": "Have you ever",
+          "sentence": "Have you ever been to Germany?",
+          "translationPt": "Você já"
+        },
+        {
+          "id": "b2-01-l1-v2",
+          "term": "I've never",
+          "sentence": "I've never tried German beer.",
+          "translationPt": "eu nunca"
+        },
+        {
+          "id": "b2-01-l1-v3",
+          "term": "been to",
+          "sentence": "She's been to Berlin twice.",
+          "translationPt": "ido a / estado em"
+        },
+        {
+          "id": "b2-01-l1-v4",
+          "term": "jet lag",
+          "sentence": "I've never had such bad jet lag.",
+          "translationPt": "jet lag / fuso"
+        },
+        {
+          "id": "b2-01-l1-v5",
+          "term": "abroad",
+          "sentence": "Have you ever worked abroad?",
+          "translationPt": "no exterior"
+        },
+        {
+          "id": "b2-01-l1-v6",
+          "term": "so far",
+          "sentence": "I've visited three cities so far.",
+          "translationPt": "até agora"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-01-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Pergunta sobre experiência de vida:",
+          "options": [
+            "Have you ever been to Germany?",
+            "Did you ever went to Germany?",
+            "Have you ever go to Germany?"
+          ],
+          "answer": "Have you ever been to Germany?",
+          "explanationPt": "Experiência (sem data): HAVE + EVER + particípio."
+        },
+        {
+          "id": "b2-01-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I've never ___ German beer. (try)",
+          "answer": "tried",
+          "explanationPt": "Present Perfect: have + particípio (tried)."
+        },
+        {
+          "id": "b2-01-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "She's been to Berlin twice.",
+          "options": [
+            "She's been to Berlin twice.",
+            "She's gone to Berlin twice.",
+            "She was to Berlin twice."
+          ],
+          "answer": "She's been to Berlin twice.",
+          "explanationPt": "BEEN TO = foi e voltou. GONE TO = foi e ainda está lá."
+        },
+        {
+          "id": "b2-01-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I've visited",
+            "three cities",
+            "so far"
+          ],
+          "answer": "I've visited three cities so far",
+          "explanationPt": "SO FAR = até agora (período ainda aberto)."
+        },
+        {
+          "id": "b2-01-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "You have worked abroad.",
+          "target": "question",
+          "answer": "Have you worked abroad?",
+          "explanationPt": "Pergunta: HAVE + sujeito + particípio."
+        },
+        {
+          "id": "b2-01-l1-e6",
+          "type": "multipleChoice",
+          "prompt": "Com data definida, qual tempo verbal?",
+          "options": [
+            "I went to Munich last year.",
+            "I've gone to Munich last year.",
+            "I've been to Munich last year."
+          ],
+          "answer": "I went to Munich last year.",
+          "explanationPt": "Com LAST YEAR, YESTERDAY etc. use Simple Past."
+        }
+      ]
+    },
+    {
+      "id": "b2-01-l2",
+      "title": "Contando experiências",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-01-l2-v1",
+          "term": "the best",
+          "sentence": "It's the best trip I've ever taken.",
+          "translationPt": "o melhor"
+        },
+        {
+          "id": "b2-01-l2-v2",
+          "term": "to try",
+          "sentence": "I've tried many local dishes.",
+          "translationPt": "experimentar"
+        },
+        {
+          "id": "b2-01-l2-v3",
+          "term": "once",
+          "sentence": "I've only flown business class once.",
+          "translationPt": "uma vez"
+        },
+        {
+          "id": "b2-01-l2-v4",
+          "term": "the first time",
+          "sentence": "It's the first time I've used the S-Bahn.",
+          "translationPt": "a primeira vez"
+        },
+        {
+          "id": "b2-01-l2-v5",
+          "term": "memorable",
+          "sentence": "The trip to the Alps was memorable.",
+          "translationPt": "memorável"
+        },
+        {
+          "id": "b2-01-l2-v6",
+          "term": "to miss",
+          "sentence": "I've missed a flight only once in my life.",
+          "translationPt": "perder (voo)"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-01-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"It's the best trip I ___.\"",
+          "options": [
+            "'ve ever taken",
+            "ever took",
+            "have ever take"
+          ],
+          "answer": "'ve ever taken",
+          "explanationPt": "Superlativo + Present Perfect: the best ... I have ever + particípio."
+        },
+        {
+          "id": "b2-01-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "It's the first time I've ___ the S-Bahn. (use)",
+          "answer": "used",
+          "explanationPt": "THE FIRST TIME pede Present Perfect."
+        },
+        {
+          "id": "b2-01-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I've only flown business class once.",
+          "options": [
+            "Só viajei de executiva uma vez",
+            "Nunca viajei de executiva",
+            "Sempre viajo de executiva"
+          ],
+          "answer": "Só viajei de executiva uma vez",
+          "explanationPt": "ONLY ... ONCE = só uma vez."
+        },
+        {
+          "id": "b2-01-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I've tried",
+            "many",
+            "local dishes"
+          ],
+          "answer": "I've tried many local dishes",
+          "explanationPt": "TRY = experimentar (comida)."
+        },
+        {
+          "id": "b2-01-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I've missed a flight.",
+          "target": "negative",
+          "answer": "I haven't missed a flight.",
+          "explanationPt": "Negativa: HAVEN'T + particípio."
+        },
+        {
+          "id": "b2-01-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "It's the best trip I've ___ taken.",
+          "options": [
+            "ever",
+            "never",
+            "already"
+          ],
+          "answer": "ever",
+          "explanationPt": "EVER com superlativo: the best I have ever..."
+        }
+      ]
+    }
+  ]
+}

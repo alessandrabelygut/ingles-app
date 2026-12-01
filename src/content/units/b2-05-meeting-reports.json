@@ -1,0 +1,243 @@
+{
+  "id": "b2-05",
+  "level": "B2",
+  "order": 5,
+  "title": "Relatando o que foi dito",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Reported Speech",
+  "lessons": [
+    {
+      "id": "b2-05-l1",
+      "title": "Ele disse que…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-05-l1-v1",
+          "term": "said that",
+          "sentence": "She said that the cycle was ready.",
+          "translationPt": "disse que"
+        },
+        {
+          "id": "b2-05-l1-v2",
+          "term": "told me",
+          "sentence": "He told me the results were good.",
+          "translationPt": "me disse"
+        },
+        {
+          "id": "b2-05-l1-v3",
+          "term": "asked if",
+          "sentence": "The auditor asked if we had the raw data.",
+          "translationPt": "perguntou se"
+        },
+        {
+          "id": "b2-05-l1-v4",
+          "term": "raw data",
+          "sentence": "We keep the raw data for ten years.",
+          "translationPt": "dados brutos"
+        },
+        {
+          "id": "b2-05-l1-v5",
+          "term": "auditor",
+          "sentence": "The auditor wanted to see the calibration records.",
+          "translationPt": "auditor"
+        },
+        {
+          "id": "b2-05-l1-v6",
+          "term": "to mention",
+          "sentence": "She mentioned that the loggers were new.",
+          "translationPt": "mencionar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-05-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Direct: \"The cycle is ready.\" → Reported:",
+          "options": [
+            "She said that the cycle was ready.",
+            "She said that the cycle is be ready.",
+            "She told that the cycle was ready."
+          ],
+          "answer": "She said that the cycle was ready.",
+          "explanationPt": "No reported speech o tempo volta um passo: is → was. SAY that / TELL someone that."
+        },
+        {
+          "id": "b2-05-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "He ___ me the results were good. (contou/disse)",
+          "answer": "told",
+          "explanationPt": "TELL + pessoa: he told ME."
+        },
+        {
+          "id": "b2-05-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The auditor asked if we had the raw data.",
+          "options": [
+            "The auditor asked if we had the raw data.",
+            "The auditor asked do we have the raw data.",
+            "The auditor asked if had we the raw data."
+          ],
+          "answer": "The auditor asked if we had the raw data.",
+          "explanationPt": "Pergunta indireta: ASKED IF + ordem normal (we had)."
+        },
+        {
+          "id": "b2-05-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "She mentioned",
+            "that",
+            "the loggers",
+            "were new"
+          ],
+          "answer": "She mentioned that the loggers were new",
+          "explanationPt": "MENTION THAT = mencionar que."
+        },
+        {
+          "id": "b2-05-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Direct: \"Do you have the records?\" → Reported:",
+          "options": [
+            "He asked if we had the records.",
+            "He asked if did we have the records.",
+            "He asked do we have the records."
+          ],
+          "answer": "He asked if we had the records.",
+          "explanationPt": "Pergunta sim/não vira IF/WHETHER + sujeito + verbo."
+        },
+        {
+          "id": "b2-05-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "He told ___ the results were good.",
+          "options": [
+            "me",
+            "to me",
+            "for me"
+          ],
+          "answer": "me",
+          "explanationPt": "TELL + pessoa sem preposição: told me."
+        }
+      ]
+    },
+    {
+      "id": "b2-05-l2",
+      "title": "Escrevendo o resumo da reunião",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-05-l2-v1",
+          "term": "agreed to",
+          "sentence": "The team agreed to repeat the third cycle.",
+          "translationPt": "concordou em"
+        },
+        {
+          "id": "b2-05-l2-v2",
+          "term": "suggested",
+          "sentence": "She suggested moving the loggers to the top layer.",
+          "translationPt": "sugeriu"
+        },
+        {
+          "id": "b2-05-l2-v3",
+          "term": "explained",
+          "sentence": "He explained that the door seal was old.",
+          "translationPt": "explicou"
+        },
+        {
+          "id": "b2-05-l2-v4",
+          "term": "would",
+          "sentence": "They said they would send the report on Monday.",
+          "translationPt": "iriam (will no passado)"
+        },
+        {
+          "id": "b2-05-l2-v5",
+          "term": "action item",
+          "sentence": "Each action item has an owner and a deadline.",
+          "translationPt": "item de ação"
+        },
+        {
+          "id": "b2-05-l2-v6",
+          "term": "to follow up",
+          "sentence": "I'll follow up with the supplier tomorrow.",
+          "translationPt": "dar seguimento"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-05-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Direct: \"We will send the report on Monday.\" → Reported:",
+          "options": [
+            "They said they would send the report on Monday.",
+            "They said they will sent the report.",
+            "They said would they send the report."
+          ],
+          "answer": "They said they would send the report on Monday.",
+          "explanationPt": "WILL vira WOULD no reported speech."
+        },
+        {
+          "id": "b2-05-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "She suggested ___ the loggers to the top layer. (move)",
+          "answer": "moving",
+          "explanationPt": "SUGGEST + verbo-ING."
+        },
+        {
+          "id": "b2-05-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The team agreed to repeat the third cycle.",
+          "options": [
+            "A equipe concordou em repetir o terceiro ciclo",
+            "A equipe recusou o terceiro ciclo",
+            "A equipe terminou o terceiro ciclo"
+          ],
+          "answer": "A equipe concordou em repetir o terceiro ciclo",
+          "explanationPt": "AGREE TO + verbo = concordar em fazer."
+        },
+        {
+          "id": "b2-05-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "He explained",
+            "that",
+            "the door seal",
+            "was old"
+          ],
+          "answer": "He explained that the door seal was old",
+          "explanationPt": "EXPLAIN THAT (não \"explain me\")."
+        },
+        {
+          "id": "b2-05-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Direct: \"Where is the protocol?\" → Reported:",
+          "options": [
+            "She asked where the protocol was.",
+            "She asked where was the protocol.",
+            "She asked where is the protocol?"
+          ],
+          "answer": "She asked where the protocol was.",
+          "explanationPt": "Pergunta indireta: ordem normal (sujeito + verbo), sem interrogação."
+        },
+        {
+          "id": "b2-05-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I'll follow ___ with the supplier.",
+          "options": [
+            "up",
+            "on",
+            "after"
+          ],
+          "answer": "up",
+          "explanationPt": "FOLLOW UP WITH alguém = dar seguimento."
+        }
+      ]
+    }
+  ]
+}

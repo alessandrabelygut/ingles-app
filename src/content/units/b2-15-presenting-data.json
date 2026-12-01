@@ -1,0 +1,245 @@
+{
+  "id": "b2-15",
+  "level": "B2",
+  "order": 15,
+  "title": "Apresentando dados",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Comparatives, superlatives and hedging",
+  "lessons": [
+    {
+      "id": "b2-15-l1",
+      "title": "Comparando resultados",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-15-l1-v1",
+          "term": "higher than",
+          "sentence": "The top layer was slightly higher than the bottom.",
+          "translationPt": "mais alto que"
+        },
+        {
+          "id": "b2-15-l1-v2",
+          "term": "the lowest",
+          "sentence": "Position B3 had the lowest F0 value.",
+          "translationPt": "o mais baixo"
+        },
+        {
+          "id": "b2-15-l1-v3",
+          "term": "slightly",
+          "sentence": "The temperature was slightly above the target.",
+          "translationPt": "ligeiramente"
+        },
+        {
+          "id": "b2-15-l1-v4",
+          "term": "significantly",
+          "sentence": "Results were significantly better after the repair.",
+          "translationPt": "significativamente"
+        },
+        {
+          "id": "b2-15-l1-v5",
+          "term": "as … as",
+          "sentence": "The second rack was as uniform as the first.",
+          "translationPt": "tão … quanto"
+        },
+        {
+          "id": "b2-15-l1-v6",
+          "term": "range",
+          "sentence": "All values were within the acceptable range.",
+          "translationPt": "faixa"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-15-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a comparação correta.",
+          "options": [
+            "The top layer was slightly higher than the bottom.",
+            "The top layer was slightly more high than the bottom.",
+            "The top layer was slightly higher that the bottom."
+          ],
+          "answer": "The top layer was slightly higher than the bottom.",
+          "explanationPt": "Adjetivo curto: -ER + THAN."
+        },
+        {
+          "id": "b2-15-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Position B3 had the ___ F0 value. (low)",
+          "answer": "lowest",
+          "explanationPt": "Superlativo curto: THE + -EST."
+        },
+        {
+          "id": "b2-15-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "All values were within the acceptable range.",
+          "options": [
+            "All values were within the acceptable range.",
+            "All values were inside of acceptable range.",
+            "All values was within the acceptable range."
+          ],
+          "answer": "All values were within the acceptable range.",
+          "explanationPt": "WITHIN THE RANGE = dentro da faixa."
+        },
+        {
+          "id": "b2-15-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The second rack",
+            "was as uniform as",
+            "the first"
+          ],
+          "answer": "The second rack was as uniform as the first",
+          "explanationPt": "AS + adjetivo + AS = tão ... quanto."
+        },
+        {
+          "id": "b2-15-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": [
+            "The results were significantly better after the repair.",
+            "The results were significant better after the repair.",
+            "The results were more better after the repair."
+          ],
+          "answer": "The results were significantly better after the repair.",
+          "explanationPt": "Advérbio modifica adjetivo: SIGNIFICANTLY better. Nunca \"more better\"."
+        },
+        {
+          "id": "b2-15-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The temperature was slightly ___ the target.",
+          "options": [
+            "above",
+            "over of",
+            "upper"
+          ],
+          "answer": "above",
+          "explanationPt": "ABOVE = acima de."
+        }
+      ]
+    },
+    {
+      "id": "b2-15-l2",
+      "title": "Falando com cautela",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-15-l2-v1",
+          "term": "it seems that",
+          "sentence": "It seems that the cold spot is near the door.",
+          "translationPt": "parece que"
+        },
+        {
+          "id": "b2-15-l2-v2",
+          "term": "it appears",
+          "sentence": "It appears to be a sensor issue.",
+          "translationPt": "parece ser"
+        },
+        {
+          "id": "b2-15-l2-v3",
+          "term": "likely",
+          "sentence": "The most likely cause is the door seal.",
+          "translationPt": "provável"
+        },
+        {
+          "id": "b2-15-l2-v4",
+          "term": "to suggest",
+          "sentence": "The data suggests a problem in the lower layer.",
+          "translationPt": "indicar / sugerir"
+        },
+        {
+          "id": "b2-15-l2-v5",
+          "term": "further",
+          "sentence": "Further tests are needed to confirm this.",
+          "translationPt": "adicional"
+        },
+        {
+          "id": "b2-15-l2-v6",
+          "term": "overall",
+          "sentence": "Overall, the results are satisfactory.",
+          "translationPt": "no geral"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-15-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual frase é mais cautelosa (sem afirmar certeza)?",
+          "options": [
+            "It seems that the cold spot is near the door.",
+            "The cold spot is definitely near the door.",
+            "The cold spot is near the door, 100%."
+          ],
+          "answer": "It seems that the cold spot is near the door.",
+          "explanationPt": "IT SEEMS THAT / IT APPEARS = linguagem cautelosa, comum em relatórios."
+        },
+        {
+          "id": "b2-15-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "___ tests are needed to confirm this. (adicionais)",
+          "answer": "Further",
+          "explanationPt": "FURTHER tests = testes adicionais.",
+          "accept": [
+            "Additional",
+            "More"
+          ]
+        },
+        {
+          "id": "b2-15-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The data suggests a problem in the lower layer.",
+          "options": [
+            "Os dados indicam um problema na camada inferior",
+            "Os dados resolveram o problema da camada inferior",
+            "A camada inferior não tem dados"
+          ],
+          "answer": "Os dados indicam um problema na camada inferior",
+          "explanationPt": "SUGGEST (em dados) = indicar."
+        },
+        {
+          "id": "b2-15-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The most likely cause",
+            "is",
+            "the door seal"
+          ],
+          "answer": "The most likely cause is the door seal",
+          "explanationPt": "THE MOST LIKELY = o mais provável."
+        },
+        {
+          "id": "b2-15-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Como abrir a conclusão de uma apresentação?",
+          "options": [
+            "Overall, the results are satisfactory.",
+            "In general way, the results are satisfactory.",
+            "At all, the results are satisfactory."
+          ],
+          "answer": "Overall, the results are satisfactory.",
+          "explanationPt": "OVERALL = no geral."
+        },
+        {
+          "id": "b2-15-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "It appears ___ be a sensor issue.",
+          "options": [
+            "to",
+            "for",
+            "that"
+          ],
+          "answer": "to",
+          "explanationPt": "APPEAR TO BE = parecer ser."
+        }
+      ]
+    }
+  ]
+}

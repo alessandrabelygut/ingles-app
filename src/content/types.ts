@@ -60,7 +60,7 @@ export interface BuildSentenceExercise extends ExerciseBase {
   accept?: string[]
 }
 
-export type SentenceForm = 'affirmative' | 'negative' | 'question'
+export type SentenceForm = 'affirmative' | 'negative' | 'question' | 'passive'
 
 export interface TransformExercise extends ExerciseBase {
   type: 'transform'

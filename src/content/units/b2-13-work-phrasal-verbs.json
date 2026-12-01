@@ -1,0 +1,240 @@
+{
+  "id": "b2-13",
+  "level": "B2",
+  "order": 13,
+  "title": "Phrasal verbs do trabalho",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Phrasal Verbs II",
+  "lessons": [
+    {
+      "id": "b2-13-l1",
+      "title": "No laboratório",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-13-l1-v1",
+          "term": "to carry out",
+          "sentence": "We carried out the mapping in March.",
+          "translationPt": "realizar"
+        },
+        {
+          "id": "b2-13-l1-v2",
+          "term": "to set up",
+          "sentence": "It takes an hour to set up the loggers.",
+          "translationPt": "montar / configurar"
+        },
+        {
+          "id": "b2-13-l1-v3",
+          "term": "to figure out",
+          "sentence": "We couldn't figure out why the cycle stopped.",
+          "translationPt": "descobrir / entender"
+        },
+        {
+          "id": "b2-13-l1-v4",
+          "term": "to point out",
+          "sentence": "The auditor pointed out a missing signature.",
+          "translationPt": "apontar"
+        },
+        {
+          "id": "b2-13-l1-v5",
+          "term": "to go over",
+          "sentence": "Let's go over the results together.",
+          "translationPt": "revisar"
+        },
+        {
+          "id": "b2-13-l1-v6",
+          "term": "to back up",
+          "sentence": "Always back up the data after each cycle.",
+          "translationPt": "fazer backup"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-13-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"We carried ___ the mapping in March.\"",
+          "options": [
+            "out",
+            "on",
+            "off"
+          ],
+          "answer": "out",
+          "explanationPt": "CARRY OUT = realizar (um estudo, um teste)."
+        },
+        {
+          "id": "b2-13-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "It takes an hour to set ___ the loggers.",
+          "answer": "up",
+          "explanationPt": "SET UP = montar/configurar."
+        },
+        {
+          "id": "b2-13-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "We couldn't figure out why the cycle stopped.",
+          "options": [
+            "We couldn't figure out why the cycle stopped.",
+            "We couldn't figure why out the cycle stopped.",
+            "We couldn't figured out why the cycle stopped."
+          ],
+          "answer": "We couldn't figure out why the cycle stopped.",
+          "explanationPt": "FIGURE OUT = descobrir, entender."
+        },
+        {
+          "id": "b2-13-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Let's",
+            "go over",
+            "the results",
+            "together"
+          ],
+          "answer": "Let's go over the results together",
+          "explanationPt": "GO OVER = revisar com atenção."
+        },
+        {
+          "id": "b2-13-l1-e5",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The auditor pointed out a missing signature.",
+          "options": [
+            "O auditor apontou uma assinatura faltando",
+            "O auditor assinou o documento",
+            "O auditor perdeu a assinatura"
+          ],
+          "answer": "O auditor apontou uma assinatura faltando",
+          "explanationPt": "POINT OUT = apontar, chamar atenção para."
+        },
+        {
+          "id": "b2-13-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Always back ___ the data after each cycle.",
+          "options": [
+            "up",
+            "on",
+            "out"
+          ],
+          "answer": "up",
+          "explanationPt": "BACK UP = fazer cópia de segurança."
+        }
+      ]
+    },
+    {
+      "id": "b2-13-l2",
+      "title": "Em reuniões",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-13-l2-v1",
+          "term": "to bring up",
+          "sentence": "I would like to bring up one more point.",
+          "translationPt": "levantar (um assunto)"
+        },
+        {
+          "id": "b2-13-l2-v2",
+          "term": "to come up with",
+          "sentence": "We need to come up with a new loading pattern.",
+          "translationPt": "criar / ter (uma ideia)"
+        },
+        {
+          "id": "b2-13-l2-v3",
+          "term": "to put off",
+          "sentence": "Let's put off the decision until Friday.",
+          "translationPt": "adiar"
+        },
+        {
+          "id": "b2-13-l2-v4",
+          "term": "to look into",
+          "sentence": "I'll look into the problem and get back to you.",
+          "translationPt": "investigar"
+        },
+        {
+          "id": "b2-13-l2-v5",
+          "term": "to get back to",
+          "sentence": "I'll get back to you by tomorrow.",
+          "translationPt": "dar retorno"
+        },
+        {
+          "id": "b2-13-l2-v6",
+          "term": "to sort out",
+          "sentence": "We sorted out the issue with the supplier.",
+          "translationPt": "resolver"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-13-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Como dizer \"vou investigar e te dou retorno\"?",
+          "options": [
+            "I'll look into it and get back to you.",
+            "I'll look at it and come back you.",
+            "I'll look for it and return you."
+          ],
+          "answer": "I'll look into it and get back to you.",
+          "explanationPt": "LOOK INTO = investigar. GET BACK TO someone = dar retorno."
+        },
+        {
+          "id": "b2-13-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Let's put ___ the decision until Friday.",
+          "answer": "off",
+          "explanationPt": "PUT OFF = adiar."
+        },
+        {
+          "id": "b2-13-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "We need to come up with a new loading pattern.",
+          "options": [
+            "Precisamos criar um novo padrão de carga",
+            "Precisamos subir a carga",
+            "Precisamos voltar ao padrão antigo"
+          ],
+          "answer": "Precisamos criar um novo padrão de carga",
+          "explanationPt": "COME UP WITH = criar, propor uma ideia."
+        },
+        {
+          "id": "b2-13-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I would like",
+            "to bring up",
+            "one more point"
+          ],
+          "answer": "I would like to bring up one more point",
+          "explanationPt": "BRING UP = levantar um assunto."
+        },
+        {
+          "id": "b2-13-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "We sorted out the issue.",
+          "target": "negative",
+          "answer": "We didn't sort out the issue.",
+          "explanationPt": "Negativa no passado: DIDN'T + verbo base."
+        },
+        {
+          "id": "b2-13-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I'll get back ___ you by tomorrow.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": "to",
+          "explanationPt": "GET BACK TO alguém."
+        }
+      ]
+    }
+  ]
+}

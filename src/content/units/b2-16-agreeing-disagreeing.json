@@ -1,0 +1,242 @@
+{
+  "id": "b2-16",
+  "level": "B2",
+  "order": 16,
+  "title": "Concordar e discordar com educação",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Adverbs of agreement + polite disagreement",
+  "lessons": [
+    {
+      "id": "b2-16-l1",
+      "title": "Concordando",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-16-l1-v1",
+          "term": "I agree",
+          "sentence": "I agree with you about the loading pattern.",
+          "translationPt": "eu concordo"
+        },
+        {
+          "id": "b2-16-l1-v2",
+          "term": "exactly",
+          "sentence": "Exactly, that is what the data shows.",
+          "translationPt": "exatamente"
+        },
+        {
+          "id": "b2-16-l1-v3",
+          "term": "So do I",
+          "sentence": "\"I prefer the morning slot.\" \"So do I.\"",
+          "translationPt": "Eu também (afirmativa)"
+        },
+        {
+          "id": "b2-16-l1-v4",
+          "term": "Neither do I",
+          "sentence": "\"I don't like the new software.\" \"Neither do I.\"",
+          "translationPt": "Eu também não"
+        },
+        {
+          "id": "b2-16-l1-v5",
+          "term": "fair point",
+          "sentence": "That's a fair point.",
+          "translationPt": "argumento válido"
+        },
+        {
+          "id": "b2-16-l1-v6",
+          "term": "absolutely",
+          "sentence": "Absolutely, we should repeat the cycle.",
+          "translationPt": "com certeza"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-16-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "\"I prefer the morning slot.\" Você também prefere:",
+          "options": [
+            "So do I.",
+            "Me too do.",
+            "Neither do I."
+          ],
+          "answer": "So do I.",
+          "explanationPt": "Concordar com afirmativa: SO + auxiliar + I."
+        },
+        {
+          "id": "b2-16-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "\"I don't like the new software.\" \"___ do I.\"",
+          "answer": "Neither",
+          "explanationPt": "Concordar com negativa: NEITHER do I (ou \"Me neither\").",
+          "accept": [
+            "Nor"
+          ]
+        },
+        {
+          "id": "b2-16-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "That's a fair point.",
+          "options": [
+            "That's a fair point.",
+            "That's a fair pointing.",
+            "That's fair a point."
+          ],
+          "answer": "That's a fair point.",
+          "explanationPt": "FAIR POINT = argumento válido."
+        },
+        {
+          "id": "b2-16-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I agree",
+            "with you",
+            "about the loading pattern"
+          ],
+          "answer": "I agree with you about the loading pattern",
+          "explanationPt": "AGREE WITH alguém. (Nunca \"I am agree\".)"
+        },
+        {
+          "id": "b2-16-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Qual está correta?",
+          "options": [
+            "I agree with you.",
+            "I am agree with you.",
+            "I agree you."
+          ],
+          "answer": "I agree with you.",
+          "explanationPt": "AGREE já é verbo: I agree (sem \"am\")."
+        },
+        {
+          "id": "b2-16-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "\"I can't attend on Monday.\" \"Neither ___ I.\"",
+          "options": [
+            "can",
+            "do",
+            "am"
+          ],
+          "answer": "can",
+          "explanationPt": "Repita o auxiliar da frase original: can → Neither can I."
+        }
+      ]
+    },
+    {
+      "id": "b2-16-l2",
+      "title": "Discordando com educação",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-16-l2-v1",
+          "term": "I see your point, but",
+          "sentence": "I see your point, but the data doesn't support it.",
+          "translationPt": "entendo seu ponto, mas"
+        },
+        {
+          "id": "b2-16-l2-v2",
+          "term": "I'm not sure about that",
+          "sentence": "I'm not sure about that. Can we check the raw data?",
+          "translationPt": "não tenho certeza disso"
+        },
+        {
+          "id": "b2-16-l2-v3",
+          "term": "to have a concern",
+          "sentence": "I have a concern about the sample size.",
+          "translationPt": "ter uma preocupação"
+        },
+        {
+          "id": "b2-16-l2-v4",
+          "term": "sample size",
+          "sentence": "The sample size is too small.",
+          "translationPt": "tamanho da amostra"
+        },
+        {
+          "id": "b2-16-l2-v5",
+          "term": "alternatively",
+          "sentence": "Alternatively, we could add more loggers.",
+          "translationPt": "como alternativa"
+        },
+        {
+          "id": "b2-16-l2-v6",
+          "term": "to compromise",
+          "sentence": "Let's compromise: twelve cycles instead of fifteen.",
+          "translationPt": "chegar a um meio-termo"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-16-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Qual é a forma mais educada de discordar?",
+          "options": [
+            "I see your point, but the data doesn't support it.",
+            "You're wrong.",
+            "No, this is stupid."
+          ],
+          "answer": "I see your point, but the data doesn't support it.",
+          "explanationPt": "Discordar com educação: reconheça o ponto e depois apresente o \"but\"."
+        },
+        {
+          "id": "b2-16-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I have a ___ about the sample size. (preocupação)",
+          "answer": "concern",
+          "explanationPt": "CONCERN = preocupação."
+        },
+        {
+          "id": "b2-16-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "Alternatively, we could add more loggers.",
+          "options": [
+            "Como alternativa, poderíamos adicionar mais loggers",
+            "Infelizmente, perdemos alguns loggers",
+            "Precisamos remover loggers"
+          ],
+          "answer": "Como alternativa, poderíamos adicionar mais loggers",
+          "explanationPt": "ALTERNATIVELY = como alternativa."
+        },
+        {
+          "id": "b2-16-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I'm not sure",
+            "about that.",
+            "Can we check",
+            "the raw data?"
+          ],
+          "answer": "I'm not sure about that. Can we check the raw data?",
+          "explanationPt": "Discordar pedindo evidência é educado e técnico."
+        },
+        {
+          "id": "b2-16-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "We can compromise.",
+          "target": "question",
+          "answer": "Can we compromise?",
+          "explanationPt": "Pergunta com CAN: Can we...?"
+        },
+        {
+          "id": "b2-16-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I have a concern ___ the sample size.",
+          "options": [
+            "about",
+            "of",
+            "on"
+          ],
+          "answer": "about",
+          "explanationPt": "CONCERN ABOUT = preocupação com."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "b2-04",
+  "level": "B2",
+  "order": 4,
+  "title": "Testes em andamento",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Present Perfect Continuous",
+  "lessons": [
+    {
+      "id": "b2-04-l1",
+      "title": "Tenho feito…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-04-l1-v1",
+          "term": "I've been running",
+          "sentence": "We've been running cycles all week.",
+          "translationPt": "temos rodado"
+        },
+        {
+          "id": "b2-04-l1-v2",
+          "term": "lately",
+          "sentence": "What have you been working on lately?",
+          "translationPt": "ultimamente"
+        },
+        {
+          "id": "b2-04-l1-v3",
+          "term": "to monitor",
+          "sentence": "We've been monitoring the chamber temperature since 8 a.m.",
+          "translationPt": "monitorar"
+        },
+        {
+          "id": "b2-04-l1-v4",
+          "term": "to troubleshoot",
+          "sentence": "The technician has been troubleshooting the sensor all morning.",
+          "translationPt": "investigar/resolver falha"
+        },
+        {
+          "id": "b2-04-l1-v5",
+          "term": "to fluctuate",
+          "sentence": "The pressure has been fluctuating a lot.",
+          "translationPt": "oscilar"
+        },
+        {
+          "id": "b2-04-l1-v6",
+          "term": "exhausted",
+          "sentence": "I'm exhausted. I've been working since six.",
+          "translationPt": "exausto"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-04-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Ação que começou e continua (com ênfase na duração):",
+          "options": [
+            "We've been running cycles all week.",
+            "We're running cycles since Monday.",
+            "We have run cycles since all week continuously."
+          ],
+          "answer": "We've been running cycles all week.",
+          "explanationPt": "Present Perfect Continuous: HAVE BEEN + -ING."
+        },
+        {
+          "id": "b2-04-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "What have you ___ working on lately?",
+          "answer": "been",
+          "explanationPt": "Estrutura: HAVE + BEEN + -ING."
+        },
+        {
+          "id": "b2-04-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The pressure has been fluctuating a lot.",
+          "options": [
+            "The pressure has been fluctuating a lot.",
+            "The pressure has fluctuating a lot.",
+            "The pressure is been fluctuate."
+          ],
+          "answer": "The pressure has been fluctuating a lot.",
+          "explanationPt": "HAS BEEN + -ING."
+        },
+        {
+          "id": "b2-04-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We've been monitoring",
+            "the chamber temperature",
+            "since 8 a.m."
+          ],
+          "answer": "We've been monitoring the chamber temperature since 8 a.m.",
+          "explanationPt": "SINCE + ponto de início."
+        },
+        {
+          "id": "b2-04-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "He has been troubleshooting the sensor.",
+          "target": "question",
+          "answer": "Has he been troubleshooting the sensor?",
+          "explanationPt": "Pergunta: HAS + sujeito + BEEN + -ING."
+        },
+        {
+          "id": "b2-04-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I've been working ___ six o'clock.",
+          "options": [
+            "since",
+            "for",
+            "from"
+          ],
+          "answer": "since",
+          "explanationPt": "Ponto de início: SINCE six o'clock."
+        }
+      ]
+    },
+    {
+      "id": "b2-04-l2",
+      "title": "Simples ou contínuo?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-04-l2-v1",
+          "term": "How many",
+          "sentence": "How many cycles have you run so far?",
+          "translationPt": "Quantos"
+        },
+        {
+          "id": "b2-04-l2-v2",
+          "term": "result",
+          "sentence": "We've completed ten cycles. The results look good.",
+          "translationPt": "resultado"
+        },
+        {
+          "id": "b2-04-l2-v3",
+          "term": "reading",
+          "sentence": "The readings have been stable for an hour.",
+          "translationPt": "leitura (medição)"
+        },
+        {
+          "id": "b2-04-l2-v4",
+          "term": "stable",
+          "sentence": "The temperature has been stable all day.",
+          "translationPt": "estável"
+        },
+        {
+          "id": "b2-04-l2-v5",
+          "term": "to finish",
+          "sentence": "I've finished the report. You can read it now.",
+          "translationPt": "terminar"
+        },
+        {
+          "id": "b2-04-l2-v6",
+          "term": "to drift",
+          "sentence": "This sensor has been drifting since the last calibration.",
+          "translationPt": "desviar (medição)"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-04-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Resultado concluído (quantidade):",
+          "options": [
+            "We've completed ten cycles.",
+            "We've been completing ten cycles.",
+            "We completing ten cycles."
+          ],
+          "answer": "We've completed ten cycles.",
+          "explanationPt": "Com quantidades (ten cycles) use Present Perfect simples."
+        },
+        {
+          "id": "b2-04-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "How many cycles have you ___ so far? (run)",
+          "answer": "run",
+          "explanationPt": "Particípio de RUN: RUN."
+        },
+        {
+          "id": "b2-04-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "This sensor has been drifting since the last calibration.",
+          "options": [
+            "O sensor vem desviando desde a última calibração",
+            "O sensor foi calibrado ontem",
+            "O sensor parou de funcionar"
+          ],
+          "answer": "O sensor vem desviando desde a última calibração",
+          "explanationPt": "DRIFT = a medição vai se afastando do valor real."
+        },
+        {
+          "id": "b2-04-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The readings",
+            "have been stable",
+            "for an hour"
+          ],
+          "answer": "The readings have been stable for an hour",
+          "explanationPt": "FOR + duração."
+        },
+        {
+          "id": "b2-04-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I've finished the report.",
+          "target": "negative",
+          "answer": "I haven't finished the report.",
+          "explanationPt": "Negativa: HAVEN'T + particípio."
+        },
+        {
+          "id": "b2-04-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The temperature has been stable ___ day.",
+          "options": [
+            "all",
+            "every",
+            "whole"
+          ],
+          "answer": "all",
+          "explanationPt": "ALL DAY = o dia todo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "b2-07",
+  "level": "B2",
+  "order": 7,
+  "title": "Relatando resultados",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Passive Voice (past & future) for reports",
+  "lessons": [
+    {
+      "id": "b2-07-l1",
+      "title": "O que foi feito",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-07-l1-v1",
+          "term": "were run",
+          "sentence": "Fifteen cycles were run with a full load.",
+          "translationPt": "foram rodados"
+        },
+        {
+          "id": "b2-07-l1-v2",
+          "term": "was exceeded",
+          "sentence": "The maximum temperature was not exceeded.",
+          "translationPt": "foi excedida"
+        },
+        {
+          "id": "b2-07-l1-v3",
+          "term": "were met",
+          "sentence": "All acceptance criteria were met.",
+          "translationPt": "foram atendidos"
+        },
+        {
+          "id": "b2-07-l1-v4",
+          "term": "was detected",
+          "sentence": "A small leak was detected during the second cycle.",
+          "translationPt": "foi detectado"
+        },
+        {
+          "id": "b2-07-l1-v5",
+          "term": "was replaced",
+          "sentence": "The faulty logger was replaced before cycle four.",
+          "translationPt": "foi substituído"
+        },
+        {
+          "id": "b2-07-l1-v6",
+          "term": "faulty",
+          "sentence": "Two faulty sensors were found.",
+          "translationPt": "defeituoso"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-07-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a frase na passiva do passado.",
+          "options": [
+            "All acceptance criteria were met.",
+            "All acceptance criteria met.",
+            "All acceptance criteria was meet."
+          ],
+          "answer": "All acceptance criteria were met.",
+          "explanationPt": "Passiva passado: WAS/WERE + particípio. MEET → MET."
+        },
+        {
+          "id": "b2-07-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Fifteen cycles ___ run with a full load.",
+          "answer": "were",
+          "explanationPt": "Plural no passado: WERE + particípio."
+        },
+        {
+          "id": "b2-07-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "A small leak was detected during the second cycle.",
+          "options": [
+            "A small leak was detected during the second cycle.",
+            "A small leak detected during the second cycle.",
+            "A small leak was detecting the second cycle."
+          ],
+          "answer": "A small leak was detected during the second cycle.",
+          "explanationPt": "WAS DETECTED = foi detectado."
+        },
+        {
+          "id": "b2-07-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The faulty logger",
+            "was replaced",
+            "before cycle four"
+          ],
+          "answer": "The faulty logger was replaced before cycle four",
+          "explanationPt": "Passiva: o foco é no logger, não em quem trocou."
+        },
+        {
+          "id": "b2-07-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a VOZ PASSIVA.",
+          "source": "The technician replaced the logger.",
+          "target": "passive",
+          "answer": "The logger was replaced by the technician.",
+          "explanationPt": "Passiva com agente: objeto + WAS + particípio + BY + quem fez."
+        },
+        {
+          "id": "b2-07-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "A leak was detected ___ the second cycle.",
+          "options": [
+            "during",
+            "while",
+            "along"
+          ],
+          "answer": "during",
+          "explanationPt": "DURING + substantivo (during the cycle). WHILE + frase."
+        }
+      ]
+    },
+    {
+      "id": "b2-07-l2",
+      "title": "O que será feito",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-07-l2-v1",
+          "term": "will be evaluated",
+          "sentence": "The data will be evaluated statistically.",
+          "translationPt": "será avaliado"
+        },
+        {
+          "id": "b2-07-l2-v2",
+          "term": "will be repeated",
+          "sentence": "The third cycle will be repeated next week.",
+          "translationPt": "será repetido"
+        },
+        {
+          "id": "b2-07-l2-v3",
+          "term": "has been approved",
+          "sentence": "The protocol has been approved.",
+          "translationPt": "foi aprovado"
+        },
+        {
+          "id": "b2-07-l2-v4",
+          "term": "is being analysed",
+          "sentence": "The data is being analysed right now.",
+          "translationPt": "está sendo analisado"
+        },
+        {
+          "id": "b2-07-l2-v5",
+          "term": "statistical analysis",
+          "sentence": "A statistical analysis is required for each position.",
+          "translationPt": "análise estatística"
+        },
+        {
+          "id": "b2-07-l2-v6",
+          "term": "outcome",
+          "sentence": "The outcome will be discussed in the report.",
+          "translationPt": "resultado / desfecho"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-07-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Futuro na passiva:",
+          "options": [
+            "The data will be evaluated statistically.",
+            "The data will evaluated statistically.",
+            "The data will being evaluated."
+          ],
+          "answer": "The data will be evaluated statistically.",
+          "explanationPt": "WILL BE + particípio."
+        },
+        {
+          "id": "b2-07-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The data is ___ analysed right now. (sendo)",
+          "answer": "being",
+          "explanationPt": "Passiva contínua: IS BEING + particípio."
+        },
+        {
+          "id": "b2-07-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The protocol has been approved.",
+          "options": [
+            "O protocolo foi aprovado",
+            "O protocolo será aprovado",
+            "O protocolo precisa de aprovação"
+          ],
+          "answer": "O protocolo foi aprovado",
+          "explanationPt": "HAS BEEN + particípio = foi (com efeito no presente)."
+        },
+        {
+          "id": "b2-07-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The outcome",
+            "will be discussed",
+            "in the report"
+          ],
+          "answer": "The outcome will be discussed in the report",
+          "explanationPt": "Passiva futura: will be discussed."
+        },
+        {
+          "id": "b2-07-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a VOZ PASSIVA.",
+          "source": "We will repeat the third cycle.",
+          "target": "passive",
+          "answer": "The third cycle will be repeated.",
+          "explanationPt": "Objeto vira sujeito: The third cycle WILL BE repeated."
+        },
+        {
+          "id": "b2-07-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "A statistical analysis is required ___ each position.",
+          "options": [
+            "for",
+            "to",
+            "of"
+          ],
+          "answer": "for",
+          "explanationPt": "Exigido PARA: required FOR."
+        }
+      ]
+    }
+  ]
+}

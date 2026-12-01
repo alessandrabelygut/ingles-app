@@ -1,0 +1,241 @@
+{
+  "id": "b2-14",
+  "level": "B2",
+  "order": 14,
+  "title": "Se eu pudesse…",
+  "theme": "daily",
+  "source": "original",
+  "grammar": "Second Conditional",
+  "lessons": [
+    {
+      "id": "b2-14-l1",
+      "title": "Situações imaginárias",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-14-l1-v1",
+          "term": "If I had",
+          "sentence": "If I had more time, I would visit the Alps.",
+          "translationPt": "Se eu tivesse"
+        },
+        {
+          "id": "b2-14-l1-v2",
+          "term": "If I were you",
+          "sentence": "If I were you, I'd take the train.",
+          "translationPt": "Se eu fosse você"
+        },
+        {
+          "id": "b2-14-l1-v3",
+          "term": "would",
+          "sentence": "I would live in Germany if I spoke German.",
+          "translationPt": "eu iria / faria"
+        },
+        {
+          "id": "b2-14-l1-v4",
+          "term": "to afford",
+          "sentence": "If I could afford it, I'd travel first class.",
+          "translationPt": "poder pagar"
+        },
+        {
+          "id": "b2-14-l1-v5",
+          "term": "to move",
+          "sentence": "Would you move abroad for work?",
+          "translationPt": "mudar-se"
+        },
+        {
+          "id": "b2-14-l1-v6",
+          "term": "dream",
+          "sentence": "My dream is to speak English fluently.",
+          "translationPt": "sonho"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-14-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a 2ª condicional.",
+          "options": [
+            "If I had more time, I would visit the Alps.",
+            "If I have more time, I would visit the Alps.",
+            "If I would have time, I visit the Alps."
+          ],
+          "answer": "If I had more time, I would visit the Alps.",
+          "explanationPt": "IF + passado, WOULD + verbo = hipótese no presente/futuro."
+        },
+        {
+          "id": "b2-14-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "If I ___ you, I'd take the train.",
+          "answer": "were",
+          "explanationPt": "Conselho: IF I WERE YOU (were para todas as pessoas).",
+          "accept": [
+            "was"
+          ]
+        },
+        {
+          "id": "b2-14-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "If I could afford it, I'd travel first class.",
+          "options": [
+            "If I could afford it, I'd travel first class.",
+            "If I can afford it, I'd travel first class.",
+            "If I could afford, I travel first class."
+          ],
+          "answer": "If I could afford it, I'd travel first class.",
+          "explanationPt": "AFFORD = ter dinheiro para."
+        },
+        {
+          "id": "b2-14-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "Would you",
+            "move abroad",
+            "for work?"
+          ],
+          "answer": "Would you move abroad for work?",
+          "explanationPt": "Pergunta hipotética: WOULD + sujeito + verbo."
+        },
+        {
+          "id": "b2-14-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I would live in Germany.",
+          "target": "negative",
+          "answer": "I wouldn't live in Germany.",
+          "explanationPt": "Negativa: WOULDN'T + verbo."
+        },
+        {
+          "id": "b2-14-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I would live in Germany ___ I spoke German.",
+          "options": [
+            "if",
+            "when",
+            "unless"
+          ],
+          "answer": "if",
+          "explanationPt": "Condição imaginária: IF."
+        }
+      ]
+    },
+    {
+      "id": "b2-14-l2",
+      "title": "1ª ou 2ª condicional?",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-14-l2-v1",
+          "term": "real vs imaginary",
+          "sentence": "If it rains, I will stay in. If I won the lottery, I would stop working.",
+          "translationPt": "real x imaginário"
+        },
+        {
+          "id": "b2-14-l2-v2",
+          "term": "to win the lottery",
+          "sentence": "What would you do if you won the lottery?",
+          "translationPt": "ganhar na loteria"
+        },
+        {
+          "id": "b2-14-l2-v3",
+          "term": "to quit",
+          "sentence": "I wouldn't quit my job.",
+          "translationPt": "largar / pedir demissão"
+        },
+        {
+          "id": "b2-14-l2-v4",
+          "term": "to have the chance",
+          "sentence": "If I had the chance, I'd work in Germany.",
+          "translationPt": "ter a oportunidade"
+        },
+        {
+          "id": "b2-14-l2-v5",
+          "term": "to take a course",
+          "sentence": "I would take a German course if I had time.",
+          "translationPt": "fazer um curso"
+        },
+        {
+          "id": "b2-14-l2-v6",
+          "term": "anyway",
+          "sentence": "It's expensive, but I'd go anyway.",
+          "translationPt": "mesmo assim"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-14-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Situação provável (vai chover amanhã?):",
+          "options": [
+            "If it rains tomorrow, I'll stay at the hotel.",
+            "If it rained tomorrow, I stay at the hotel.",
+            "If it will rain, I'll stay."
+          ],
+          "answer": "If it rains tomorrow, I'll stay at the hotel.",
+          "explanationPt": "Real/provável: 1ª condicional (presente + will)."
+        },
+        {
+          "id": "b2-14-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "What would you do if you ___ the lottery? (win)",
+          "answer": "won",
+          "explanationPt": "2ª condicional: IF + passado (won)."
+        },
+        {
+          "id": "b2-14-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "If I had the chance, I'd work in Germany.",
+          "options": [
+            "Se eu tivesse a chance, trabalharia na Alemanha",
+            "Tive a chance de trabalhar na Alemanha",
+            "Vou trabalhar na Alemanha com certeza"
+          ],
+          "answer": "Se eu tivesse a chance, trabalharia na Alemanha",
+          "explanationPt": "I'D = I WOULD (aqui)."
+        },
+        {
+          "id": "b2-14-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "I would take",
+            "a German course",
+            "if I had time"
+          ],
+          "answer": "I would take a German course if I had time",
+          "explanationPt": "A parte do IF pode vir no final, sem vírgula."
+        },
+        {
+          "id": "b2-14-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"It's expensive, but I'd go ___.\"",
+          "options": [
+            "anyway",
+            "however",
+            "although"
+          ],
+          "answer": "anyway",
+          "explanationPt": "ANYWAY no final = mesmo assim."
+        },
+        {
+          "id": "b2-14-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I ___ quit my job, even for a million.",
+          "options": [
+            "wouldn't",
+            "won't",
+            "didn't"
+          ],
+          "answer": "wouldn't",
+          "explanationPt": "Hipótese negativa: WOULDN'T."
+        }
+      ]
+    }
+  ]
+}

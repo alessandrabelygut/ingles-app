@@ -1,0 +1,236 @@
+{
+  "id": "b2-03",
+  "level": "B2",
+  "order": 3,
+  "title": "Status do estudo: already, yet, just",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Present Perfect with already / yet / just / still",
+  "lessons": [
+    {
+      "id": "b2-03-l1",
+      "title": "O que já foi feito",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-03-l1-v1",
+          "term": "already",
+          "sentence": "We've already finished the first five cycles.",
+          "translationPt": "já"
+        },
+        {
+          "id": "b2-03-l1-v2",
+          "term": "yet",
+          "sentence": "We haven't analysed the data yet.",
+          "translationPt": "ainda (negativa) / já (pergunta)"
+        },
+        {
+          "id": "b2-03-l1-v3",
+          "term": "just",
+          "sentence": "I've just received the calibration report.",
+          "translationPt": "acabei de"
+        },
+        {
+          "id": "b2-03-l1-v4",
+          "term": "still",
+          "sentence": "We still haven't received the new loggers.",
+          "translationPt": "ainda"
+        },
+        {
+          "id": "b2-03-l1-v5",
+          "term": "status update",
+          "sentence": "Here's a quick status update on the study.",
+          "translationPt": "atualização de status"
+        },
+        {
+          "id": "b2-03-l1-v6",
+          "term": "on track",
+          "sentence": "The project is on track.",
+          "translationPt": "dentro do prazo"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-03-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"We haven't analysed the data ___.\"",
+          "options": [
+            "yet",
+            "already",
+            "just"
+          ],
+          "answer": "yet",
+          "explanationPt": "YET em negativas e perguntas, no final da frase."
+        },
+        {
+          "id": "b2-03-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I've ___ received the report. (acabei de)",
+          "answer": "just",
+          "explanationPt": "JUST = acabou de acontecer. Fica entre have e o particípio."
+        },
+        {
+          "id": "b2-03-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "We've already finished the first five cycles.",
+          "options": [
+            "We've already finished the first five cycles.",
+            "We already have finish the first five cycles.",
+            "We've yet finished the first five cycles."
+          ],
+          "answer": "We've already finished the first five cycles.",
+          "explanationPt": "ALREADY = já (afirmativa), entre have e o particípio."
+        },
+        {
+          "id": "b2-03-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We still",
+            "haven't received",
+            "the new loggers"
+          ],
+          "answer": "We still haven't received the new loggers",
+          "explanationPt": "STILL antes de HAVEN'T = ainda não (com impaciência)."
+        },
+        {
+          "id": "b2-03-l1-e5",
+          "type": "transform",
+          "prompt": "Transforme em PERGUNTA usando \"yet\".",
+          "source": "You have finished the report.",
+          "target": "question",
+          "answer": "Have you finished the report yet?",
+          "explanationPt": "Pergunta de status: Have you ... YET?"
+        },
+        {
+          "id": "b2-03-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The project is ___ track.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on",
+          "explanationPt": "ON TRACK = no rumo certo, dentro do prazo."
+        }
+      ]
+    },
+    {
+      "id": "b2-03-l2",
+      "title": "Dando atualizações",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-03-l2-v1",
+          "term": "to be behind schedule",
+          "sentence": "We're two days behind schedule.",
+          "translationPt": "estar atrasado no cronograma"
+        },
+        {
+          "id": "b2-03-l2-v2",
+          "term": "to catch up",
+          "sentence": "We can catch up if we run two cycles a day.",
+          "translationPt": "recuperar o atraso"
+        },
+        {
+          "id": "b2-03-l2-v3",
+          "term": "pending",
+          "sentence": "Two signatures are still pending.",
+          "translationPt": "pendente"
+        },
+        {
+          "id": "b2-03-l2-v4",
+          "term": "to sign off",
+          "sentence": "The manager has already signed off the protocol.",
+          "translationPt": "aprovar / dar o aval"
+        },
+        {
+          "id": "b2-03-l2-v5",
+          "term": "next steps",
+          "sentence": "The next steps are data analysis and the final report.",
+          "translationPt": "próximos passos"
+        },
+        {
+          "id": "b2-03-l2-v6",
+          "term": "to wrap up",
+          "sentence": "Let's wrap up the meeting with the next steps.",
+          "translationPt": "concluir / encerrar"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-03-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "O estudo está 2 dias atrasado. Como dizer?",
+          "options": [
+            "We're two days behind schedule.",
+            "We're two days late of schedule.",
+            "We are delayed two days schedule."
+          ],
+          "answer": "We're two days behind schedule.",
+          "explanationPt": "BEHIND SCHEDULE = atrasado em relação ao cronograma."
+        },
+        {
+          "id": "b2-03-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Two signatures are still ___. (pendentes)",
+          "answer": "pending",
+          "explanationPt": "PENDING = pendente."
+        },
+        {
+          "id": "b2-03-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "The manager has already signed off the protocol.",
+          "options": [
+            "O gerente já aprovou o protocolo",
+            "O gerente ainda não leu o protocolo",
+            "O gerente cancelou o protocolo"
+          ],
+          "answer": "O gerente já aprovou o protocolo",
+          "explanationPt": "SIGN OFF = aprovar formalmente."
+        },
+        {
+          "id": "b2-03-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We can",
+            "catch up",
+            "if we run",
+            "two cycles a day"
+          ],
+          "answer": "We can catch up if we run two cycles a day",
+          "explanationPt": "CATCH UP = recuperar o atraso."
+        },
+        {
+          "id": "b2-03-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA usando \"yet\".",
+          "source": "The manager has signed off the protocol.",
+          "target": "negative",
+          "answer": "The manager hasn't signed off the protocol yet.",
+          "explanationPt": "Negativa com YET no final: hasn't ... yet."
+        },
+        {
+          "id": "b2-03-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Let's wrap ___ the meeting.",
+          "options": [
+            "up",
+            "out",
+            "off"
+          ],
+          "answer": "up",
+          "explanationPt": "WRAP UP = encerrar."
+        }
+      ]
+    }
+  ]
+}

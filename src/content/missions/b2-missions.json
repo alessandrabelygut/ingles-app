@@ -1,0 +1,206 @@
+[
+  {
+    "id": "m-b2-intro-yourself",
+    "level": "B2",
+    "unitId": "b2-02",
+    "title": "Apresentação na reunião de abertura",
+    "contextPt": "Primeiro dia na planta da Alemanha. Apresente-se para a equipe: há quanto tempo trabalha com validação, pelo que é responsável e o que espera da semana.",
+    "vocabTargets": [
+      "for",
+      "since",
+      "in charge of",
+      "background",
+      "responsible for"
+    ],
+    "selfCheck": [
+      "Usei Present Perfect com FOR ou SINCE.",
+      "Disse minha função e responsabilidade.",
+      "Falei o que espero da visita.",
+      "Falei/escrevi por pelo menos 1 minuto ou 6 frases."
+    ]
+  },
+  {
+    "id": "m-b2-status-update",
+    "level": "B2",
+    "unitId": "b2-03",
+    "title": "Atualização do estudo",
+    "contextPt": "Seu gerente pede uma atualização rápida do mapeamento. Diga o que já foi feito, o que ainda não foi, se o estudo está no prazo e os próximos passos.",
+    "vocabTargets": [
+      "already",
+      "yet",
+      "just",
+      "on track",
+      "behind schedule",
+      "next steps"
+    ],
+    "selfCheck": [
+      "Usei ALREADY e YET corretamente.",
+      "Disse se está no prazo.",
+      "Listei pelo menos 2 próximos passos.",
+      "Usei o Present Perfect pelo menos 3 vezes."
+    ]
+  },
+  {
+    "id": "m-b2-meeting-summary",
+    "level": "B2",
+    "unitId": "b2-05",
+    "title": "Resumo da reunião por e-mail",
+    "contextPt": "Escreva (ou grave) um resumo de uma reunião para quem faltou: o que cada pessoa disse, o que foi decidido e quem fará o quê.",
+    "vocabTargets": [
+      "said that",
+      "told",
+      "agreed to",
+      "suggested",
+      "action item",
+      "would"
+    ],
+    "selfCheck": [
+      "Usei reported speech pelo menos 3 vezes.",
+      "Mudei os tempos verbais (is → was, will → would).",
+      "Incluí pelo menos 2 itens de ação com responsável.",
+      "Fechei com uma frase de despedida."
+    ]
+  },
+  {
+    "id": "m-b2-describe-procedure",
+    "level": "B2",
+    "unitId": "b2-06",
+    "title": "Descreva o procedimento",
+    "contextPt": "Um colega novo pergunta como o mapeamento é feito. Explique o procedimento passo a passo usando a voz passiva, do posicionamento dos loggers até a análise.",
+    "vocabTargets": [
+      "is placed",
+      "are positioned",
+      "is carried out",
+      "are analysed",
+      "must be"
+    ],
+    "selfCheck": [
+      "Usei a voz passiva pelo menos 4 vezes.",
+      "Expliquei pelo menos 4 etapas em ordem.",
+      "Usei FIRST / THEN / FINALLY.",
+      "Não mencionei nomes, números de documento ou equipamentos reais."
+    ]
+  },
+  {
+    "id": "m-b2-deviation",
+    "level": "B2",
+    "unitId": "b2-09",
+    "title": "Explique um desvio",
+    "contextPt": "Durante o estudo, um logger falhou e a temperatura de uma posição ficou fora do esperado. Explique o que aconteceu, a causa raiz, o impacto e o que teria evitado o problema.",
+    "vocabTargets": [
+      "occurred",
+      "root cause",
+      "impact",
+      "If we had",
+      "would have",
+      "corrective action"
+    ],
+    "selfCheck": [
+      "Contei o que aconteceu no passado.",
+      "Usei pelo menos 1 frase na 3ª condicional.",
+      "Expliquei o impacto e a ação corretiva.",
+      "Usei linguagem cautelosa (it seems, likely)."
+    ]
+  },
+  {
+    "id": "m-b2-travel-story",
+    "level": "B2",
+    "unitId": "b2-10",
+    "title": "Uma história de viagem",
+    "contextPt": "No jantar, os colegas pedem para você contar algo engraçado ou complicado que aconteceu numa viagem. Conte com começo, meio e fim.",
+    "vocabTargets": [
+      "had already",
+      "by the time",
+      "it turned out",
+      "eventually",
+      "meanwhile"
+    ],
+    "selfCheck": [
+      "Usei o Past Perfect pelo menos 2 vezes.",
+      "Usei conectores de sequência.",
+      "A história tem começo, meio e fim.",
+      "Falei/escrevi por pelo menos 1 minuto."
+    ]
+  },
+  {
+    "id": "m-b2-present-results",
+    "level": "B2",
+    "unitId": "b2-15",
+    "title": "Apresente os resultados",
+    "contextPt": "Apresente os resultados do mapeamento para a equipe alemã: compare camadas e posições, diga onde está o ponto frio e conclua se os critérios foram atendidos.",
+    "vocabTargets": [
+      "higher than",
+      "the lowest",
+      "slightly",
+      "within the range",
+      "it seems that",
+      "overall"
+    ],
+    "selfCheck": [
+      "Fiz pelo menos 2 comparações.",
+      "Usei um superlativo.",
+      "Usei linguagem cautelosa.",
+      "Terminei com uma conclusão (overall...)."
+    ]
+  },
+  {
+    "id": "m-b2-disagree",
+    "level": "B2",
+    "unitId": "b2-16",
+    "title": "Discorde com educação",
+    "contextPt": "Um colega propõe reduzir de 15 para 5 ciclos para ganhar tempo. Você discorda. Reconheça o ponto dele, explique sua preocupação e proponha um meio-termo.",
+    "vocabTargets": [
+      "I see your point, but",
+      "concern",
+      "sample size",
+      "alternatively",
+      "compromise"
+    ],
+    "selfCheck": [
+      "Reconheci o ponto do colega antes de discordar.",
+      "Expliquei minha preocupação com um motivo técnico.",
+      "Propus uma alternativa.",
+      "Mantive um tom educado o tempo todo."
+    ]
+  },
+  {
+    "id": "m-b2-pharmacy",
+    "level": "B2",
+    "unitId": "b2-17",
+    "title": "Na farmácia em Munique",
+    "contextPt": "Você acordou com dor de garganta e febre. Na farmácia, explique os sintomas, desde quando sente, diga sua alergia e pergunte como tomar o remédio.",
+    "vocabTargets": [
+      "sore throat",
+      "since",
+      "allergic to",
+      "prescription",
+      "twice a day"
+    ],
+    "selfCheck": [
+      "Descrevi pelo menos 2 sintomas.",
+      "Disse desde quando sinto (Present Perfect).",
+      "Mencionei uma alergia ou perguntei sobre a receita.",
+      "Perguntei como tomar o remédio."
+    ]
+  },
+  {
+    "id": "m-b2-networking",
+    "level": "B2",
+    "unitId": "b2-18",
+    "title": "Networking no café",
+    "contextPt": "No intervalo do café, puxe conversa com um engenheiro de outro país: pergunte sobre a viagem dele, fale do seu trabalho e combine manter contato.",
+    "vocabTargets": [
+      "How was your flight?",
+      "isn't it?",
+      "What about you?",
+      "keep in touch",
+      "nice talking to you"
+    ],
+    "selfCheck": [
+      "Usei pelo menos 1 question tag.",
+      "Fiz pelo menos 3 perguntas.",
+      "Falei do meu trabalho em 2 frases.",
+      "Encerrei a conversa com educação."
+    ]
+  }
+]

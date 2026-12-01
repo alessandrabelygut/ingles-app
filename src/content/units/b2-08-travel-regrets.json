@@ -1,0 +1,244 @@
+{
+  "id": "b2-08",
+  "level": "B2",
+  "order": 8,
+  "title": "Eu devia ter…",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Should have / Must have / Could have",
+  "lessons": [
+    {
+      "id": "b2-08-l1",
+      "title": "Arrependimentos de viagem",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-08-l1-v1",
+          "term": "should have",
+          "sentence": "I should have booked the hotel earlier.",
+          "translationPt": "deveria ter"
+        },
+        {
+          "id": "b2-08-l1-v2",
+          "term": "shouldn't have",
+          "sentence": "We shouldn't have taken that train.",
+          "translationPt": "não deveria ter"
+        },
+        {
+          "id": "b2-08-l1-v3",
+          "term": "could have",
+          "sentence": "We could have taken a cheaper flight.",
+          "translationPt": "poderia ter"
+        },
+        {
+          "id": "b2-08-l1-v4",
+          "term": "to pack",
+          "sentence": "I should have packed a warmer coat.",
+          "translationPt": "pôr na mala"
+        },
+        {
+          "id": "b2-08-l1-v5",
+          "term": "to overpay",
+          "sentence": "I think I overpaid for this taxi.",
+          "translationPt": "pagar caro demais"
+        },
+        {
+          "id": "b2-08-l1-v6",
+          "term": "to check the forecast",
+          "sentence": "I should have checked the forecast.",
+          "translationPt": "ver a previsão"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-08-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Arrependimento: não reservou cedo.",
+          "options": [
+            "I should have booked the hotel earlier.",
+            "I should booked the hotel earlier.",
+            "I should had booked the hotel earlier."
+          ],
+          "answer": "I should have booked the hotel earlier.",
+          "explanationPt": "SHOULD HAVE + particípio = deveria ter (e não fiz)."
+        },
+        {
+          "id": "b2-08-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I should have ___ a warmer coat. (pack)",
+          "answer": "packed",
+          "explanationPt": "Particípio: packed."
+        },
+        {
+          "id": "b2-08-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "We could have taken a cheaper flight.",
+          "options": [
+            "We could have taken a cheaper flight.",
+            "We could took a cheaper flight.",
+            "We could have take a cheaper flight."
+          ],
+          "answer": "We could have taken a cheaper flight.",
+          "explanationPt": "COULD HAVE + particípio = poderia ter. TAKE → TAKEN."
+        },
+        {
+          "id": "b2-08-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We",
+            "shouldn't have taken",
+            "that train"
+          ],
+          "answer": "We shouldn't have taken that train",
+          "explanationPt": "SHOULDN'T HAVE + particípio = não deveria ter."
+        },
+        {
+          "id": "b2-08-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I should have checked the forecast.",
+          "target": "negative",
+          "answer": "I shouldn't have checked the forecast.",
+          "explanationPt": "Negativa: SHOULDN'T HAVE + particípio."
+        },
+        {
+          "id": "b2-08-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I think I overpaid ___ this taxi.",
+          "options": [
+            "for",
+            "to",
+            "by"
+          ],
+          "answer": "for",
+          "explanationPt": "Pagar POR algo: pay FOR."
+        }
+      ]
+    },
+    {
+      "id": "b2-08-l2",
+      "title": "Deduções sobre o passado",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-08-l2-v1",
+          "term": "must have",
+          "sentence": "The train must have left already.",
+          "translationPt": "deve ter (certeza)"
+        },
+        {
+          "id": "b2-08-l2-v2",
+          "term": "can't have",
+          "sentence": "She can't have received my email; she's offline.",
+          "translationPt": "não pode ter"
+        },
+        {
+          "id": "b2-08-l2-v3",
+          "term": "might have",
+          "sentence": "I might have left my passport at the hotel.",
+          "translationPt": "posso ter"
+        },
+        {
+          "id": "b2-08-l2-v4",
+          "term": "to drop",
+          "sentence": "He must have dropped his wallet in the taxi.",
+          "translationPt": "deixar cair"
+        },
+        {
+          "id": "b2-08-l2-v5",
+          "term": "lost and found",
+          "sentence": "Ask at the lost and found office.",
+          "translationPt": "achados e perdidos"
+        },
+        {
+          "id": "b2-08-l2-v6",
+          "term": "to realise",
+          "sentence": "I realised my passport was missing at the gate.",
+          "translationPt": "perceber"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-08-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Você tem quase certeza que o trem já partiu.",
+          "options": [
+            "The train must have left already.",
+            "The train must left already.",
+            "The train should have leave."
+          ],
+          "answer": "The train must have left already.",
+          "explanationPt": "MUST HAVE + particípio = dedução forte sobre o passado."
+        },
+        {
+          "id": "b2-08-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "She ___ have received my email; she's offline. (impossível)",
+          "answer": "can't",
+          "explanationPt": "CAN'T HAVE = não é possível que tenha.",
+          "accept": [
+            "cannot",
+            "could not",
+            "couldn't"
+          ]
+        },
+        {
+          "id": "b2-08-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "I might have left my passport at the hotel.",
+          "options": [
+            "Talvez eu tenha deixado o passaporte no hotel",
+            "Com certeza deixei o passaporte no hotel",
+            "Vou deixar o passaporte no hotel"
+          ],
+          "answer": "Talvez eu tenha deixado o passaporte no hotel",
+          "explanationPt": "MIGHT HAVE = talvez tenha."
+        },
+        {
+          "id": "b2-08-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "He must have",
+            "dropped",
+            "his wallet",
+            "in the taxi"
+          ],
+          "answer": "He must have dropped his wallet in the taxi",
+          "explanationPt": "Dedução: must have + particípio."
+        },
+        {
+          "id": "b2-08-l2-e5",
+          "type": "multipleChoice",
+          "prompt": "Onde perguntar por um objeto perdido?",
+          "options": [
+            "At the lost and found office.",
+            "At the found and lost office.",
+            "At the losing office."
+          ],
+          "answer": "At the lost and found office.",
+          "explanationPt": "LOST AND FOUND = achados e perdidos."
+        },
+        {
+          "id": "b2-08-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "I realised my passport was missing ___ the gate.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "at",
+          "explanationPt": "Ponto específico do aeroporto: AT the gate."
+        }
+      ]
+    }
+  ]
+}

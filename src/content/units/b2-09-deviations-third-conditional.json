@@ -1,0 +1,238 @@
+{
+  "id": "b2-09",
+  "level": "B2",
+  "order": 9,
+  "title": "Desvios: e se tivéssemos…",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Third Conditional",
+  "lessons": [
+    {
+      "id": "b2-09-l1",
+      "title": "Se tivéssemos feito…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-09-l1-v1",
+          "term": "If we had checked",
+          "sentence": "If we had checked the batteries, the logger wouldn't have failed.",
+          "translationPt": "Se tivéssemos verificado"
+        },
+        {
+          "id": "b2-09-l1-v2",
+          "term": "wouldn't have",
+          "sentence": "The cycle wouldn't have stopped if the door had been closed.",
+          "translationPt": "não teria"
+        },
+        {
+          "id": "b2-09-l1-v3",
+          "term": "root cause",
+          "sentence": "We found the root cause of the deviation.",
+          "translationPt": "causa raiz"
+        },
+        {
+          "id": "b2-09-l1-v4",
+          "term": "to prevent",
+          "sentence": "Better training could have prevented the error.",
+          "translationPt": "evitar / prevenir"
+        },
+        {
+          "id": "b2-09-l1-v5",
+          "term": "CAPA",
+          "sentence": "A CAPA was opened to prevent it from happening again.",
+          "translationPt": "ação corretiva e preventiva"
+        },
+        {
+          "id": "b2-09-l1-v6",
+          "term": "lesson learned",
+          "sentence": "The main lesson learned is to check everything twice.",
+          "translationPt": "lição aprendida"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-09-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Escolha a 3ª condicional correta.",
+          "options": [
+            "If we had checked the batteries, the logger wouldn't have failed.",
+            "If we checked the batteries, the logger won't fail.",
+            "If we would have checked, the logger hadn't failed."
+          ],
+          "answer": "If we had checked the batteries, the logger wouldn't have failed.",
+          "explanationPt": "IF + HAD + particípio, WOULD HAVE + particípio."
+        },
+        {
+          "id": "b2-09-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "If the door had been closed, the cycle wouldn't have ___. (stop)",
+          "answer": "stopped",
+          "explanationPt": "WOULD(N'T) HAVE + particípio."
+        },
+        {
+          "id": "b2-09-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "Better training could have prevented the error.",
+          "options": [
+            "Better training could have prevented the error.",
+            "Better training could prevented the error.",
+            "Better training can have prevent the error."
+          ],
+          "answer": "Better training could have prevented the error.",
+          "explanationPt": "COULD HAVE + particípio = poderia ter."
+        },
+        {
+          "id": "b2-09-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We found",
+            "the root cause",
+            "of the deviation"
+          ],
+          "answer": "We found the root cause of the deviation",
+          "explanationPt": "ROOT CAUSE = causa raiz."
+        },
+        {
+          "id": "b2-09-l1-e5",
+          "type": "multipleChoice",
+          "prompt": "Junte: \"We didn't calibrate. The sensor drifted.\"",
+          "options": [
+            "If we had calibrated, the sensor wouldn't have drifted.",
+            "If we calibrated, the sensor didn't drift.",
+            "If we had calibrate, the sensor won't drift."
+          ],
+          "answer": "If we had calibrated, the sensor wouldn't have drifted.",
+          "explanationPt": "Passado irreal: if + had + particípio."
+        },
+        {
+          "id": "b2-09-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "A CAPA was opened to prevent it ___ happening again.",
+          "options": [
+            "from",
+            "to",
+            "of"
+          ],
+          "answer": "from",
+          "explanationPt": "PREVENT something FROM + -ING."
+        }
+      ]
+    },
+    {
+      "id": "b2-09-l2",
+      "title": "Explicando um desvio",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-09-l2-v1",
+          "term": "to occur",
+          "sentence": "The deviation occurred during the fifth cycle.",
+          "translationPt": "ocorrer"
+        },
+        {
+          "id": "b2-09-l2-v2",
+          "term": "impact",
+          "sentence": "The deviation had no impact on product quality.",
+          "translationPt": "impacto"
+        },
+        {
+          "id": "b2-09-l2-v3",
+          "term": "to assess",
+          "sentence": "We assessed the risk before continuing.",
+          "translationPt": "avaliar"
+        },
+        {
+          "id": "b2-09-l2-v4",
+          "term": "corrective action",
+          "sentence": "The corrective action was to replace the seal.",
+          "translationPt": "ação corretiva"
+        },
+        {
+          "id": "b2-09-l2-v5",
+          "term": "to recur",
+          "sentence": "We need to make sure it does not recur.",
+          "translationPt": "repetir-se"
+        },
+        {
+          "id": "b2-09-l2-v6",
+          "term": "out of specification",
+          "sentence": "One result was out of specification.",
+          "translationPt": "fora de especificação"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-09-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Como dizer que o desvio não afetou a qualidade?",
+          "options": [
+            "The deviation had no impact on product quality.",
+            "The deviation had not impact in product quality.",
+            "The deviation impacted nothing the quality."
+          ],
+          "answer": "The deviation had no impact on product quality.",
+          "explanationPt": "HAVE NO IMPACT ON = não ter impacto em."
+        },
+        {
+          "id": "b2-09-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The deviation ___ during the fifth cycle. (occur, passado)",
+          "answer": "occurred",
+          "explanationPt": "OCCUR → OCCURRED (dobra o R)."
+        },
+        {
+          "id": "b2-09-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "One result was out of specification.",
+          "options": [
+            "Um resultado ficou fora da especificação",
+            "Um resultado foi perdido",
+            "Todos os resultados foram aprovados"
+          ],
+          "answer": "Um resultado ficou fora da especificação",
+          "explanationPt": "OUT OF SPECIFICATION (OOS) = fora de especificação."
+        },
+        {
+          "id": "b2-09-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "We assessed",
+            "the risk",
+            "before continuing"
+          ],
+          "answer": "We assessed the risk before continuing",
+          "explanationPt": "BEFORE + verbo-ING."
+        },
+        {
+          "id": "b2-09-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "The deviation had an impact on quality.",
+          "target": "negative",
+          "answer": "The deviation didn't have an impact on quality.",
+          "explanationPt": "Negativa de HAD (verbo principal): DIDN'T HAVE."
+        },
+        {
+          "id": "b2-09-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "The deviation had no impact ___ product quality.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on",
+          "explanationPt": "IMPACT ON = impacto em."
+        }
+      ]
+    }
+  ]
+}

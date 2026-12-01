@@ -1,0 +1,235 @@
+{
+  "id": "b2-11",
+  "level": "B2",
+  "order": 11,
+  "title": "Estudos longos: o que vinha acontecendo",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Past Perfect Continuous",
+  "lessons": [
+    {
+      "id": "b2-11-l1",
+      "title": "Vinha fazendo…",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-11-l1-v1",
+          "term": "had been running",
+          "sentence": "The autoclave had been running for six hours when the alarm went off.",
+          "translationPt": "vinha funcionando"
+        },
+        {
+          "id": "b2-11-l1-v2",
+          "term": "to go off",
+          "sentence": "The alarm went off at 3 a.m.",
+          "translationPt": "disparar (alarme)"
+        },
+        {
+          "id": "b2-11-l1-v3",
+          "term": "had been waiting",
+          "sentence": "We had been waiting for the loggers for two weeks.",
+          "translationPt": "vínhamos esperando"
+        },
+        {
+          "id": "b2-11-l1-v4",
+          "term": "shift",
+          "sentence": "The night shift had been working since ten.",
+          "translationPt": "turno"
+        },
+        {
+          "id": "b2-11-l1-v5",
+          "term": "overheating",
+          "sentence": "The pump had been overheating for days.",
+          "translationPt": "superaquecimento"
+        },
+        {
+          "id": "b2-11-l1-v6",
+          "term": "maintenance",
+          "sentence": "Maintenance had been planned for that week.",
+          "translationPt": "manutenção"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-11-l1-e1",
+          "type": "multipleChoice",
+          "prompt": "Ação longa antes de outra no passado:",
+          "options": [
+            "The autoclave had been running for six hours when the alarm went off.",
+            "The autoclave has been running six hours when the alarm went off.",
+            "The autoclave was ran for six hours when the alarm go off."
+          ],
+          "answer": "The autoclave had been running for six hours when the alarm went off.",
+          "explanationPt": "HAD BEEN + -ING = vinha fazendo (até um ponto do passado)."
+        },
+        {
+          "id": "b2-11-l1-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "We had been ___ for the loggers for two weeks. (wait)",
+          "answer": "waiting",
+          "explanationPt": "HAD BEEN + -ING."
+        },
+        {
+          "id": "b2-11-l1-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "The pump had been overheating for days.",
+          "options": [
+            "The pump had been overheating for days.",
+            "The pump has overheating for days.",
+            "The pump had overheat for days."
+          ],
+          "answer": "The pump had been overheating for days.",
+          "explanationPt": "HAD BEEN OVERHEATING = vinha superaquecendo."
+        },
+        {
+          "id": "b2-11-l1-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The alarm",
+            "went off",
+            "at 3 a.m."
+          ],
+          "answer": "The alarm went off at 3 a.m.",
+          "explanationPt": "GO OFF (alarme) = disparar. Passado: went off."
+        },
+        {
+          "id": "b2-11-l1-e5",
+          "type": "transform",
+          "prompt": "Passe para a PERGUNTA.",
+          "source": "The night shift had been working since ten.",
+          "target": "question",
+          "answer": "Had the night shift been working since ten?",
+          "explanationPt": "Pergunta: HAD + sujeito + BEEN + -ING."
+        },
+        {
+          "id": "b2-11-l1-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Maintenance had been planned ___ that week.",
+          "options": [
+            "for",
+            "to",
+            "at"
+          ],
+          "answer": "for",
+          "explanationPt": "Planejado PARA: planned FOR."
+        }
+      ]
+    },
+    {
+      "id": "b2-11-l2",
+      "title": "Explicando a causa",
+      "estMinutes": 5,
+      "vocab": [
+        {
+          "id": "b2-11-l2-v1",
+          "term": "which is why",
+          "sentence": "The sensor had been drifting, which is why we recalibrated it.",
+          "translationPt": "e é por isso que"
+        },
+        {
+          "id": "b2-11-l2-v2",
+          "term": "due to",
+          "sentence": "The delay was due to a broken valve.",
+          "translationPt": "devido a"
+        },
+        {
+          "id": "b2-11-l2-v3",
+          "term": "valve",
+          "sentence": "The valve had been leaking for a while.",
+          "translationPt": "válvula"
+        },
+        {
+          "id": "b2-11-l2-v4",
+          "term": "to leak",
+          "sentence": "Water was leaking from the door.",
+          "translationPt": "vazar"
+        },
+        {
+          "id": "b2-11-l2-v5",
+          "term": "to shut down",
+          "sentence": "We shut down the sterilizer for repairs.",
+          "translationPt": "desligar"
+        },
+        {
+          "id": "b2-11-l2-v6",
+          "term": "repair",
+          "sentence": "The repair took two days.",
+          "translationPt": "conserto"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-11-l2-e1",
+          "type": "multipleChoice",
+          "prompt": "Complete: \"The delay was ___ a broken valve.\"",
+          "options": [
+            "due to",
+            "because",
+            "due of"
+          ],
+          "answer": "due to",
+          "explanationPt": "DUE TO + substantivo = devido a."
+        },
+        {
+          "id": "b2-11-l2-e2",
+          "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "The valve had been ___ for a while. (leak)",
+          "answer": "leaking",
+          "explanationPt": "HAD BEEN + -ING."
+        },
+        {
+          "id": "b2-11-l2-e3",
+          "type": "listenChoose",
+          "prompt": "Ouça e escolha o significado.",
+          "audioText": "We shut down the sterilizer for repairs.",
+          "options": [
+            "Desligamos o esterilizador para conserto",
+            "Abrimos o esterilizador para limpeza",
+            "Ligamos o esterilizador depois do conserto"
+          ],
+          "answer": "Desligamos o esterilizador para conserto",
+          "explanationPt": "SHUT DOWN = desligar (parar a operação)."
+        },
+        {
+          "id": "b2-11-l2-e4",
+          "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": [
+            "The sensor had been drifting,",
+            "which is why",
+            "we recalibrated it"
+          ],
+          "answer": "The sensor had been drifting, which is why we recalibrated it",
+          "explanationPt": "WHICH IS WHY liga causa e consequência."
+        },
+        {
+          "id": "b2-11-l2-e5",
+          "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "The repair took two days.",
+          "target": "negative",
+          "answer": "The repair didn't take two days.",
+          "explanationPt": "Negativa no passado: DIDN'T TAKE."
+        },
+        {
+          "id": "b2-11-l2-e6",
+          "type": "prepositionSwap",
+          "prompt": "Escolha a palavra certa.",
+          "sentence": "Water was leaking ___ the door.",
+          "options": [
+            "from",
+            "of",
+            "by"
+          ],
+          "answer": "from",
+          "explanationPt": "Saindo DE: leaking FROM."
+        }
+      ]
+    }
+  ]
+}
