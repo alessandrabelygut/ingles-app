@@ -24,6 +24,16 @@ export function PathScreen() {
             <p className="text-sm text-slate-600 dark:text-slate-400">
               {u.grammar} · {t.path.lessons(u.lessons.length)}
             </p>
+            <ul className="mt-3 flex flex-col gap-2">
+              {u.lessons.map((l) => (
+                <li key={l.id}>
+                  <Link to={`/licao/${l.id}`} className="flex min-h-12 items-center justify-between rounded-xl bg-slate-100 px-3 font-medium hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">
+                    <span>{l.title}</span>
+                    <span className="text-sm text-slate-600 dark:text-slate-400">{t.path.minutes(l.estMinutes)}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </li>
         ))}
       </ol>

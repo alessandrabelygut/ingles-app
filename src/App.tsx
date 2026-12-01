@@ -3,6 +3,7 @@ import { HashRouter, Route, Routes } from 'react-router-dom'
 import { loadSettings } from './settings'
 import { HomeScreen } from './features/home/HomeScreen'
 import { PathScreen } from './features/path/PathScreen'
+import { LessonScreen } from './features/lesson/LessonScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -26,6 +27,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomeScreen />} />
           <Route path="/trilha" element={<PathScreen />} />
+          <Route path="/licao/:lessonId" element={<LessonScreen />} />
         </Routes>
       </div>
     </HashRouter>
