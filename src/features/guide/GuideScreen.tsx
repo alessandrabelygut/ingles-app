@@ -19,7 +19,7 @@ export function GuideScreen() {
   return (
     <main className="flex flex-col gap-4">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">Guia de dúvidas</h1>
+      <h1 className="text-2xl font-black">Guia de dúvidas</h1>
       <label className="flex flex-col gap-1">
         <span className="text-sm font-medium">Buscar (português ou inglês)</span>
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Ex.: although, desvio, preposição"

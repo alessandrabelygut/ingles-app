@@ -12,7 +12,7 @@ export function MissionsScreen() {
   return (
     <main className="flex flex-col gap-4">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">Missões sem professor</h1>
+      <h1 className="text-2xl font-black">Missões sem professor</h1>
       <p className="text-slate-700 dark:text-slate-300">Situações reais em português. Você responde em inglês, falando ou escrevendo, e depois se avalia.</p>
       <ul className="flex flex-col gap-3">
         {list.map((m) => (

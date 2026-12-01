@@ -53,7 +53,7 @@ export function CardSheet({ draft, onClose, onSaved }: { draft: Draft; onClose: 
           <label className="flex flex-col gap-1"><span className="text-sm font-medium">Nome do tema</span>
             <input className={input} value={newDeck} onChange={(e) => setNewDeck(e.target.value)} required placeholder="Ex.: Validação" /></label>
         )}
-        <button type="submit" disabled={!term.trim() || !translation.trim()} className="mt-1 min-h-14 rounded-2xl bg-indigo-700 text-lg font-semibold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
+        <button type="submit" disabled={!term.trim() || !translation.trim()} className="mt-1 min-h-14 rounded-2xl bg-indigo-700 text-lg font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
           Salvar card
         </button>
       </form>

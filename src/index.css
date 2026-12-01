@@ -1,6 +1,49 @@
 @import "tailwindcss";
+@import "@fontsource-variable/nunito";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * "Viagem / Europa" theme: cream paper, navy ink, orange accent, ticket-shaped cards.
+ * The screens use Tailwind's `slate` and `indigo` names; here `slate` becomes the
+ * navy/cream neutral scale and `indigo` the orange accent, so every screen picks up
+ * the theme without renaming classes. Pairs used in the UI keep WCAG AA contrast
+ * (e.g. white on indigo-700, slate-950 on indigo-500, slate-500 on slate-50).
+ */
+@theme {
+  --font-sans: "Nunito Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-slate-50: #fbf6ec;
+  --color-slate-100: #f3ecdd;
+  --color-slate-200: #e7dec9;
+  --color-slate-300: #d2c6ad;
+  --color-slate-400: #929ab0;
+  --color-slate-500: #5b6582;
+  --color-slate-600: #444e6c;
+  --color-slate-700: #323c5b;
+  --color-slate-800: #222d4d;
+  --color-slate-900: #17223f;
+  --color-slate-950: #0d1630;
+
+  --color-indigo-50: #fff5eb;
+  --color-indigo-100: #ffe7d1;
+  --color-indigo-200: #fecb9f;
+  --color-indigo-300: #fdad6b;
+  --color-indigo-400: #fb913d;
+  --color-indigo-500: #f97a1f;
+  --color-indigo-600: #d9620c;
+  --color-indigo-700: #b3480a;
+  --color-indigo-800: #8e3a0b;
+  --color-indigo-900: #6f2e0d;
+  --color-indigo-950: #3e1605;
+
+  --animate-pop: pop 0.35s ease-out;
+  @keyframes pop {
+    0% { transform: scale(0.96); opacity: 0.6; }
+    60% { transform: scale(1.02); opacity: 1; }
+    100% { transform: scale(1); }
+  }
+}
 
 :root {
   color-scheme: light dark;
@@ -8,16 +51,35 @@
 
 body {
   @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
-@theme {
-  --animate-pop: pop 0.35s ease-out;
-  @keyframes pop {
-    0% { transform: scale(0.96); opacity: 0.6; }
-    60% { transform: scale(1.02); opacity: 1; }
-    100% { transform: scale(1); }
-  }
+h1, h2 {
+  letter-spacing: -0.01em;
+}
+
+/* Dashed tear line of a ticket card, with round notches cut into both edges. */
+.ticket-tear {
+  position: relative;
+  border-top: 2px dashed var(--tear-color, var(--color-slate-300));
+}
+.ticket-tear::before,
+.ticket-tear::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--color-slate-50);
+}
+.ticket-tear::before { left: calc(-1 * var(--tear-inset, 1.25rem) - 11px); }
+.ticket-tear::after { right: calc(-1 * var(--tear-inset, 1.25rem) - 11px); }
+.dark .ticket-tear::before,
+.dark .ticket-tear::after {
+  background: var(--color-slate-950);
+}
+.dark .ticket-tear {
+  --tear-color: var(--color-slate-700);
 }
 
 @media (prefers-reduced-motion: reduce) {

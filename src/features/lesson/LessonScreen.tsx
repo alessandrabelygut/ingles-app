@@ -46,11 +46,11 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
     return (
       <main className="flex flex-col items-center gap-6 pt-10 text-center">
         <div className="animate-pop text-6xl" aria-hidden>🎉</div>
-        <h1 className="text-3xl font-bold">Lição concluída!</h1>
+        <h1 className="text-3xl font-black">Lição concluída!</h1>
         <p className="text-lg">Você acertou <strong>{pct}%</strong> de primeira.</p>
         <p className="text-slate-600 dark:text-slate-400">{lesson.vocab.length} palavras novas foram para os seus cards.</p>
         <button type="button" onClick={() => navigate('/trilha')}
-          className="min-h-14 w-full rounded-2xl bg-indigo-700 text-lg font-semibold text-white dark:bg-indigo-500 dark:text-slate-950">
+          className="min-h-14 w-full rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">
           Voltar à trilha
         </button>
       </main>
@@ -62,9 +62,11 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
       <div className="flex items-center gap-3">
         <Link to="/trilha" aria-label="Sair da lição" className="flex size-11 items-center justify-center rounded-full text-2xl hover:bg-slate-200 dark:hover:bg-slate-800">×</Link>
         <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuenow={Math.round(S.progress(session) * 100)} aria-valuemin={0} aria-valuemax={100}>
-          <div className="h-full rounded-full bg-emerald-600 transition-all duration-500" style={{ width: `${S.progress(session) * 100}%` }} />
+          <div className="h-full rounded-full bg-indigo-500 transition-all duration-500" style={{ width: `${S.progress(session) * 100}%` }} />
         </div>
+        <span className="min-w-12 text-right text-sm font-bold text-slate-600 dark:text-slate-400">{Math.min(session.index + 1, session.queue.length)} de {session.queue.length}</span>
       </div>
+      <p className="-mb-3 text-xs font-bold uppercase tracking-widest text-indigo-700 dark:text-indigo-300">{lesson.title}</p>
 
       {exercise && (
         <ExerciseView
@@ -90,7 +92,7 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
           )}
           <button type="button" autoFocus
             onClick={() => { setSession(S.answer(session, feedback.correct)); setFeedback(null) }}
-            className={`min-h-14 rounded-2xl text-lg font-semibold text-white ${feedback.correct ? 'bg-emerald-700' : 'bg-rose-700'}`}>
+            className={`min-h-14 rounded-2xl text-lg font-extrabold text-white ${feedback.correct ? 'bg-emerald-700' : 'bg-rose-700'}`}>
             Continuar
           </button>
         </section>

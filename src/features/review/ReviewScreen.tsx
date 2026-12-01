@@ -43,11 +43,11 @@ export function ReviewScreen() {
     return (
       <main className="flex flex-col items-center gap-6 pt-10 text-center">
         <div className="animate-pop text-6xl" aria-hidden>✅</div>
-        <h1 className="text-2xl font-bold">{done > 0 ? 'Revisão do dia concluída!' : 'Nada para revisar agora'}</h1>
+        <h1 className="text-2xl font-black">{done > 0 ? 'Revisão do dia concluída!' : 'Nada para revisar agora'}</h1>
         <p className="text-slate-600 dark:text-slate-400">
           {done > 0 ? `Você revisou ${done} ${done === 1 ? 'card' : 'cards'}. Volte amanhã!` : 'Faça uma lição para ganhar cards novos.'}
         </p>
-        <Link to="/" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-indigo-700 text-lg font-semibold text-white dark:bg-indigo-500 dark:text-slate-950">Início</Link>
+        <Link to="/" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">Início</Link>
       </main>
     )
   }
@@ -89,18 +89,20 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
 
   return (
     <section className="flex flex-col gap-5">
-      <div className="flex min-h-48 flex-col justify-center gap-3 rounded-3xl bg-white p-6 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <div className="flex min-h-48 flex-col justify-center gap-3 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
         {isNew(card) && <span className="self-start rounded-full bg-violet-100 px-2.5 py-0.5 text-xs font-semibold text-violet-900 dark:bg-violet-900/60 dark:text-violet-100">Novo</span>}
         {card.origin === 'document' && <span className="self-start text-xs text-slate-500 dark:text-slate-400">Dos seus documentos</span>}
         {mode === 'en-pt' ? (
           <>
-            <p className="text-2xl font-bold">{card.front}</p>
+            <p className="text-3xl font-black">{card.front}</p>
+            <div className="ticket-tear my-2" aria-hidden />
             <p className="text-lg text-slate-700 dark:text-slate-300">{card.sentence}</p>
             <div><ListenButton text={card.sentence} /></div>
           </>
         ) : (
           <>
-            <p className="text-2xl font-bold">{card.back}</p>
+            <p className="text-3xl font-black">{card.back}</p>
+            <div className="ticket-tear my-2" aria-hidden />
             <p className="text-lg text-slate-700 dark:text-slate-300">{blankTerm(card.sentence, card.front)}</p>
           </>
         )}
@@ -113,14 +115,14 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
             <input autoFocus autoCapitalize="off" autoCorrect="off" spellCheck={false} value={typed} onChange={(e) => setTyped(e.target.value)}
               className="min-h-14 rounded-2xl bg-white px-4 text-lg ring-1 ring-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 dark:bg-slate-900 dark:ring-slate-700" />
           </label>
-          <button type="submit" className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-semibold text-white dark:bg-indigo-500 dark:text-slate-950">Verificar</button>
+          <button type="submit" className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">Verificar</button>
         </form>
       )}
 
       {mode !== 'typing' && !revealed && (
         <>
           <p className="text-center text-sm text-slate-600 dark:text-slate-400">Tente lembrar antes de ver a resposta.</p>
-          <button type="button" onClick={() => setRevealed(true)} className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-semibold text-white dark:bg-indigo-500 dark:text-slate-950">Mostrar resposta</button>
+          <button type="button" onClick={() => setRevealed(true)} className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">Mostrar resposta</button>
         </>
       )}
 
@@ -139,7 +141,7 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
           <div className="grid grid-cols-2 gap-3">
             {grades.map((g) => (
               <button key={g.grade} type="button" onClick={() => onGrade(g.grade)}
-                className={`min-h-14 rounded-2xl text-lg font-semibold ${g.cls} ${typedOk === false && g.grade === 0 ? 'ring-4 ring-rose-300' : ''}`}>
+                className={`min-h-14 rounded-2xl text-lg font-extrabold ${g.cls} ${typedOk === false && g.grade === 0 ? 'ring-4 ring-rose-300' : ''}`}>
                 {g.label}
               </button>
             ))}

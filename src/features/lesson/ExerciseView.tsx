@@ -57,7 +57,7 @@ function ChoiceExercise({ exercise: e, onAnswer, locked }: Props & { exercise: E
           {!speechAvailable() && <p className="text-sm">Áudio indisponível neste aparelho. Texto: “{e.audioText}”</p>}
         </div>
       )}
-      {sentence && <p className="rounded-xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">{sentence}</p>}
+      {sentence && <p className="rounded-2xl bg-white p-4 text-lg shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">{sentence}</p>}
       <div className="flex flex-col gap-3">
         {options.map((opt) => {
           const isPicked = picked === opt
@@ -95,7 +95,7 @@ function TypingExercise({ exercise: e, onAnswer, locked }: Props & { exercise: E
       }}
     >
       <Prompt>{e.prompt}</Prompt>
-      <p className="rounded-xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <p className="rounded-2xl bg-white p-4 text-lg shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
         {e.type === 'transform' && <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Para {formLabel[e.target]}</span>}
         {shown}
       </p>
@@ -113,7 +113,7 @@ function TypingExercise({ exercise: e, onAnswer, locked }: Props & { exercise: E
         />
       </label>
       {!locked && (
-        <button type="submit" disabled={!value.trim()} className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-semibold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
+        <button type="submit" disabled={!value.trim()} className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
           Verificar
         </button>
       )}
@@ -146,7 +146,7 @@ function BuildExercise({ exercise: e, onAnswer, locked }: Props & { exercise: Ex
       </div>
       {!locked && (
         <button type="button" disabled={chosen.length !== e.blocks.length} onClick={() => onAnswer(checkAnswer(e, sentence), sentence)}
-          className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-semibold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
+          className="min-h-14 rounded-2xl bg-indigo-700 text-lg font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
           Verificar
         </button>
       )}

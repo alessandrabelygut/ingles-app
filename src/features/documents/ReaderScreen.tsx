@@ -94,7 +94,7 @@ export function ReaderScreen() {
         <button type="button"
           onMouseDown={(e) => e.preventDefault()}
           onClick={() => { setDraft({ term: selection.text, sentence: sentenceAround(selection.paragraph, selection.start, selection.start + selection.text.length), docId: doc.id }); window.getSelection()?.removeAllRanges() }}
-          className="fixed inset-x-4 bottom-4 mx-auto min-h-14 max-w-md rounded-2xl bg-indigo-700 text-lg font-semibold text-white shadow-xl dark:bg-indigo-500 dark:text-slate-950">
+          className="fixed inset-x-4 bottom-4 mx-auto min-h-14 max-w-md rounded-2xl bg-indigo-700 text-lg font-extrabold text-white shadow-xl dark:bg-indigo-500 dark:text-slate-950">
           Criar card com “{selection.text.length > 24 ? selection.text.slice(0, 24) + '…' : selection.text}”
         </button>
       )}

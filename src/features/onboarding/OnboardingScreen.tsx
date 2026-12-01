@@ -8,7 +8,7 @@ import { loadSettings, saveSettings } from '../../settings'
 
 type Step = 'intro' | 'test' | 'result' | 'goal'
 
-const primary = 'min-h-14 w-full rounded-2xl bg-indigo-700 text-lg font-semibold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950'
+const primary = 'min-h-14 w-full rounded-2xl bg-indigo-700 text-lg font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950'
 const chip = (on: boolean) =>
   `min-h-12 rounded-2xl px-4 text-lg font-semibold ring-1 ${on ? 'bg-indigo-700 text-white ring-indigo-700 dark:bg-indigo-500 dark:text-slate-950' : 'bg-white ring-slate-300 dark:bg-slate-900 dark:ring-slate-700'}`
 
@@ -24,7 +24,7 @@ export function OnboardingScreen() {
   if (step === 'intro') {
     return (
       <main className="flex flex-col gap-6 pt-8">
-        <h1 className="text-3xl font-bold">Boas-vindas! 👋</h1>
+        <h1 className="text-3xl font-black">Boas-vindas! 👋</h1>
         <p className="text-lg">Em 10 a 15 minutos por dia você vai treinar inglês para a viagem e para o trabalho.</p>
         <p className="text-lg">Primeiro, 8 perguntas rápidas para descobrir seu nível.</p>
         <p className="rounded-2xl bg-emerald-50 p-4 text-emerald-950 dark:bg-emerald-950 dark:text-emerald-50">🔒 Tudo fica salvo só neste aparelho. Nada é enviado para a internet.</p>
@@ -68,7 +68,7 @@ export function OnboardingScreen() {
   if (step === 'result') {
     return (
       <main className="flex flex-col gap-6 pt-8">
-        <h1 className="text-2xl font-bold">Seu nível</h1>
+        <h1 className="text-2xl font-black">Seu nível</h1>
         {qIndex > 0 && <p className="text-lg">Você acertou {correct} de {placementTest.length}. Sugestão: <strong>{level}</strong>.</p>}
         <p>Se achar que não combina, escolha outro. Você pode mudar depois.</p>
         <div role="radiogroup" aria-label="Nível" className="grid grid-cols-5 gap-2">
@@ -86,7 +86,7 @@ export function OnboardingScreen() {
 
   return (
     <main className="flex flex-col gap-6 pt-8">
-      <h1 className="text-2xl font-bold">Sua meta diária</h1>
+      <h1 className="text-2xl font-black">Sua meta diária</h1>
       <fieldset className="flex flex-col gap-3">
         <legend className="mb-2 font-medium">Minutos por dia</legend>
         <div className="flex gap-2">
