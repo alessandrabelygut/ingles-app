@@ -8,6 +8,7 @@ import { db, type EpisodeRecord } from '../../db/schema'
 import { GapPractice } from '../../components/GapPractice'
 import { ListenAllButton, SpeakIcon } from '../../components/Listen'
 import { TappableText } from '../../components/TappableText'
+import { LineTranslation } from './LineTranslation'
 
 const PAGE = 20
 const stopwords = new Set(stopwordsJson as string[])
@@ -51,7 +52,7 @@ function EpisodeView({ ep }: { ep: EpisodeRecord }) {
       <header>
         <p className="text-xs font-bold uppercase tracking-widest text-indigo-700 dark:text-indigo-300">{ep.series}</p>
         <h1 className="text-3xl font-black">Temporada {ep.season} · Episódio {ep.episode}</h1>
-        <p className="text-sm text-slate-600 dark:text-slate-400">Toque numa palavra para traduzir e salvar.</p>
+        <p className="text-sm text-slate-600 dark:text-slate-400">Toque numa palavra para traduzir e salvar. Para um trecho (ex.: “carried out by”), toque na primeira palavra e depois onde ele termina.</p>
       </header>
 
       {practice ? (
@@ -67,13 +68,20 @@ function EpisodeView({ ep }: { ep: EpisodeRecord }) {
         <ListenAllButton texts={lines.map((l) => l.text)} label="Ouvir esta parte" />
       </div>
       <ol className="flex flex-col gap-2">
-        {lines.map((l, i) => (
-          <li key={page * PAGE + i} className="flex items-start gap-3 rounded-2xl bg-white p-3 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
-            <span className="mt-1 w-10 shrink-0 font-mono text-xs text-slate-500 dark:text-slate-400">{clock(l.start)}</span>
-            <p className="flex-1 text-lg leading-relaxed"><TappableText text={l.text} origin={origin} /></p>
-            <SpeakIcon text={l.text} />
-          </li>
-        ))}
+        {lines.map((l, i) => {
+          const n = page * PAGE + i
+          const own = ep.translations?.[n]
+          return (
+            <li key={n} className="flex items-start gap-3 rounded-2xl bg-white p-3 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+              <span className="mt-1 w-10 shrink-0 font-mono text-xs text-slate-500 dark:text-slate-400">{clock(l.start)}</span>
+              <div className="flex flex-1 flex-col gap-1">
+                <p className="text-lg leading-relaxed"><TappableText text={l.text} origin={origin} sentencePt={own} /></p>
+                <LineTranslation episodeId={ep.id} line={n} text={l.text} saved={own} />
+              </div>
+              <SpeakIcon text={l.text} />
+            </li>
+          )
+        })}
       </ol>
       <div className="grid grid-cols-2 gap-3">
         <button type="button" disabled={page === 0} onClick={() => goTo(page - 1)} className="min-h-14 rounded-2xl bg-white font-extrabold ring-1 ring-slate-300 disabled:opacity-40 dark:bg-slate-900 dark:ring-slate-700">← Anterior</button>

@@ -3,6 +3,9 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { units } from '../../content'
 import * as S from '../../core/exercises/session'
 import { completeLesson } from '../../db/repo'
+import { fullSentence } from '../../core/exercises/fullSentence'
+import { TranslationToggle } from '../../components/Translation'
+import { SpeakIcon } from '../../components/Listen'
 import { ExerciseView } from './ExerciseView'
 
 const cheers = ['Mandou bem!', 'Isso aí!', 'Perfeito!', 'Boa!', 'Excelente!']
@@ -40,6 +43,7 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
   if (!found) return <p>Lição não encontrada. <Link to="/trilha" className="underline">Voltar</Link></p>
   const { lesson } = found
   const exercise = S.current(session)
+  const full = exercise ? fullSentence(exercise) : null
 
   if (finished) {
     const pct = Math.round(S.score(session) * 100)
@@ -90,6 +94,15 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
               <p>{exercise.explanationPt}</p>
             </>
           )}
+          {full && (
+            <div className="flex flex-col gap-1 rounded-2xl bg-white/60 p-3 dark:bg-slate-950/30">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-lg font-semibold">{full}</p>
+                <SpeakIcon text={full} />
+              </div>
+              <TranslationToggle en={full} tone="inherit" />
+            </div>
+          )}
           <button type="button" autoFocus
             onClick={() => { setSession(S.answer(session, feedback.correct)); setFeedback(null) }}
             className={`min-h-14 rounded-2xl text-lg font-extrabold text-white ${feedback.correct ? 'bg-emerald-700' : 'bg-rose-700'}`}>
@@ -97,7 +110,7 @@ function LessonRunner({ lessonId }: { lessonId?: string }) {
           </button>
         </section>
       )}
-      {feedback && <div className="h-56" aria-hidden />}
+      {feedback && <div className={full ? 'h-96' : 'h-56'} aria-hidden />}
     </main>
   )
 }

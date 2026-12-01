@@ -5,6 +5,9 @@ import { lexicon } from '../../content/lexicon'
 import { lookup } from '../../core/words/lexicon'
 import { tenseSentences } from '../../core/words/tenses'
 import { sentencesWith } from '../../content/sentences'
+import { expressions, kindLabelPt } from '../../content/expressions'
+import { translationOf } from '../../content/translate'
+import { expressionForSelection, findExpressions, tokenize } from '../../core/words/expressions'
 import { db } from '../../db/schema'
 import { saveWord, wordId } from '../../db/words'
 
@@ -37,10 +40,11 @@ export function MyWordsScreen() {
           <li key={w.id}>
             <Link to={`/palavra/${encodeURIComponent(w.id)}`} className="flex min-h-16 items-center gap-3 rounded-2xl bg-white px-4 py-3 ring-1 ring-slate-200 hover:ring-indigo-400 dark:bg-slate-900 dark:ring-slate-800">
               <span className="flex-1">
-                <span className="block text-lg font-extrabold">{w.isVerb ? w.lemma : w.term}</span>
+                <span className="block text-lg font-extrabold">{w.isVerb || w.kind === 'expression' ? w.lemma : w.term}</span>
                 <span className="block text-sm text-slate-600 dark:text-slate-400">{w.translationPt || 'sem tradução'}</span>
               </span>
-              {w.isVerb && <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-bold text-indigo-900 dark:bg-indigo-950 dark:text-indigo-100">verbo</span>}
+              {w.kind === 'expression' ? <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-bold text-indigo-900 dark:bg-indigo-950 dark:text-indigo-100">{w.isVerb ? 'phrasal verb' : 'expressão'}</span>
+                : w.isVerb && <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-bold text-indigo-900 dark:bg-indigo-950 dark:text-indigo-100">verbo</span>}
               <span aria-hidden className="text-slate-400">›</span>
             </Link>
           </li>
@@ -58,6 +62,12 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
   const [sentence, setSentence] = useState('')
   const found = useMemo(() => (term.trim() && !term.trim().includes(' ') ? lookup(lexicon, term.trim()) : null), [term])
   const suggestion = found && found.form !== 'contraction' ? found : null
+  const multi = term.trim().includes(' ')
+  const expr = useMemo(() => {
+    if (!multi) return null
+    const toks = tokenize(lexicon, term.trim())
+    return expressionForSelection(findExpressions(lexicon, expressions, toks), 0, toks.length - 1)?.entry ?? null
+  }, [term, multi])
   const input = 'min-h-12 rounded-2xl bg-slate-50 px-4 ring-1 ring-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 dark:bg-slate-950 dark:ring-slate-700'
   return (
     <form className="flex flex-col gap-3 rounded-3xl bg-white p-5 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800"
@@ -65,6 +75,14 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
         e.preventDefault()
         const t = term.trim()
         if (!t) return
+        if (multi) {
+          const lemma = expr?.en ?? t.toLowerCase()
+          const s = sentence.trim() || expr?.examples[0].en || sentencesWith(t)[0]
+          await saveWord({ term: t.toLowerCase(), lemma, translationPt: pt.trim() || expr?.pt || '', sentence: s, sentencePt: s ? translationOf(s) : undefined, isVerb: expr?.kind === 'phrasal', kind: 'expression', expressionId: expr?.id, source: 'manual', origin: 'Dia a dia' })
+          onDone()
+          navigate(`/palavra/${encodeURIComponent(wordId(lemma))}`)
+          return
+        }
         const lemma = suggestion?.lemma ?? t.toLowerCase()
         // Without her own sentence, the review card still shows the word inside a real sentence.
         const example = suggestion?.verb
@@ -76,12 +94,13 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
       }}>
       <label className="flex flex-col gap-1">
         <span className="font-bold">Palavra ou expressão em inglês</span>
-        <input autoFocus autoCapitalize="off" autoCorrect="off" spellCheck={false} value={term} onChange={(e) => setTerm(e.target.value)} className={input} placeholder="ex.: arrived, sore throat" />
+        <input autoFocus autoCapitalize="off" autoCorrect="off" spellCheck={false} value={term} onChange={(e) => setTerm(e.target.value)} className={input} placeholder="ex.: arrived, carry out, sore throat" />
       </label>
       {suggestion && <p className="text-sm text-slate-600 dark:text-slate-400">No dicionário: <strong>{suggestion.lemma}</strong> = {suggestion.pt}</p>}
+      {expr && <p className="text-sm text-slate-600 dark:text-slate-400">{kindLabelPt[expr.kind]}: <strong>{expr.en}</strong> = {expr.pt}</p>}
       <label className="flex flex-col gap-1">
-        <span className="font-bold">Tradução {suggestion ? '(opcional)' : ''}</span>
-        <input value={pt} onChange={(e) => setPt(e.target.value)} className={input} placeholder={suggestion?.pt ?? 'em português'} />
+        <span className="font-bold">Tradução {suggestion || expr ? '(opcional)' : ''}</span>
+        <input value={pt} onChange={(e) => setPt(e.target.value)} className={input} placeholder={suggestion?.pt ?? expr?.pt ?? 'em português'} />
       </label>
       <label className="flex flex-col gap-1">
         <span className="font-bold">Frase onde você viu (opcional)</span>
@@ -89,7 +108,7 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
       </label>
       <div className="grid grid-cols-2 gap-3">
         <button type="button" onClick={onDone} className="min-h-14 rounded-2xl bg-white font-extrabold ring-1 ring-slate-300 dark:bg-slate-900 dark:ring-slate-700">Cancelar</button>
-        <button type="submit" disabled={!term.trim() || (!suggestion && !pt.trim())} className="min-h-14 rounded-2xl bg-indigo-700 font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">Salvar</button>
+        <button type="submit" disabled={!term.trim() || (!suggestion && !expr && !pt.trim())} className="min-h-14 rounded-2xl bg-indigo-700 font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">Salvar</button>
       </div>
     </form>
   )
