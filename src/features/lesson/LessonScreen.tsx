@@ -12,8 +12,13 @@ function pick<T>(list: T[], i: number): T {
   return list[i % list.length]
 }
 
+/** Remounts per lesson so navigating straight from one lesson to another starts a fresh session. */
 export function LessonScreen() {
   const { lessonId } = useParams()
+  return <LessonRunner key={lessonId} lessonId={lessonId} />
+}
+
+function LessonRunner({ lessonId }: { lessonId?: string }) {
   const navigate = useNavigate()
   const found = useMemo(() => {
     for (const unit of units) {
