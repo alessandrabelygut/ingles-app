@@ -124,3 +124,19 @@ export interface PlacementQuestion {
   options: string[]
   answer: string
 }
+
+export interface GrammarTopic {
+  id: string
+  title: string
+  level: LevelId
+  summaryPt: string
+  examples: string[]
+  tipsPt: string[]
+}
+
+export interface GlossaryEntry {
+  term: string
+  pt: string
+  example: string
+  category: 'travel' | 'work' | 'grammar' | 'daily'
+}

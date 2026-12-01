@@ -11,6 +11,8 @@ import { MissionsScreen } from './features/missions/MissionsScreen'
 import { MissionScreen } from './features/missions/MissionScreen'
 import { DocumentsScreen } from './features/documents/DocumentsScreen'
 import { ReaderScreen } from './features/documents/ReaderScreen'
+import { GuideScreen } from './features/guide/GuideScreen'
+import { SettingsScreen } from './features/settings/SettingsScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -49,6 +51,8 @@ export default function App() {
           <Route path="/missao/:missionId" element={<MissionScreen />} />
           <Route path="/documentos" element={<DocumentsScreen />} />
           <Route path="/documento/:docId" element={<ReaderScreen />} />
+          <Route path="/guia" element={<GuideScreen />} />
+          <Route path="/ajustes" element={<SettingsScreen />} />
         </Routes>
         </RequireOnboarding>
       </div>

@@ -20,6 +20,10 @@ export function HomeScreen() {
         <BigButton to="/missoes" variant="secondary">Missões</BigButton>
         <BigButton to="/documentos" variant="secondary">Meus documentos</BigButton>
       </div>
+      <nav className="grid grid-cols-2 gap-3">
+        <BigButton to="/guia" variant="secondary">📘 Guia</BigButton>
+        <BigButton to="/ajustes" variant="secondary">⚙️ Ajustes</BigButton>
+      </nav>
       <p className="text-center text-sm text-slate-600 dark:text-slate-400">{t.home.privacy}</p>
     </main>
   )

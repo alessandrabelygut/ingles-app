@@ -17,11 +17,14 @@ pdf.js and mammoth for reading documents · Vitest for unit tests · Playwright 
 
 ## Folder structure
 - `src/content/` — ALL study content as JSON (levels, units, missions, grammar guide, glossary). `types.ts` is the schema; `validate.ts` + `content.test.ts` check every file.
-- `src/core/` — pure logic, no React: `srs/sm2.ts`, `progress/levelProgress.ts`, exercise checking, document parsing. Every module here has unit tests.
+- `src/core/` — pure logic, no React: `srs/sm2.ts` + `srs/queue.ts`, `progress/levelProgress.ts`, `exercises/` (answer check, lesson session), `missions/rules.ts`, `documents/` (extraction, frequent terms), `guide/search.ts`, `backup/`. Every module here has unit tests.
 - `src/db/` — Dexie schema and repositories.
 - `src/features/<screen>/` — screens (home, path, lesson, review, missions, documents, guide, backup, settings).
 - `src/components/` — shared UI. `src/i18n/pt-BR.ts` — interface strings.
 - `docs/material-map.md` — map of the reference material (structure only).
+
+## PWA
+`vite-plugin-pwa` precaches every asset (including the pdf.js worker), so the built app works fully offline and is installable. Routing uses `HashRouter` and `base: './'` so it runs from any static host or folder.
 
 ## Project rules
 - **No AI and no backend.** Everything runs on the device and works offline. No network calls besides loading the app itself.

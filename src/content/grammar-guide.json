@@ -1,0 +1,82 @@
+[
+  {
+    "id": "g-simple-past",
+    "title": "Simple Past (passado simples)",
+    "level": "B1",
+    "summaryPt": "Ação terminada no passado. Regulares ganham -ed; irregulares têm forma própria. Na negativa e na pergunta use DID + verbo na forma normal.",
+    "examples": ["I booked the hotel last week.", "We didn't find the reservation.", "Did you pay by card?"],
+    "tipsPt": ["Depois de DID/DIDN'T o verbo volta ao normal: didn't book (não \"didn't booked\").", "O -ed soa /t/ (missed), /d/ (arrived) ou /ɪd/ (waited)."]
+  },
+  {
+    "id": "g-past-continuous",
+    "title": "Past Continuous",
+    "level": "B1",
+    "summaryPt": "Ação em andamento num momento do passado: WAS/WERE + verbo-ing. Muito usado com WHEN para a ação que interrompe.",
+    "examples": ["I was running to the platform when the train left.", "They weren't waiting at the gate."],
+    "tipsPt": ["Ação longa = Past Continuous; ação curta que interrompe = Simple Past."]
+  },
+  {
+    "id": "g-connectors",
+    "title": "Conectivos: so, because, although, after, before",
+    "level": "B1",
+    "summaryPt": "SO = resultado; BECAUSE/SINCE = motivo; BUT/ALTHOUGH = contraste; AFTER/BEFORE = sequência.",
+    "examples": ["The train was delayed, so I missed my connection.", "Although I booked early, the room wasn't ready.", "After we landed, we took the train."],
+    "tipsPt": ["ALTHOUGH começa a frase ou fica no meio, nunca no fim.", "BECAUSE vem antes do motivo; SO vem antes do resultado."]
+  },
+  {
+    "id": "g-prepositions-place",
+    "title": "Preposições de lugar e destino: in, at, to",
+    "level": "B1",
+    "summaryPt": "IN para cidade, país ou espaço fechado; AT para um ponto específico; TO para destino/movimento.",
+    "examples": ["I arrived in Germany.", "We arrived at the station.", "a flight to Munich"],
+    "tipsPt": ["ARRIVE nunca usa TO: arrive IN (cidade/país) ou AT (lugar específico)."]
+  },
+  {
+    "id": "g-modals-requests",
+    "title": "Can / Could / Would para pedidos",
+    "level": "B1",
+    "summaryPt": "CAN é direto; COULD e WOULD YOU MIND são mais educados. Use em viagens e no trabalho.",
+    "examples": ["Could you print my boarding pass, please?", "Can I take this bag on the plane?", "Would you mind checking my last name?"],
+    "tipsPt": ["Depois de WOULD YOU MIND use verbo-ing: Would you mind waiting?"]
+  },
+  {
+    "id": "g-must",
+    "title": "Must / Must not / Have to",
+    "level": "B1",
+    "summaryPt": "MUST = obrigação (regras, critérios). MUST NOT = proibição. DON'T HAVE TO = não é necessário (diferente de proibido!).",
+    "examples": ["All loggers must reach the minimum value.", "The temperature must not exceed the limit.", "You don't have to print the report."],
+    "tipsPt": ["MUSTN'T ≠ DON'T HAVE TO: o primeiro proíbe, o segundo só diz que não precisa."]
+  },
+  {
+    "id": "g-future",
+    "title": "Futuro: will x going to",
+    "level": "B1",
+    "summaryPt": "GOING TO para planos já decididos; WILL para decisões na hora, promessas e previsões.",
+    "examples": ["I'm going to visit the plant in March.", "I'll send you the report today."],
+    "tipsPt": ["Planos da viagem já combinados: use going to."]
+  },
+  {
+    "id": "g-present-perfect",
+    "title": "Present Perfect (have + particípio)",
+    "level": "B2",
+    "summaryPt": "Liga passado e presente: experiências, resultados atuais e ações que continuam. FOR = duração; SINCE = ponto de início.",
+    "examples": ["I have worked in validation for five years.", "We have already finished the third cycle.", "Have you ever been to Germany?"],
+    "tipsPt": ["Com tempo definido (yesterday, last week) use Simple Past, não Present Perfect."]
+  },
+  {
+    "id": "g-passive",
+    "title": "Voz passiva",
+    "level": "B2",
+    "summaryPt": "Foco na ação, não em quem fez: BE + particípio. Muito comum em protocolos e relatórios técnicos.",
+    "examples": ["The loggers are placed inside the containers.", "Fifteen cycles were run with full load.", "The results will be evaluated statistically."],
+    "tipsPt": ["Em documento técnico, prefira a passiva para descrever procedimentos."]
+  },
+  {
+    "id": "g-conditionals",
+    "title": "Condicionais (if clauses)",
+    "level": "B2",
+    "summaryPt": "1ª: situação real (if + presente, will). 2ª: hipotética (if + passado, would). 3ª: passado que não aconteceu (if + had + particípio, would have).",
+    "examples": ["If the train is late, I will miss the meeting.", "If I had more time, I would visit Berlin.", "If we had checked the logger, we would have avoided the failure."],
+    "tipsPt": ["Nunca use WILL ou WOULD na parte do IF."]
+  }
+]
