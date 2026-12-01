@@ -1,0 +1,18 @@
+import { BigButton } from '../../components/BigButton'
+import { t } from '../../i18n/pt-BR'
+
+export function HomeScreen() {
+  return (
+    <main className="flex flex-col gap-6">
+      <header>
+        <p className="text-sm font-medium text-indigo-700 dark:text-indigo-300">{t.appName}</p>
+        <h1 className="mt-1 text-3xl font-bold">{t.home.greeting}</h1>
+      </header>
+      {/* Level progress bar arrives in step (d). */}
+      <div className="flex flex-col gap-3">
+        <BigButton to="/trilha">{t.home.continue}</BigButton>
+      </div>
+      <p className="text-center text-sm text-slate-600 dark:text-slate-400">{t.home.privacy}</p>
+    </main>
+  )
+}

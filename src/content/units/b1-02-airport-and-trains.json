@@ -1,0 +1,133 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "title": "Aeroporto e trens na Alemanha",
+  "theme": "travel",
+  "source": "original",
+  "grammar": "Can / Could for requests + Past Continuous",
+  "lessons": [
+    {
+      "id": "b1-02-l1",
+      "title": "Pedindo ajuda no aeroporto",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "c-boarding-pass", "term": "boarding pass", "sentence": "Could you print my boarding pass, please?", "translationPt": "cartão de embarque" },
+        { "id": "c-layover", "term": "layover", "sentence": "I have a two-hour layover in Frankfurt.", "translationPt": "escala" },
+        { "id": "c-carry-on", "term": "carry-on", "sentence": "Can I take this carry-on bag on the plane?", "translationPt": "bagagem de mão" },
+        { "id": "c-check-in-desk", "term": "check-in desk", "sentence": "The check-in desk opens three hours before the flight.", "translationPt": "balcão de check-in" },
+        { "id": "c-gate", "term": "gate", "sentence": "Our flight leaves from gate B12.", "translationPt": "portão de embarque" },
+        { "id": "c-customs", "term": "customs", "sentence": "We were waiting at customs for almost an hour.", "translationPt": "alfândega" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-02-l1-e1", "type": "multipleChoice",
+          "prompt": "Qual é o pedido mais educado?",
+          "options": ["Give me my boarding pass.", "Could you give me my boarding pass, please?", "You give me boarding pass?"],
+          "answer": "Could you give me my boarding pass, please?",
+          "explanationPt": "COULD YOU...? é a forma educada de pedir algo. Em viagem, use sempre com \"please\"."
+        },
+        {
+          "id": "b1-02-l1-e2", "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "I have a two-hour ___ in Frankfurt before my flight to Munich.",
+          "answer": "layover",
+          "accept": ["stopover"],
+          "explanationPt": "LAYOVER é a escala: o tempo de espera entre dois voos."
+        },
+        {
+          "id": "b1-02-l1-e3", "type": "listenChoose",
+          "prompt": "Ouça o aviso e escolha o que ele diz.",
+          "audioText": "Flight LH four zero two to Munich is now boarding at gate B twelve.",
+          "options": ["O voo para Munique está embarcando no portão B12.", "O voo para Munique foi cancelado.", "O voo para Munique mudou para o portão B2."],
+          "answer": "O voo para Munique está embarcando no portão B12.",
+          "explanationPt": "\"Is now boarding\" = está embarcando agora. \"Gate B twelve\" = portão B12."
+        },
+        {
+          "id": "b1-02-l1-e4", "type": "buildSentence",
+          "prompt": "Monte o pedido.",
+          "blocks": ["Can", "I", "take", "this bag", "on the plane?"],
+          "answer": "Can I take this bag on the plane?",
+          "explanationPt": "Pedido de permissão: CAN + I + verbo. A interrogação vem no final."
+        },
+        {
+          "id": "b1-02-l1-e5", "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "We were waiting at customs.",
+          "target": "negative",
+          "answer": "We weren't waiting at customs.",
+          "accept": ["We were not waiting at customs."],
+          "explanationPt": "No Past Continuous a negativa é WASN'T/WEREN'T + verbo com -ing."
+        },
+        {
+          "id": "b1-02-l1-e6", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "Our flight leaves ___ gate B12.",
+          "options": ["from", "in", "on"],
+          "answer": "from",
+          "explanationPt": "Um voo sai DE um portão: \"leaves FROM gate B12\"."
+        }
+      ]
+    },
+    {
+      "id": "b1-02-l2",
+      "title": "Trem atrasado e conexão perdida",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "c-platform", "term": "platform", "sentence": "The train to Munich leaves from platform 7.", "translationPt": "plataforma" },
+        { "id": "c-connection", "term": "connection", "sentence": "I was running to the platform when my connection left.", "translationPt": "conexão (trem/voo)" },
+        { "id": "c-refund", "term": "refund", "sentence": "Can I get a refund for this ticket?", "translationPt": "reembolso" },
+        { "id": "c-ticket-machine", "term": "ticket machine", "sentence": "The ticket machine wasn't working, so I went to the counter.", "translationPt": "máquina de passagens" },
+        { "id": "c-round-trip", "term": "round trip", "sentence": "Is a round trip ticket cheaper than two one-way tickets?", "translationPt": "ida e volta" },
+        { "id": "c-fee", "term": "extra fee", "sentence": "Do I need to pay an extra fee for the next train?", "translationPt": "taxa extra" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-02-l2-e1", "type": "fillBlank",
+          "prompt": "Complete no Past Continuous.",
+          "sentence": "I ___ to the platform when my connection left. (run)",
+          "answer": "was running",
+          "explanationPt": "Ação em andamento no passado: WAS/WERE + verbo-ing. \"I was running\" (eu estava correndo)."
+        },
+        {
+          "id": "b1-02-l2-e2", "type": "multipleChoice",
+          "prompt": "Você perdeu a conexão. O que você pergunta no guichê?",
+          "options": ["Do I need to pay an extra fee for the next train?", "Do I need pay extra fee next train?", "I need to pay extra fee?"],
+          "answer": "Do I need to pay an extra fee for the next train?",
+          "explanationPt": "Pergunta no presente: DO + I + need TO + verbo. Não esqueça o \"to\" depois de \"need\"."
+        },
+        {
+          "id": "b1-02-l2-e3", "type": "listenChoose",
+          "prompt": "Ouça e escolha a plataforma.",
+          "audioText": "The train to Munich leaves from platform seven.",
+          "options": ["Plataforma 7", "Plataforma 11", "Plataforma 17"],
+          "answer": "Plataforma 7",
+          "explanationPt": "\"Seven\" = 7. Compare: eleven = 11, seventeen = 17."
+        },
+        {
+          "id": "b1-02-l2-e4", "type": "transform",
+          "prompt": "Transforme em PERGUNTA.",
+          "source": "The ticket machine was working.",
+          "target": "question",
+          "answer": "Was the ticket machine working?",
+          "explanationPt": "No Past Continuous, a pergunta inverte WAS/WERE e o sujeito: \"Was the machine working?\""
+        },
+        {
+          "id": "b1-02-l2-e5", "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": ["The machine", "wasn't working,", "so", "I went", "to the counter"],
+          "answer": "The machine wasn't working, so I went to the counter",
+          "explanationPt": "Primeiro a situação (Past Continuous), depois SO + o resultado (Simple Past)."
+        },
+        {
+          "id": "b1-02-l2-e6", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "I paid ___ the ticket by card.",
+          "options": ["for", "to", "at"],
+          "answer": "for",
+          "explanationPt": "PAY FOR algo = pagar por algo. \"I paid for the ticket.\""
+        }
+      ]
+    }
+  ]
+}

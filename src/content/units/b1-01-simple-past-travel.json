@@ -1,0 +1,161 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "order": 1,
+  "title": "Simple Past na viagem",
+  "theme": "travel",
+  "source": "own-worksheet",
+  "grammar": "Simple Past (regular & irregular) + connectors",
+  "lessons": [
+    {
+      "id": "b1-01-l1",
+      "title": "Verbos da viagem no passado",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "c-book", "term": "booked", "sentence": "I booked a hotel in Berlin two months ago.", "translationPt": "reservei" },
+        { "id": "c-arrive", "term": "arrived", "sentence": "We arrived at the station on time.", "translationPt": "chegamos" },
+        { "id": "c-miss", "term": "missed", "sentence": "I missed the high-speed train to Munich.", "translationPt": "perdi (o transporte)" },
+        { "id": "c-cancel", "term": "canceled", "sentence": "The airline canceled our connection.", "translationPt": "cancelou" },
+        { "id": "c-confirm", "term": "confirmed", "sentence": "They didn't confirm my booking.", "translationPt": "confirmar (passado)" },
+        { "id": "c-reach", "term": "reached", "sentence": "I reached the gate late.", "translationPt": "cheguei a / alcancei" },
+        { "id": "c-pack", "term": "packed", "sentence": "She packed her suitcase the night before.", "translationPt": "fez a mala" },
+        { "id": "c-fly", "term": "flew", "sentence": "We flew to Frankfurt in March.", "translationPt": "voamos" },
+        { "id": "c-find", "term": "found", "sentence": "The receptionist finally found my reservation.", "translationPt": "encontrou" },
+        { "id": "c-pay", "term": "paid", "sentence": "I paid for the tickets by credit card.", "translationPt": "paguei" },
+        { "id": "c-lose", "term": "lost", "sentence": "He lost his boarding pass at security.", "translationPt": "perdeu (um objeto)" },
+        { "id": "c-get", "term": "got", "sentence": "We got our luggage at baggage claim.", "translationPt": "pegamos / conseguimos" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-01-l1-e1", "type": "multipleChoice",
+          "prompt": "Qual é o passado de \"buy\"?",
+          "options": ["buyed", "bought", "brought", "buys"],
+          "answer": "bought",
+          "explanationPt": "\"Buy\" é irregular: buy → bought. Cuidado: \"brought\" é o passado de \"bring\" (trazer)."
+        },
+        {
+          "id": "b1-01-l1-e2", "type": "fillBlank",
+          "prompt": "Complete com o passado do verbo entre parênteses.",
+          "sentence": "I ___ a hotel in Berlin two months ago. (book)",
+          "answer": "booked",
+          "explanationPt": "\"Book\" é regular: basta acrescentar -ed → booked."
+        },
+        {
+          "id": "b1-01-l1-e3", "type": "listenChoose",
+          "prompt": "Ouça e escolha a frase que você escutou.",
+          "audioText": "We missed the train to Munich.",
+          "options": ["We missed the train to Munich.", "We miss the train to Munich.", "We took the train to Munich."],
+          "answer": "We missed the train to Munich.",
+          "explanationPt": "O -ed de \"missed\" soa como /t/: \"mist\". Preste atenção a esse som final."
+        },
+        {
+          "id": "b1-01-l1-e4", "type": "buildSentence",
+          "prompt": "Monte a frase com os blocos.",
+          "blocks": ["I", "booked", "a hotel", "in", "Berlin"],
+          "answer": "I booked a hotel in Berlin",
+          "explanationPt": "Ordem básica: sujeito + verbo no passado + complemento. Hotel fica IN (dentro de) uma cidade."
+        },
+        {
+          "id": "b1-01-l1-e5", "type": "transform",
+          "prompt": "Passe para a NEGATIVA.",
+          "source": "I booked a flight to Berlin.",
+          "target": "negative",
+          "answer": "I didn't book a flight to Berlin.",
+          "accept": ["I did not book a flight to Berlin."],
+          "explanationPt": "Na negativa do passado usamos DIDN'T + verbo na forma normal: didn't book (e não \"didn't booked\")."
+        },
+        {
+          "id": "b1-01-l1-e6", "type": "transform",
+          "prompt": "Transforme em PERGUNTA com \"you\".",
+          "source": "We arrived in Germany on time.",
+          "target": "question",
+          "answer": "Did you arrive in Germany on time?",
+          "explanationPt": "Pergunta no passado: DID + sujeito + verbo na forma normal. \"Did you arrive...?\""
+        },
+        {
+          "id": "b1-01-l1-e7", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "We arrived ___ the station at 8 a.m.",
+          "options": ["in", "at", "to"],
+          "answer": "at",
+          "explanationPt": "Arrive AT para um ponto/lugar específico (station, airport, hotel). Arrive IN para cidade ou país."
+        },
+        {
+          "id": "b1-01-l1-e8", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "I have a flight ___ Munich tomorrow.",
+          "options": ["in", "at", "to"],
+          "answer": "to",
+          "explanationPt": "Flight TO indica destino. \"A flight to Munich\" = um voo para Munique."
+        }
+      ]
+    },
+    {
+      "id": "b1-01-l2",
+      "title": "Conectando ideias: so, although, because, after",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "c-so", "term": "so", "sentence": "I missed the train, so I bought a new ticket at the counter.", "translationPt": "então / por isso", "note": "Indica resultado." },
+        { "id": "c-although", "term": "although", "sentence": "Although I booked a room, the hotel didn't have my reservation.", "translationPt": "embora", "note": "Indica contraste." },
+        { "id": "c-because", "term": "because", "sentence": "I reached the airport early because I didn't want to miss my flight.", "translationPt": "porque", "note": "Indica motivo." },
+        { "id": "c-after", "term": "after", "sentence": "After we got our luggage, we took the train to the city center.", "translationPt": "depois que", "note": "Indica sequência." },
+        { "id": "c-delayed", "term": "was delayed", "sentence": "My first train was delayed, so I missed the connection.", "translationPt": "atrasou" },
+        { "id": "c-counter", "term": "counter", "sentence": "I explained the problem at the ticket counter.", "translationPt": "guichê / balcão" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-01-l2-e1", "type": "multipleChoice",
+          "prompt": "Qual conectivo indica RESULTADO?",
+          "options": ["because", "so", "although", "before"],
+          "answer": "so",
+          "explanationPt": "SO = então/por isso (resultado). BECAUSE = motivo; ALTHOUGH = contraste."
+        },
+        {
+          "id": "b1-01-l2-e2", "type": "fillBlank",
+          "prompt": "Complete com o conectivo certo.",
+          "sentence": "I missed the train to Munich, ___ I bought a new ticket.",
+          "answer": "so",
+          "explanationPt": "Comprar outra passagem é o RESULTADO de perder o trem, então usamos SO."
+        },
+        {
+          "id": "b1-01-l2-e3", "type": "fillBlank",
+          "prompt": "Complete com o conectivo certo.",
+          "sentence": "___ I booked a room two months ago, the hotel didn't have my reservation.",
+          "answer": "Although",
+          "accept": ["although"],
+          "explanationPt": "Há um CONTRASTE: reservei, mas mesmo assim não havia reserva. Use ALTHOUGH (embora)."
+        },
+        {
+          "id": "b1-01-l2-e4", "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": ["I reached the airport early", "because", "I didn't want", "to miss my flight"],
+          "answer": "I reached the airport early because I didn't want to miss my flight",
+          "explanationPt": "BECAUSE introduz o motivo e vem logo antes dele."
+        },
+        {
+          "id": "b1-01-l2-e5", "type": "listenChoose",
+          "prompt": "Ouça e escolha o que aconteceu.",
+          "audioText": "After we got our luggage, we took the train to the city center.",
+          "options": ["Primeiro pegaram o trem, depois a bagagem.", "Primeiro pegaram a bagagem, depois o trem.", "Perderam a bagagem no trem."],
+          "answer": "Primeiro pegaram a bagagem, depois o trem.",
+          "explanationPt": "AFTER = depois que. \"After we got our luggage\" acontece primeiro."
+        },
+        {
+          "id": "b1-01-l2-e6", "type": "transform",
+          "prompt": "Transforme em PERGUNTA começando com \"Why\".",
+          "source": "The airline canceled our connection.",
+          "target": "question",
+          "answer": "Why did the airline cancel our connection?",
+          "explanationPt": "Wh- + DID + sujeito + verbo normal: \"Why did the airline cancel...?\" (cancel, não canceled)."
+        },
+        {
+          "id": "b1-01-l2-e7", "type": "multipleChoice",
+          "prompt": "Escolha a frase correta.",
+          "options": ["My train was delayed, so I missed the connection.", "My train delayed, so I missed the connection.", "My train was delay, so I miss the connection."],
+          "answer": "My train was delayed, so I missed the connection.",
+          "explanationPt": "\"Ser atrasado\" usa WAS + delayed. E o segundo verbo também fica no passado: missed."
+        }
+      ]
+    }
+  ]
+}

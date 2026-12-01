@@ -1,0 +1,58 @@
+[
+  {
+    "id": "m-b1-checkin-berlin",
+    "level": "B1",
+    "unitId": "b1-01",
+    "title": "Problema no check-in em Berlim",
+    "contextPt": "Você chegou ao hotel em Berlim, mas o recepcionista não encontra sua reserva. Explique quando reservou, por qual site pagou e pergunte se ele conferiu o sobrenome correto.",
+    "vocabTargets": ["booked", "paid", "arrived", "didn't find", "Did you check...?", "although", "because", "so"],
+    "selfCheck": [
+      "Usei pelo menos 3 verbos no passado.",
+      "Fiz pelo menos 1 pergunta com \"Did you...?\".",
+      "Usei pelo menos 1 conectivo (although, because ou so).",
+      "Falei/escrevi por pelo menos 30 segundos ou 3 frases."
+    ]
+  },
+  {
+    "id": "m-b1-missed-connection",
+    "level": "B1",
+    "unitId": "b1-01",
+    "title": "Conexão perdida na estação",
+    "contextPt": "Seu primeiro trem atrasou e você perdeu a conexão para Munique. Explique o que aconteceu no guichê e pergunte se precisa pagar taxa extra pelo próximo trem.",
+    "vocabTargets": ["was delayed", "missed", "arrived late", "didn't catch", "Do I need to pay...?"],
+    "selfCheck": [
+      "Expliquei a sequência do que aconteceu.",
+      "Usei \"was delayed\" ou \"arrived late\".",
+      "Fiz a pergunta sobre a taxa extra.",
+      "Usei SO para mostrar o resultado."
+    ]
+  },
+  {
+    "id": "m-b1-march-prep",
+    "level": "B1",
+    "unitId": "b1-01",
+    "title": "Preparação para março",
+    "contextPt": "Sem encenação: conte o que você já pesquisou, comprou ou organizou para a viagem de março, explique o porquê das suas escolhas e diga o que ainda não resolveu.",
+    "vocabTargets": ["searched", "compared", "checked", "bought", "didn't book yet", "didn't decide yet", "because", "so"],
+    "selfCheck": [
+      "Usei 3 verbos regulares (-ed).",
+      "Usei 3 verbos irregulares.",
+      "Usei 3 conectivos diferentes.",
+      "Disse pelo menos 1 coisa que ainda não resolvi."
+    ]
+  },
+  {
+    "id": "m-b1-explain-mapping",
+    "level": "B1",
+    "unitId": "b1-03",
+    "title": "Explique o mapeamento a um colega",
+    "contextPt": "Na reunião da viagem, um colega estrangeiro pergunta o que é o estudo de mapeamento de temperatura. Explique o objetivo, como os data loggers são posicionados e por que os cold spots são importantes.",
+    "vocabTargets": ["temperature mapping", "chamber", "data logger", "cold spot", "full load", "cycle"],
+    "selfCheck": [
+      "Expliquei o objetivo do estudo em uma frase.",
+      "Usei pelo menos 4 termos técnicos da lista.",
+      "Expliquei por que o cold spot importa.",
+      "Usei o Simple Present para descrever o procedimento."
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "order": 3,
+  "title": "Trabalho: mapeamento de temperatura",
+  "theme": "work",
+  "source": "original",
+  "grammar": "Simple Present (procedures) + Must / Must not",
+  "lessons": [
+    {
+      "id": "b1-03-l1",
+      "title": "O estudo e o equipamento",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "w-mapping", "term": "temperature mapping", "sentence": "We carry out temperature mapping to see how heat spreads inside the chamber.", "translationPt": "mapeamento de temperatura" },
+        { "id": "w-chamber", "term": "chamber", "sentence": "The sterilizer chamber holds ten racks at full load.", "translationPt": "câmara" },
+        { "id": "w-data-logger", "term": "data logger", "sentence": "Each data logger records the temperature every thirty seconds.", "translationPt": "registrador de dados (data logger)" },
+        { "id": "w-cold-spot", "term": "cold spot", "sentence": "The cold spot is the position that heats up most slowly.", "translationPt": "ponto frio" },
+        { "id": "w-hot-spot", "term": "hot spot", "sentence": "We also look for the hot spot, where the temperature is highest.", "translationPt": "ponto quente" },
+        { "id": "w-full-load", "term": "full load", "sentence": "In a full load, every rack is filled with containers.", "translationPt": "carga máxima / carga completa" },
+        { "id": "w-rack-tray-layer", "term": "rack / tray / layer", "sentence": "Each rack has six trays, and each tray is one layer.", "translationPt": "rack / bandeja / camada" },
+        { "id": "w-cycle", "term": "cycle (run)", "sentence": "We ran fifteen cycles to collect enough data.", "translationPt": "ciclo (corrida)" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-03-l1-e1", "type": "multipleChoice",
+          "prompt": "O que é um \"cold spot\"?",
+          "options": ["A posição que aquece mais devagar", "Uma falha no sensor", "A porta de saída da câmara"],
+          "answer": "A posição que aquece mais devagar",
+          "explanationPt": "COLD SPOT é o ponto que demora mais para aquecer. É o ponto mais crítico para a esterilização."
+        },
+        {
+          "id": "b1-03-l1-e2", "type": "fillBlank",
+          "prompt": "Complete a frase.",
+          "sentence": "Each data ___ records the temperature every thirty seconds.",
+          "answer": "logger",
+          "explanationPt": "DATA LOGGER é o equipamento que registra a temperatura dentro do frasco."
+        },
+        {
+          "id": "b1-03-l1-e3", "type": "listenChoose",
+          "prompt": "Ouça e escolha a tradução.",
+          "audioText": "In a full load, every rack is filled with containers.",
+          "options": ["Na carga completa, todos os racks estão cheios de frascos.", "Na carga mínima, só um rack fica cheio.", "Os racks vazios ficam no fundo da câmara."],
+          "answer": "Na carga completa, todos os racks estão cheios de frascos.",
+          "explanationPt": "FULL LOAD = carga completa. \"Is filled with\" = está cheio de."
+        },
+        {
+          "id": "b1-03-l1-e4", "type": "buildSentence",
+          "prompt": "Monte a frase sobre o objetivo do estudo.",
+          "blocks": ["The study", "evaluates", "the temperature distribution", "inside", "the chamber"],
+          "answer": "The study evaluates the temperature distribution inside the chamber",
+          "explanationPt": "Simple Present para descrever o objetivo: \"The study evaluates...\" (com -s na 3ª pessoa)."
+        },
+        {
+          "id": "b1-03-l1-e5", "type": "transform",
+          "prompt": "Passe para o PASSADO e a NEGATIVA.",
+          "source": "We ran fifteen cycles.",
+          "target": "negative",
+          "answer": "We didn't run fifteen cycles.",
+          "accept": ["We did not run fifteen cycles."],
+          "explanationPt": "\"Ran\" é o passado irregular de \"run\". Na negativa volta ao normal: DIDN'T RUN."
+        },
+        {
+          "id": "b1-03-l1-e6", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "We place the loggers ___ the containers.",
+          "options": ["in", "on", "at"],
+          "answer": "in",
+          "explanationPt": "Os loggers ficam DENTRO dos frascos: IN the containers."
+        }
+      ]
+    },
+    {
+      "id": "b1-03-l2",
+      "title": "Critérios de aceitação e desvios",
+      "estMinutes": 5,
+      "vocab": [
+        { "id": "w-acceptance", "term": "acceptance criteria", "sentence": "All loggers must meet the acceptance criteria.", "translationPt": "critérios de aceitação" },
+        { "id": "w-f0", "term": "F0 value", "sentence": "Every logger must reach a minimum F0 value.", "translationPt": "valor F0 (letalidade acumulada)" },
+        { "id": "w-exceed", "term": "to exceed", "sentence": "The temperature must not exceed the maximum limit.", "translationPt": "exceder / ultrapassar" },
+        { "id": "w-deviation", "term": "deviation", "sentence": "We discussed the deviation after a risk analysis.", "translationPt": "desvio" },
+        { "id": "w-failure-rate", "term": "failure rate", "sentence": "A small failure rate of loggers per cycle is allowed.", "translationPt": "taxa de falha" },
+        { "id": "w-randomise", "term": "to randomise", "sentence": "We randomise the logger positions before each cycle.", "translationPt": "randomizar / trocar posições aleatoriamente" }
+      ],
+      "exercises": [
+        {
+          "id": "b1-03-l2-e1", "type": "multipleChoice",
+          "prompt": "Qual frase expressa uma PROIBIÇÃO?",
+          "options": ["The temperature must not exceed the limit.", "The temperature can exceed the limit.", "The temperature should be higher."],
+          "answer": "The temperature must not exceed the limit.",
+          "explanationPt": "MUST NOT = não pode de jeito nenhum (proibição). É a linguagem típica de critério de aceitação."
+        },
+        {
+          "id": "b1-03-l2-e2", "type": "fillBlank",
+          "prompt": "Complete com MUST ou MUST NOT.",
+          "sentence": "Every logger ___ reach the minimum F0 value.",
+          "answer": "must",
+          "explanationPt": "É uma obrigação (todos precisam atingir): MUST."
+        },
+        {
+          "id": "b1-03-l2-e3", "type": "listenChoose",
+          "prompt": "Ouça e escolha o que aconteceu.",
+          "audioText": "Two loggers failed during the third cycle, so we opened a deviation.",
+          "options": ["Dois loggers falharam no terceiro ciclo e abriram um desvio.", "Três loggers falharam no segundo ciclo.", "O terceiro ciclo foi cancelado por segurança."],
+          "answer": "Dois loggers falharam no terceiro ciclo e abriram um desvio.",
+          "explanationPt": "\"Failed\" = falharam. \"Opened a deviation\" = abriram um desvio."
+        },
+        {
+          "id": "b1-03-l2-e4", "type": "buildSentence",
+          "prompt": "Monte a frase.",
+          "blocks": ["We", "randomise", "the logger positions", "before", "each cycle"],
+          "answer": "We randomise the logger positions before each cycle",
+          "accept": ["We randomize the logger positions before each cycle"],
+          "explanationPt": "Rotina = Simple Present. BEFORE each cycle = antes de cada ciclo."
+        },
+        {
+          "id": "b1-03-l2-e5", "type": "transform",
+          "prompt": "Transforme em PERGUNTA.",
+          "source": "The loggers met the acceptance criteria.",
+          "target": "question",
+          "answer": "Did the loggers meet the acceptance criteria?",
+          "explanationPt": "\"Met\" é o passado de \"meet\". Na pergunta: DID + sujeito + MEET."
+        },
+        {
+          "id": "b1-03-l2-e6", "type": "prepositionSwap",
+          "prompt": "Escolha a preposição certa.",
+          "sentence": "We discussed the deviation ___ a risk analysis.",
+          "options": ["after", "since", "during"],
+          "answer": "after",
+          "explanationPt": "Primeiro a análise de risco, depois a discussão: AFTER a risk analysis."
+        }
+      ]
+    }
+  ]
+}
