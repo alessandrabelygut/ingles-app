@@ -34,7 +34,7 @@ export function DocumentsScreen() {
   return (
     <main className="flex flex-col gap-5">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">Meus documentos</h1>
+      <h1 className="text-2xl font-black">Meus documentos</h1>
       <p className="rounded-2xl bg-emerald-50 p-4 text-emerald-950 dark:bg-emerald-950 dark:text-emerald-50">
         🔒 Os arquivos são lidos aqui mesmo, no seu aparelho. Nada sai do dispositivo.
       </p>

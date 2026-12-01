@@ -1,7 +1,7 @@
 import Dexie, { type EntityTable } from 'dexie'
 import type { LevelId } from '../content/types'
 
-export type CardOrigin = 'course' | 'document'
+export type CardOrigin = 'course' | 'document' | 'word'
 
 export interface CardRecord {
   id: string
@@ -82,6 +82,47 @@ export interface DailyLogRecord {
   newIntroduced?: number
 }
 
+/** A word or expression the learner saved ("Minhas palavras"). */
+export interface MyWordRecord {
+  id: string
+  /** As the learner saw or typed it, e.g. "arrived". */
+  term: string
+  /** Dictionary form, e.g. "arrive". Same as term for expressions and unknown words. */
+  lemma: string
+  translationPt: string
+  /** Sentence where it was found, or one the learner wrote. */
+  sentence?: string
+  /** Optional complement for the generated verb sentences ("at the hotel"). */
+  complement?: string
+  isVerb: boolean
+  source: 'tap' | 'manual' | 'phrase'
+  /** Where it was saved from (lesson, review, episode name…). */
+  origin?: string
+  createdAt: number
+}
+
+/** A Portuguese sentence the phrasebook did not know, kept to learn later. */
+export interface PhraseToLearnRecord {
+  id: string
+  pt: string
+  /** The learner's own English version, when she finds it. */
+  en?: string
+  createdAt: number
+}
+
+export interface EpisodeRecord {
+  /** `${series}|${season}|${episode}` */
+  id: string
+  series: string
+  season: number
+  episode: number
+  title?: string
+  lines: { text: string; start: number }[]
+  /** Index of the last line read. */
+  position: number
+  importedAt: number
+}
+
 export class AppDB extends Dexie {
   cards!: EntityTable<CardRecord, 'id'>
   reviews!: EntityTable<ReviewRecord, 'id'>
@@ -91,6 +132,9 @@ export class AppDB extends Dexie {
   decks!: EntityTable<DeckRecord, 'id'>
   levelState!: EntityTable<LevelStateRecord, 'id'>
   dailyLog!: EntityTable<DailyLogRecord, 'date'>
+  myWords!: EntityTable<MyWordRecord, 'id'>
+  phrasesToLearn!: EntityTable<PhraseToLearnRecord, 'id'>
+  episodes!: EntityTable<EpisodeRecord, 'id'>
 
   constructor(name = 'ingles-app') {
     super(name)
@@ -103,6 +147,11 @@ export class AppDB extends Dexie {
       decks: 'id, docId',
       levelState: 'id',
       dailyLog: 'date',
+    })
+    this.version(2).stores({
+      myWords: 'id, lemma, createdAt',
+      phrasesToLearn: 'id, createdAt',
+      episodes: 'id, series, importedAt',
     })
   }
 }

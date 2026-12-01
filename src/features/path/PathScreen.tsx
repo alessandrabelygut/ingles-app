@@ -20,7 +20,7 @@ export function PathScreen() {
   return (
     <main className="flex flex-col gap-4">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">{t.path.title} · {current}</h1>
+      <h1 className="text-2xl font-black">{t.path.title} · {current}</h1>
       {own.length === 0 && (
         <p className="rounded-2xl bg-amber-100 p-4 text-amber-950 dark:bg-amber-900 dark:text-amber-50">
           As unidades do {current} ainda estão sendo criadas. Enquanto isso, siga a trilha B1.

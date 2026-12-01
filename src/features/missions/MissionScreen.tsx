@@ -42,9 +42,9 @@ export function MissionScreen() {
     return (
       <main className="flex flex-col items-center gap-6 pt-12 text-center">
         <div className="animate-pop text-6xl" aria-hidden>🚀</div>
-        <h1 className="text-3xl font-bold">Missão cumprida!</h1>
+        <h1 className="text-3xl font-black">Missão cumprida!</h1>
         <p className="text-lg">Falar sem roteiro é o que mais aproxima você do B2. Sua resposta ficou salva só neste aparelho.</p>
-        <Link to="/missoes" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-indigo-700 text-lg font-semibold text-white dark:bg-indigo-500 dark:text-slate-950">Ver missões</Link>
+        <Link to="/missoes" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">Ver missões</Link>
       </main>
     )
   }
@@ -53,7 +53,7 @@ export function MissionScreen() {
   return (
     <main className="flex flex-col gap-5">
       <Link to="/missoes" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Missões</Link>
-      <h1 className="text-2xl font-bold">{mission.title}</h1>
+      <h1 className="text-2xl font-black">{mission.title}</h1>
       <section className={card}>
         <h2 className="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Situação</h2>
         <p className="text-lg">{mission.contextPt}</p>
@@ -111,7 +111,7 @@ export function MissionScreen() {
       </fieldset>
 
       <button type="button" disabled={!ready} onClick={save}
-        className="min-h-14 rounded-2xl bg-emerald-700 text-lg font-semibold text-white disabled:bg-slate-400 disabled:text-slate-100 dark:disabled:bg-slate-700">
+        className="min-h-14 rounded-2xl bg-emerald-700 text-lg font-extrabold text-white disabled:bg-slate-400 disabled:text-slate-100 dark:disabled:bg-slate-700">
         Concluir missão
       </button>
       {!ready && <p className="-mt-2 text-center text-sm text-slate-600 dark:text-slate-400">Para concluir: responda (gravando ou escrevendo) e marque toda a lista.</p>}

@@ -13,6 +13,12 @@ import { DocumentsScreen } from './features/documents/DocumentsScreen'
 import { ReaderScreen } from './features/documents/ReaderScreen'
 import { GuideScreen } from './features/guide/GuideScreen'
 import { SettingsScreen } from './features/settings/SettingsScreen'
+import { MyWordsScreen } from './features/words/MyWordsScreen'
+import { WordScreen } from './features/words/WordScreen'
+import { PhrasebookScreen } from './features/phrasebook/PhrasebookScreen'
+import { SeriesScreen } from './features/series/SeriesScreen'
+import { EpisodeScreen } from './features/series/EpisodeScreen'
+import { DialogueScreen } from './features/series/DialogueScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -53,6 +59,12 @@ export default function App() {
           <Route path="/documento/:docId" element={<ReaderScreen />} />
           <Route path="/guia" element={<GuideScreen />} />
           <Route path="/ajustes" element={<SettingsScreen />} />
+          <Route path="/palavras" element={<MyWordsScreen />} />
+          <Route path="/palavra/:wordId" element={<WordScreen />} />
+          <Route path="/como-digo" element={<PhrasebookScreen />} />
+          <Route path="/series" element={<SeriesScreen />} />
+          <Route path="/episodio/:episodeId" element={<EpisodeScreen />} />
+          <Route path="/dialogo/:dialogueId" element={<DialogueScreen />} />
         </Routes>
         </RequireOnboarding>
       </div>

@@ -27,9 +27,9 @@ export function LevelScreen() {
     return (
       <main className="flex flex-col items-center gap-6 pt-16 text-center">
         <div className="animate-pop text-7xl" aria-hidden>🏆</div>
-        <h1 className="text-3xl font-bold">Parabéns! Você chegou ao {celebrate}!</h1>
+        <h1 className="text-3xl font-black">Parabéns! Você chegou ao {celebrate}!</h1>
         <p className="text-lg">Todo esse esforço diário valeu a pena. O nível {celebrate} está liberado.</p>
-        <Link to="/" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-emerald-700 text-lg font-semibold text-white">Começar o {celebrate}</Link>
+        <Link to="/" className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-emerald-700 text-lg font-extrabold text-white">Começar o {celebrate}</Link>
       </main>
     )
   }
@@ -40,7 +40,7 @@ export function LevelScreen() {
   return (
     <main className="flex flex-col gap-5">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">{level.id} · {progress.percent}%</h1>
+      <h1 className="text-2xl font-black">{level.id} · {progress.percent}%</h1>
       <p>O que falta para {level.next ? `subir para o ${level.next}` : 'completar este nível'}:</p>
       <ul className="flex flex-col gap-3">
         <Row label="Lições concluídas" done={snap.lessonsDone} total={level.totalLessons} weight="40%" />
@@ -55,7 +55,7 @@ export function LevelScreen() {
       {progress.needsConsolidation && <p className="rounded-2xl bg-amber-100 p-4 font-semibold text-amber-950 dark:bg-amber-900 dark:text-amber-50">Falta consolidar: acerte mais nas revisões.</p>}
       {progress.canLevelUp && (
         <button type="button" onClick={async () => setCelebrate(await tryLevelUp())}
-          className="min-h-14 rounded-2xl bg-emerald-700 text-lg font-semibold text-white">
+          className="min-h-14 rounded-2xl bg-emerald-700 text-lg font-extrabold text-white">
           Subir para o {level.next}!
         </button>
       )}

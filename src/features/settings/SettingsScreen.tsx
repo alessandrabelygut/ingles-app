@@ -62,7 +62,7 @@ export function SettingsScreen() {
   return (
     <main className="flex flex-col gap-5">
       <Link to="/" className="text-sm font-medium text-indigo-700 underline dark:text-indigo-300">← Início</Link>
-      <h1 className="text-2xl font-bold">Ajustes</h1>
+      <h1 className="text-2xl font-black">Ajustes</h1>
       <section className={section}>
         <Choice label="Nível atual" value={state?.current ?? 'B1'} options={levels.map((l) => ({ v: l.id, l: l.id }))} onChange={(v) => setLevel(v)} />
         <Choice label="Meta diária" value={s.dailyGoalMinutes} options={[5, 10, 15].map((v) => ({ v, l: `${v} min` }))} onChange={(v) => update({ dailyGoalMinutes: v })} />

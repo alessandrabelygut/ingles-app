@@ -1,0 +1,356 @@
+[
+ {
+  "id": "missed-connection",
+  "title": "Perdi a conexão",
+  "setting": "Estação de trem em Frankfurt, fim de tarde.",
+  "theme": "travel",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Ana",
+    "text": "Excuse me, I think I just missed my train to Munich.",
+    "pt": "Com licença, acho que acabei de perder meu trem para Munique."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Oh no. Was it the five fifteen?",
+    "pt": "Ah, não. Era o das cinco e quinze?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Yeah. My first train was delayed, so I didn't make it.",
+    "pt": "É. Meu primeiro trem atrasou, então não deu tempo."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Don't worry, that happens all the time. Can I see your ticket?",
+    "pt": "Não se preocupe, isso acontece toda hora. Posso ver sua passagem?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Sure, here you go.",
+    "pt": "Claro, aqui está."
+   },
+   {
+    "speaker": "Agent",
+    "text": "Okay, you can take the next one. It leaves at six from platform nine.",
+    "pt": "Certo, você pode pegar o próximo. Sai às seis da plataforma nove."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Do I need to pay anything extra?",
+    "pt": "Preciso pagar alguma coisa a mais?"
+   },
+   {
+    "speaker": "Agent",
+    "text": "Nope, your ticket is still valid. You're all set.",
+    "pt": "Não, sua passagem ainda vale. Está tudo certo."
+   },
+   {
+    "speaker": "Ana",
+    "text": "That's a relief. Thanks so much!",
+    "pt": "Que alívio. Muito obrigada!"
+   },
+   {
+    "speaker": "Agent",
+    "text": "No problem. Have a good trip!",
+    "pt": "De nada. Boa viagem!"
+   }
+  ]
+ },
+ {
+  "id": "hotel-checkin",
+  "title": "Check-in sem reserva?",
+  "setting": "Recepção de um hotel em Berlim, tarde da noite.",
+  "theme": "travel",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "text": "Good evening! How can I help you?",
+    "pt": "Boa noite! Como posso ajudar?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Hi, I'd like to check in. I have a reservation under Silva.",
+    "pt": "Oi, quero fazer o check-in. Tenho uma reserva em nome de Silva."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Let me check… Hmm, I can't find it. When did you book?",
+    "pt": "Deixa eu ver… Hum, não estou achando. Quando você reservou?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "About two months ago. I've got the confirmation email right here.",
+    "pt": "Uns dois meses atrás. Tenho o e-mail de confirmação aqui."
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Oh, I see the problem. It's under your first name. Sorry about that!",
+    "pt": "Ah, entendi o problema. Está no seu primeiro nome. Desculpe!"
+   },
+   {
+    "speaker": "Ana",
+    "text": "No worries. Is breakfast included?",
+    "pt": "Sem problema. O café da manhã está incluído?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "Yes, from six thirty to ten, on the first floor.",
+    "pt": "Sim, das seis e meia às dez, no primeiro andar."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Great. And is the Wi-Fi free?",
+    "pt": "Ótimo. E o Wi-Fi é grátis?"
+   },
+   {
+    "speaker": "Receptionist",
+    "text": "It is. The password is on your key card.",
+    "pt": "É sim. A senha está no seu cartão-chave."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Perfect. I'm exhausted, so I'm going straight to bed.",
+    "pt": "Perfeito. Estou exausta, vou direto pra cama."
+   }
+  ]
+ },
+ {
+  "id": "coffee-small-talk",
+  "title": "Papo no café",
+  "setting": "Pausa para o café no primeiro dia na fábrica.",
+  "theme": "work",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Jonas",
+    "text": "So, is this your first time in Germany?",
+    "pt": "E aí, é sua primeira vez na Alemanha?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Yes, it is! I'm still getting used to the cold, to be honest.",
+    "pt": "Sim! Ainda estou me acostumando com o frio, para ser sincera."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Ha, wait until January. How was your flight?",
+    "pt": "Ha, espera até janeiro. Como foi o voo?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Long, but okay. I slept most of the way.",
+    "pt": "Longo, mas tranquilo. Dormi a maior parte do tempo."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Nice. So what exactly are you working on here?",
+    "pt": "Legal. E no que exatamente você está trabalhando aqui?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "We're mapping the new chamber this week.",
+    "pt": "Estamos fazendo o mapeamento da câmara nova esta semana."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Oh, so you're the temperature person!",
+    "pt": "Ah, então você é a pessoa da temperatura!"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Pretty much. Sensors, data loggers, reports… the fun stuff.",
+    "pt": "Basicamente. Sensores, registradores, relatórios… a parte divertida."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Sounds intense. Let me know if you need anything.",
+    "pt": "Parece intenso. Me avisa se precisar de alguma coisa."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Thanks, I really appreciate it.",
+    "pt": "Valeu, agradeço muito."
+   }
+  ]
+ },
+ {
+  "id": "sensor-problem",
+  "title": "Um sensor estranho",
+  "setting": "Sala de controle, no meio de um teste.",
+  "theme": "work",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Ana",
+    "text": "Hey, can you take a look at this? Sensor twelve keeps dropping.",
+    "pt": "Ei, pode dar uma olhada nisso? O sensor doze fica caindo."
+   },
+   {
+    "speaker": "Technician",
+    "text": "Huh, that's weird. The others look fine.",
+    "pt": "Hum, que estranho. Os outros parecem bem."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Exactly. I think it might be the position. It's right next to the door.",
+    "pt": "Exatamente. Acho que pode ser a posição. Está bem ao lado da porta."
+   },
+   {
+    "speaker": "Technician",
+    "text": "Could be. Or the cable is loose. Did anyone open the door?",
+    "pt": "Pode ser. Ou o cabo está solto. Alguém abriu a porta?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Not that I know of. But I'll check the log.",
+    "pt": "Que eu saiba, não. Mas vou checar o registro."
+   },
+   {
+    "speaker": "Technician",
+    "text": "Good idea. If it's the cable, I can fix it in five minutes.",
+    "pt": "Boa ideia. Se for o cabo, conserto em cinco minutos."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Should we stop the test?",
+    "pt": "A gente deveria parar o teste?"
+   },
+   {
+    "speaker": "Technician",
+    "text": "Not yet. Let's figure out what's going on first.",
+    "pt": "Ainda não. Vamos descobrir o que está acontecendo primeiro."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Okay. I'll write it down as a possible deviation, just in case.",
+    "pt": "Ok. Vou anotar como possível desvio, só por garantia."
+   },
+   {
+    "speaker": "Technician",
+    "text": "Smart. Better safe than sorry.",
+    "pt": "Esperto. Melhor prevenir do que remediar."
+   }
+  ]
+ },
+ {
+  "id": "dinner-out",
+  "title": "Jantar com a equipe",
+  "setting": "Restaurante perto do hotel, sexta à noite.",
+  "theme": "daily",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Waiter",
+    "text": "Hi there! Are you ready to order?",
+    "pt": "Olá! Já querem pedir?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Almost. What do you recommend?",
+    "pt": "Quase. O que você recomenda?"
+   },
+   {
+    "speaker": "Waiter",
+    "text": "The schnitzel is really popular. It comes with potato salad.",
+    "pt": "O schnitzel faz muito sucesso. Vem com salada de batata."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Sounds good. Is there a vegetarian option, too?",
+    "pt": "Parece bom. Tem opção vegetariana também?"
+   },
+   {
+    "speaker": "Waiter",
+    "text": "Sure, the mushroom pasta is great.",
+    "pt": "Claro, a massa de cogumelos é ótima."
+   },
+   {
+    "speaker": "Ana",
+    "text": "I'll have the schnitzel, then. And a sparkling water, please.",
+    "pt": "Vou querer o schnitzel, então. E uma água com gás, por favor."
+   },
+   {
+    "speaker": "Jonas",
+    "text": "Come on, you have to try the local beer!",
+    "pt": "Ah, vai, você tem que provar a cerveja local!"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Okay, okay. Just a small one.",
+    "pt": "Tá bom, tá bom. Só uma pequena."
+   },
+   {
+    "speaker": "Waiter",
+    "text": "Coming right up!",
+    "pt": "Já trago!"
+   },
+   {
+    "speaker": "Jonas",
+    "text": "See? You're already a local.",
+    "pt": "Viu? Você já é uma local."
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "title": "Na farmácia",
+  "setting": "Farmácia perto da estação, de manhã cedo.",
+  "theme": "daily",
+  "source": "original",
+  "lines": [
+   {
+    "speaker": "Pharmacist",
+    "text": "Good morning. How can I help?",
+    "pt": "Bom dia. Como posso ajudar?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Hi. I've had a sore throat since yesterday, and now I've got a headache too.",
+    "pt": "Oi. Estou com dor de garganta desde ontem e agora estou com dor de cabeça também."
+   },
+   {
+    "speaker": "Pharmacist",
+    "text": "Do you have a fever?",
+    "pt": "Você está com febre?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "I don't think so. I just feel really tired.",
+    "pt": "Acho que não. Só me sinto muito cansada."
+   },
+   {
+    "speaker": "Pharmacist",
+    "text": "Are you allergic to anything?",
+    "pt": "Você tem alergia a alguma coisa?"
+   },
+   {
+    "speaker": "Ana",
+    "text": "Yes, penicillin.",
+    "pt": "Sim, penicilina."
+   },
+   {
+    "speaker": "Pharmacist",
+    "text": "Okay. You can take these painkillers twice a day, after meals.",
+    "pt": "Certo. Você pode tomar esses analgésicos duas vezes por dia, depois das refeições."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Great. And if it gets worse?",
+    "pt": "Ótimo. E se piorar?"
+   },
+   {
+    "speaker": "Pharmacist",
+    "text": "Then you should see a doctor. There's a clinic right around the corner.",
+    "pt": "Aí você deve procurar um médico. Tem uma clínica logo ali na esquina."
+   },
+   {
+    "speaker": "Ana",
+    "text": "Thank you so much. I hope I feel better soon.",
+    "pt": "Muito obrigada. Espero melhorar logo."
+   }
+  ]
+ }
+]
