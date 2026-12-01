@@ -1,0 +1,10 @@
+[
+  { "id": "pt1", "level": "A1", "prompt": "Complete: \"She ___ from Brazil.\"", "options": ["is", "are", "am"], "answer": "is" },
+  { "id": "pt2", "level": "A2", "prompt": "Complete: \"___ you go to work yesterday?\"", "options": ["Do", "Did", "Were"], "answer": "Did" },
+  { "id": "pt3", "level": "A2", "prompt": "Complete: \"There ___ two trains to Munich this morning.\"", "options": ["was", "were", "is"], "answer": "were" },
+  { "id": "pt4", "level": "B1", "prompt": "Complete: \"I was checking in ___ the receptionist called my name.\"", "options": ["when", "while", "during"], "answer": "when" },
+  { "id": "pt5", "level": "B1", "prompt": "Complete: \"If the train is late, I ___ miss my connection.\"", "options": ["will", "would", "am"], "answer": "will" },
+  { "id": "pt6", "level": "B1", "prompt": "Escolha a frase correta:", "options": ["I have lived here since five years.", "I have lived here for five years.", "I live here since five years."], "answer": "I have lived here for five years." },
+  { "id": "pt7", "level": "B2", "prompt": "Complete: \"The samples ___ before the cycle started.\"", "options": ["had been labelled", "have been labelled", "were labelling"], "answer": "had been labelled" },
+  { "id": "pt8", "level": "B2", "prompt": "Complete: \"If we had checked the loggers, we ___ the failure.\"", "options": ["would have avoided", "would avoid", "will avoid"], "answer": "would have avoided" }
+]

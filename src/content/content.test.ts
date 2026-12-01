@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { levels, missions, units } from './index'
+import { levelFromPlacement, levels, missions, placementTest, units } from './index'
 import { validateContent } from './validate'
 
 describe('content JSON', () => {
@@ -23,5 +23,15 @@ describe('content JSON', () => {
       { id: 'x-e', type: 'multipleChoice', prompt: 'p', options: ['a'], answer: 'b', explanationPt: 'e' },
     ] }]
     expect(validateContent(levels, [broken], [])).toContain('Exercise x-e: answer not among options')
+  })
+})
+
+describe('placement test', () => {
+  it('has 8 questions whose answers are among the options', () => {
+    expect(placementTest).toHaveLength(8)
+    for (const q of placementTest) expect(q.options).toContain(q.answer)
+  })
+  it('maps scores to levels', () => {
+    expect([0, 3, 6, 8].map(levelFromPlacement)).toEqual(['A1', 'A2', 'B1', 'B2'])
   })
 })

@@ -1,10 +1,12 @@
 import { useEffect } from 'react'
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { loadSettings } from './settings'
 import { HomeScreen } from './features/home/HomeScreen'
 import { PathScreen } from './features/path/PathScreen'
 import { LessonScreen } from './features/lesson/LessonScreen'
 import { ReviewScreen } from './features/review/ReviewScreen'
+import { OnboardingScreen } from './features/onboarding/OnboardingScreen'
+import { LevelScreen } from './features/level/LevelScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -20,17 +22,27 @@ function useTheme() {
   }, [])
 }
 
+function RequireOnboarding({ children }: { children: React.ReactElement }) {
+  const location = useLocation()
+  if (!loadSettings().onboarded && location.pathname !== '/boas-vindas') return <Navigate to="/boas-vindas" replace />
+  return children
+}
+
 export default function App() {
   useTheme()
   return (
     <HashRouter>
       <div className="mx-auto min-h-dvh max-w-md px-4 pb-10 pt-6">
+        <RequireOnboarding>
         <Routes>
           <Route path="/" element={<HomeScreen />} />
           <Route path="/trilha" element={<PathScreen />} />
           <Route path="/licao/:lessonId" element={<LessonScreen />} />
           <Route path="/revisao" element={<ReviewScreen />} />
+          <Route path="/boas-vindas" element={<OnboardingScreen />} />
+          <Route path="/nivel" element={<LevelScreen />} />
         </Routes>
+        </RequireOnboarding>
       </div>
     </HashRouter>
   )

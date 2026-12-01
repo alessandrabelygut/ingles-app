@@ -116,3 +116,11 @@ export interface Mission {
   vocabTargets: string[]
   selfCheck: string[]
 }
+
+export interface PlacementQuestion {
+  id: string
+  level: LevelId
+  prompt: string
+  options: string[]
+  answer: string
+}
