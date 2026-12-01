@@ -17,6 +17,7 @@ export function HomeScreen() {
         <BigButton to="/revisao" variant="secondary">
           {t.home.review}{queue && queue.length > 0 ? ` (${queue.length})` : ''}
         </BigButton>
+        <BigButton to="/missoes" variant="secondary">Missões</BigButton>
       </div>
       <p className="text-center text-sm text-slate-600 dark:text-slate-400">{t.home.privacy}</p>
     </main>

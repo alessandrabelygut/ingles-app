@@ -7,6 +7,8 @@ import { LessonScreen } from './features/lesson/LessonScreen'
 import { ReviewScreen } from './features/review/ReviewScreen'
 import { OnboardingScreen } from './features/onboarding/OnboardingScreen'
 import { LevelScreen } from './features/level/LevelScreen'
+import { MissionsScreen } from './features/missions/MissionsScreen'
+import { MissionScreen } from './features/missions/MissionScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -41,6 +43,8 @@ export default function App() {
           <Route path="/revisao" element={<ReviewScreen />} />
           <Route path="/boas-vindas" element={<OnboardingScreen />} />
           <Route path="/nivel" element={<LevelScreen />} />
+          <Route path="/missoes" element={<MissionsScreen />} />
+          <Route path="/missao/:missionId" element={<MissionScreen />} />
         </Routes>
         </RequireOnboarding>
       </div>
