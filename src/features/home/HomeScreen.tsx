@@ -1,7 +1,9 @@
 import { BigButton } from '../../components/BigButton'
 import { t } from '../../i18n/pt-BR'
+import { useDailyQueue } from '../review/useDailyQueue'
 
 export function HomeScreen() {
+  const queue = useDailyQueue()
   return (
     <main className="flex flex-col gap-6">
       <header>
@@ -11,6 +13,9 @@ export function HomeScreen() {
       {/* Level progress bar arrives in step (d). */}
       <div className="flex flex-col gap-3">
         <BigButton to="/trilha">{t.home.continue}</BigButton>
+        <BigButton to="/revisao" variant="secondary">
+          {t.home.review}{queue && queue.length > 0 ? ` (${queue.length})` : ''}
+        </BigButton>
       </div>
       <p className="text-center text-sm text-slate-600 dark:text-slate-400">{t.home.privacy}</p>
     </main>

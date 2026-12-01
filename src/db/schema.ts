@@ -22,8 +22,8 @@ export interface CardRecord {
   createdAt: number
 }
 
-/** 0 = Errei, 1 = Difícil, 2 = Bom, 3 = Fácil */
-export type Grade = 0 | 1 | 2 | 3
+import type { Grade } from '../core/srs/sm2'
+export type { Grade }
 
 export interface ReviewRecord {
   id?: number
@@ -79,6 +79,7 @@ export interface DailyLogRecord {
   minutes: number
   cardsReviewed: number
   lessonsDone: number
+  newIntroduced?: number
 }
 
 export class AppDB extends Dexie {

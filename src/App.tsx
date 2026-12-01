@@ -4,6 +4,7 @@ import { loadSettings } from './settings'
 import { HomeScreen } from './features/home/HomeScreen'
 import { PathScreen } from './features/path/PathScreen'
 import { LessonScreen } from './features/lesson/LessonScreen'
+import { ReviewScreen } from './features/review/ReviewScreen'
 
 function useTheme() {
   useEffect(() => {
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="/" element={<HomeScreen />} />
           <Route path="/trilha" element={<PathScreen />} />
           <Route path="/licao/:lessonId" element={<LessonScreen />} />
+          <Route path="/revisao" element={<ReviewScreen />} />
         </Routes>
       </div>
     </HashRouter>
