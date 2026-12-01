@@ -10,6 +10,7 @@ import { loadSettings, saveSettings, type Settings } from '../../settings'
 import { ListenButton } from '../lesson/ExerciseView'
 import { useDailyQueue } from './useDailyQueue'
 import { TappableText } from '../../components/TappableText'
+import { TranslationToggle } from '../../components/Translation'
 
 type Mode = Settings['defaultCardMode']
 const modes: { id: Mode; label: string }[] = [
@@ -84,6 +85,7 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
   const [revealed, setRevealed] = useState(false)
   const [typed, setTyped] = useState('')
   const docName = useLiveQuery(async () => (card.docId ? (await db.documents.get(card.docId))?.name : undefined), [card.docId])
+  const ownPt = useLiveQuery(async () => (card.origin === 'word' ? (await db.myWords.get(card.id))?.sentencePt : undefined), [card.id, card.origin])
   const typedOk = mode === 'typing' && revealed
     ? checkAnswer({ id: card.id, type: 'fillBlank', prompt: '', explanationPt: '', sentence: '___', answer: card.front }, typed)
     : null
@@ -135,6 +137,8 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
             {typedOk === false && <p className="font-bold">Quase! Você escreveu “{typed || '…'}”.</p>}
             <p className="text-xl font-semibold">{mode === 'en-pt' ? card.back : card.front}</p>
             {mode !== 'en-pt' && <p><TappableText text={card.sentence} origin="Revisão" /></p>}
+            {/* Document sentences are confidential: never offer to send them to an online translator. */}
+            <TranslationToggle en={card.sentence} pt={ownPt} online={card.origin !== 'document'} />
             {card.note && <p className="mt-1 text-sm">{card.note}</p>}
             {docName && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">📄 {docName}</p>}
             {mode !== 'en-pt' && <div className="mt-2"><ListenButton text={card.sentence} /></div>}

@@ -11,6 +11,8 @@ import { deleteWord } from '../../db/words'
 import { GapPractice } from '../../components/GapPractice'
 import { ListenAllButton, SpeakIcon } from '../../components/Listen'
 import { TappableText } from '../../components/TappableText'
+import { TranslationToggle } from '../../components/Translation'
+import { ExpressionView } from './ExpressionView'
 
 /** The card of a saved word: introduction, forms, sentences in every tense, gap practice. */
 export function WordScreen() {
@@ -18,6 +20,7 @@ export function WordScreen() {
   const word = useLiveQuery(() => db.myWords.get(wordId), [wordId])
   if (word === undefined) return <p className="pt-10 text-center">Carregando…</p>
   if (!word) return <p className="pt-10 text-center">Palavra não encontrada. <Link to="/palavras" className="underline">Voltar</Link></p>
+  if (word.kind === 'expression') return <ExpressionView key={word.id} word={word} />
   return <WordView key={word.id} word={word} />
 }
 
@@ -64,9 +67,12 @@ function WordView({ word }: { word: MyWordRecord }) {
       {word.sentence && (
         <section className="flex flex-col gap-2">
           <h2 className="text-sm font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">Onde você viu</h2>
-          <div className="flex items-start gap-3 rounded-2xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
-            <p className="flex-1"><TappableText text={word.sentence} origin={word.origin} /></p>
-            <SpeakIcon text={word.sentence} />
+          <div className="flex flex-col gap-1 rounded-2xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+            <div className="flex items-start gap-3">
+              <p className="flex-1"><TappableText text={word.sentence} origin={word.origin} sentencePt={word.sentencePt} /></p>
+              <SpeakIcon text={word.sentence} />
+            </div>
+            <TranslationToggle en={word.sentence} pt={word.sentencePt} online />
           </div>
         </section>
       )}
@@ -110,6 +116,7 @@ function WordView({ word }: { word: MyWordRecord }) {
                     <p className="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400">{t.tense}</p>
                     <p className="text-lg"><TappableText text={t.sentence} origin={`Card: ${word.lemma}`} /></p>
                     <p className="text-sm text-slate-600 dark:text-slate-400">{t.rulePt}</p>
+                    <TranslationToggle en={t.sentence} online />
                   </div>
                   <SpeakIcon text={t.sentence} />
                 </div>
@@ -126,9 +133,12 @@ function WordView({ word }: { word: MyWordRecord }) {
             <ListenAllButton texts={examples} />
           </div>
           {examples.map((s) => (
-            <div key={s} className="flex items-start gap-3 rounded-2xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
-              <p className="flex-1"><TappableText text={s} origin={`Card: ${word.term}`} /></p>
-              <SpeakIcon text={s} />
+            <div key={s} className="flex flex-col gap-1 rounded-2xl bg-white p-4 text-lg ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+              <div className="flex items-start gap-3">
+                <p className="flex-1"><TappableText text={s} origin={`Card: ${word.term}`} /></p>
+                <SpeakIcon text={s} />
+              </div>
+              <TranslationToggle en={s} />
             </div>
           ))}
         </section>

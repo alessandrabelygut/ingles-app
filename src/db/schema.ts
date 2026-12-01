@@ -98,6 +98,12 @@ export interface MyWordRecord {
   source: 'tap' | 'manual' | 'phrase'
   /** Where it was saved from (lesson, review, episode name…). */
   origin?: string
+  /** "expression" for passages of several words (carry out, according to…). Words have none. */
+  kind?: 'word' | 'expression'
+  /** Entry of the built-in expression bank, when the passage is in it. */
+  expressionId?: string
+  /** Portuguese translation of `sentence` (hand-written or the learner's own). */
+  sentencePt?: string
   createdAt: number
 }
 
@@ -120,6 +126,8 @@ export interface EpisodeRecord {
   lines: { text: string; start: number }[]
   /** Index of the last line read. */
   position: number
+  /** The learner's own Portuguese translation of a line, by line index. */
+  translations?: Record<number, string>
   importedAt: number
 }
 

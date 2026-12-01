@@ -45,7 +45,7 @@ export function DialogueScreen() {
             <li key={i} className={`flex max-w-[92%] flex-col gap-1 rounded-3xl p-4 ring-1 ${right ? 'self-end rounded-br-md bg-slate-900 text-slate-50 ring-slate-900 dark:bg-slate-800 dark:ring-slate-700' : 'self-start rounded-bl-md bg-white ring-slate-200 dark:bg-slate-900 dark:ring-slate-800'}`}>
               <span className={`text-xs font-bold uppercase tracking-wider ${right ? 'text-indigo-300' : 'text-indigo-700 dark:text-indigo-300'}`}>{l.speaker}</span>
               <div className="flex items-start gap-2">
-                <p className="flex-1 text-lg"><TappableText text={l.text} origin={`Diálogo: ${d.title}`} /></p>
+                <p className="flex-1 text-lg"><TappableText text={l.text} origin={`Diálogo: ${d.title}`} sentencePt={l.pt} /></p>
                 <SpeakIcon text={l.text} />
               </div>
               {showPt && <p className={`text-sm ${right ? 'text-slate-300' : 'text-slate-600 dark:text-slate-400'}`}>{l.pt}</p>}

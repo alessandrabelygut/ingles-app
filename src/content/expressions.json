@@ -1,0 +1,1348 @@
+[
+ {
+  "id": "carry-out",
+  "en": "carry out",
+  "kind": "phrasal",
+  "verb": "carry",
+  "particle": "out",
+  "pt": "realizar, executar",
+  "explanationPt": "Muito usado em relatórios: carry out a study / a test. Na voz passiva: “was carried out by” = “foi realizado por”.",
+  "c": "the mapping",
+  "examples": [
+   {
+    "en": "We carried out the study in March.",
+    "pt": "Realizamos o estudo em março."
+   },
+   {
+    "en": "The test was carried out by the maintenance team.",
+    "pt": "O teste foi realizado pela equipe de manutenção."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "set-up",
+  "en": "set up",
+  "kind": "phrasal",
+  "verb": "set",
+  "particle": "up",
+  "pt": "montar, preparar, configurar",
+  "explanationPt": "Set up = deixar pronto para funcionar (equipamento, reunião, teste).",
+  "c": "the loggers",
+  "examples": [
+   {
+    "en": "It takes an hour to set up the equipment.",
+    "pt": "Leva uma hora para montar o equipamento."
+   },
+   {
+    "en": "Can you set up a call for Friday?",
+    "pt": "Você pode marcar uma ligação para sexta?"
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "figure-out",
+  "en": "figure out",
+  "kind": "phrasal",
+  "verb": "figure",
+  "particle": "out",
+  "pt": "descobrir, entender",
+  "explanationPt": "Figure out = chegar a uma resposta depois de pensar.",
+  "c": "the problem",
+  "examples": [
+   {
+    "en": "We need to figure out why the cycle stopped.",
+    "pt": "Precisamos descobrir por que o ciclo parou."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "point-out",
+  "en": "point out",
+  "kind": "phrasal",
+  "verb": "point",
+  "particle": "out",
+  "pt": "apontar, chamar atenção para",
+  "explanationPt": "Point out = mostrar um detalhe importante (um erro, um risco).",
+  "c": "a missing signature",
+  "examples": [
+   {
+    "en": "The auditor pointed out a small error.",
+    "pt": "O auditor apontou um pequeno erro."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "go-over",
+  "en": "go over",
+  "kind": "phrasal",
+  "verb": "go",
+  "particle": "over",
+  "pt": "revisar, repassar",
+  "explanationPt": "Go over = olhar algo com atenção, do início ao fim.",
+  "c": "the results",
+  "examples": [
+   {
+    "en": "Let's go over the protocol before the meeting.",
+    "pt": "Vamos repassar o protocolo antes da reunião."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "back-up",
+  "en": "back up",
+  "kind": "phrasal",
+  "verb": "back",
+  "particle": "up",
+  "pt": "fazer backup; apoiar",
+  "explanationPt": "Back up the data = fazer cópia de segurança. Back someone up = apoiar alguém.",
+  "c": "the data",
+  "examples": [
+   {
+    "en": "Always back up the files after each cycle.",
+    "pt": "Sempre faça backup dos arquivos depois de cada ciclo."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "bring-up",
+  "en": "bring up",
+  "kind": "phrasal",
+  "verb": "bring",
+  "particle": "up",
+  "pt": "levantar (um assunto)",
+  "explanationPt": "Bring up = mencionar um assunto numa conversa ou reunião.",
+  "c": "a new point",
+  "examples": [
+   {
+    "en": "I'd like to bring up one more issue.",
+    "pt": "Eu gostaria de levantar mais uma questão."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "come-up-with",
+  "en": "come up with",
+  "kind": "phrasal",
+  "verb": "come",
+  "particle": "up with",
+  "pt": "ter (uma ideia), propor",
+  "explanationPt": "Come up with = criar ou sugerir uma solução.",
+  "c": "a new plan",
+  "examples": [
+   {
+    "en": "We came up with a better loading pattern.",
+    "pt": "Pensamos num padrão de carga melhor."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "put-off",
+  "en": "put off",
+  "kind": "phrasal",
+  "verb": "put",
+  "particle": "off",
+  "pt": "adiar",
+  "explanationPt": "Put off = deixar para depois (igual a postpone).",
+  "c": "the meeting",
+  "examples": [
+   {
+    "en": "They put off the audit until next month.",
+    "pt": "Eles adiaram a auditoria para o mês que vem."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "look-into",
+  "en": "look into",
+  "kind": "phrasal",
+  "verb": "look",
+  "particle": "into",
+  "pt": "investigar, verificar",
+  "explanationPt": "Look into = analisar um problema com calma.",
+  "c": "the problem",
+  "examples": [
+   {
+    "en": "I'll look into it and call you back.",
+    "pt": "Vou verificar isso e te ligo de volta."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "get-back-to",
+  "en": "get back to",
+  "kind": "phrasal",
+  "verb": "get",
+  "particle": "back to",
+  "pt": "dar retorno a",
+  "explanationPt": "Get back to someone = responder depois, com a informação.",
+  "c": "you tomorrow",
+  "examples": [
+   {
+    "en": "I'll get back to you by Friday.",
+    "pt": "Te dou um retorno até sexta."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "sort-out",
+  "en": "sort out",
+  "kind": "phrasal",
+  "verb": "sort",
+  "particle": "out",
+  "pt": "resolver, organizar",
+  "explanationPt": "Sort out = resolver um problema ou uma confusão.",
+  "c": "the issue",
+  "examples": [
+   {
+    "en": "We sorted out the problem with the supplier.",
+    "pt": "Resolvemos o problema com o fornecedor."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "follow-up",
+  "en": "follow up",
+  "kind": "phrasal",
+  "verb": "follow",
+  "particle": "up",
+  "pt": "acompanhar, dar seguimento",
+  "explanationPt": "Follow up (on / with) = voltar a um assunto para ver se foi resolvido.",
+  "c": "with the supplier",
+  "examples": [
+   {
+    "en": "I'll follow up with the team tomorrow.",
+    "pt": "Vou dar seguimento com a equipe amanhã."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "sign-off",
+  "en": "sign off",
+  "kind": "phrasal",
+  "verb": "sign",
+  "particle": "off",
+  "pt": "aprovar (oficialmente), assinar",
+  "explanationPt": "Sign off (on) = dar a aprovação final num documento.",
+  "c": "the protocol",
+  "examples": [
+   {
+    "en": "The manager signed off the report.",
+    "pt": "O gerente aprovou o relatório."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "catch-up",
+  "en": "catch up",
+  "kind": "phrasal",
+  "verb": "catch",
+  "particle": "up",
+  "pt": "recuperar o atraso; colocar o papo em dia",
+  "explanationPt": "Catch up = alcançar quem está na frente ou recuperar o tempo perdido.",
+  "c": "",
+  "examples": [
+   {
+    "en": "We can catch up if we work on Saturday.",
+    "pt": "Podemos recuperar o atraso se trabalharmos no sábado."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "wrap-up",
+  "en": "wrap up",
+  "kind": "phrasal",
+  "verb": "wrap",
+  "particle": "up",
+  "pt": "encerrar, concluir",
+  "explanationPt": "Wrap up = finalizar (reunião, projeto).",
+  "c": "the meeting",
+  "examples": [
+   {
+    "en": "Let's wrap up with the next steps.",
+    "pt": "Vamos encerrar com os próximos passos."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "shut-down",
+  "en": "shut down",
+  "kind": "phrasal",
+  "verb": "shut",
+  "particle": "down",
+  "pt": "desligar (equipamento)",
+  "explanationPt": "Shut down = desligar por completo, por segurança ou manutenção.",
+  "c": "the sterilizer",
+  "examples": [
+   {
+    "en": "We shut down the autoclave for repairs.",
+    "pt": "Desligamos a autoclave para conserto."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "go-off",
+  "en": "go off",
+  "kind": "phrasal",
+  "verb": "go",
+  "particle": "off",
+  "pt": "disparar (alarme)",
+  "explanationPt": "Go off = um alarme começar a tocar.",
+  "c": "",
+  "examples": [
+   {
+    "en": "The alarm went off at 3 a.m.",
+    "pt": "O alarme disparou às 3 da manhã."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "turn-out",
+  "en": "turn out",
+  "kind": "phrasal",
+  "verb": "turn",
+  "particle": "out",
+  "pt": "acabar sendo, revelar-se",
+  "explanationPt": "It turned out that… = no fim, descobrimos que…",
+  "c": "",
+  "examples": [
+   {
+    "en": "It turned out that the sensor was broken.",
+    "pt": "No fim, o sensor estava quebrado."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "fill-in",
+  "en": "fill in",
+  "kind": "phrasal",
+  "verb": "fill",
+  "particle": "in",
+  "pt": "preencher (formulário)",
+  "explanationPt": "Fill in (UK) / fill out (US) a form.",
+  "c": "the form",
+  "examples": [
+   {
+    "en": "Please fill in this form at reception.",
+    "pt": "Por favor, preencha este formulário na recepção."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "find-out",
+  "en": "find out",
+  "kind": "phrasal",
+  "verb": "find",
+  "particle": "out",
+  "pt": "descobrir (uma informação)",
+  "explanationPt": "Find out = ficar sabendo de algo.",
+  "c": "the time",
+  "examples": [
+   {
+    "en": "Let me find out when the train leaves.",
+    "pt": "Deixa eu descobrir quando o trem sai."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "pick-up",
+  "en": "pick up",
+  "kind": "phrasal",
+  "verb": "pick",
+  "particle": "up",
+  "pt": "buscar, pegar",
+  "explanationPt": "Pick someone up = buscar alguém. Pick up the keys = pegar as chaves.",
+  "c": "the keys",
+  "examples": [
+   {
+    "en": "I'll pick you up at the station.",
+    "pt": "Vou te buscar na estação."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "drop-off",
+  "en": "drop off",
+  "kind": "phrasal",
+  "verb": "drop",
+  "particle": "off",
+  "pt": "deixar (alguém ou algo)",
+  "explanationPt": "Drop off = deixar num lugar (passageiro, carro alugado).",
+  "c": "the rental car",
+  "examples": [
+   {
+    "en": "I dropped off the car at the airport.",
+    "pt": "Deixei o carro no aeroporto."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "check-in",
+  "en": "check in",
+  "kind": "phrasal",
+  "verb": "check",
+  "particle": "in",
+  "pt": "fazer check-in",
+  "explanationPt": "Check in = registrar a chegada (hotel, voo).",
+  "c": "at the hotel",
+  "examples": [
+   {
+    "en": "We checked in at the hotel at six.",
+    "pt": "Fizemos check-in no hotel às seis."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "check-out",
+  "en": "check out",
+  "kind": "phrasal",
+  "verb": "check",
+  "particle": "out",
+  "pt": "fazer check-out; dar uma olhada",
+  "explanationPt": "Check out = sair do hotel. Também: check it out = dá uma olhada.",
+  "c": "of the hotel",
+  "examples": [
+   {
+    "en": "We have to check out by eleven.",
+    "pt": "Temos que fazer check-out até as onze."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "set-off",
+  "en": "set off",
+  "kind": "phrasal",
+  "verb": "set",
+  "particle": "off",
+  "pt": "partir, sair (de viagem)",
+  "explanationPt": "Set off = começar uma viagem.",
+  "c": "early",
+  "examples": [
+   {
+    "en": "We set off early to avoid traffic.",
+    "pt": "Saímos cedo para evitar o trânsito."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "get-on",
+  "en": "get on",
+  "kind": "phrasal",
+  "verb": "get",
+  "particle": "on",
+  "pt": "embarcar (em trem, ônibus, avião)",
+  "explanationPt": "Get on = subir num transporte público.",
+  "c": "the train",
+  "examples": [
+   {
+    "en": "Get on the train at platform four.",
+    "pt": "Embarque no trem na plataforma quatro."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "get-off",
+  "en": "get off",
+  "kind": "phrasal",
+  "verb": "get",
+  "particle": "off",
+  "pt": "descer (de trem, ônibus)",
+  "explanationPt": "Get off = sair do transporte público.",
+  "c": "at the next stop",
+  "examples": [
+   {
+    "en": "Get off at the third stop.",
+    "pt": "Desça na terceira parada."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "take-off",
+  "en": "take off",
+  "kind": "phrasal",
+  "verb": "take",
+  "particle": "off",
+  "pt": "decolar; tirar (roupa)",
+  "explanationPt": "The plane took off = o avião decolou.",
+  "c": "",
+  "examples": [
+   {
+    "en": "The plane took off thirty minutes late.",
+    "pt": "O avião decolou com trinta minutos de atraso."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "look-for",
+  "en": "look for",
+  "kind": "phrasal",
+  "verb": "look",
+  "particle": "for",
+  "pt": "procurar",
+  "explanationPt": "Look for = tentar encontrar.",
+  "c": "the ticket office",
+  "examples": [
+   {
+    "en": "I'm looking for the station.",
+    "pt": "Estou procurando a estação."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "run-out-of",
+  "en": "run out of",
+  "kind": "phrasal",
+  "verb": "run",
+  "particle": "out of",
+  "pt": "ficar sem, acabar",
+  "explanationPt": "Run out of something = ficar sem algo. My battery ran out = minha bateria acabou.",
+  "c": "battery",
+  "examples": [
+   {
+    "en": "My phone ran out of battery.",
+    "pt": "A bateria do meu celular acabou."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "look-forward-to",
+  "en": "look forward to",
+  "kind": "phrasal",
+  "verb": "look",
+  "particle": "forward to",
+  "pt": "estar ansioso por (positivo)",
+  "explanationPt": "Depois de “to” vem substantivo ou -ing: I look forward to meeting you.",
+  "c": "the trip",
+  "examples": [
+   {
+    "en": "I'm looking forward to the trip.",
+    "pt": "Estou ansiosa pela viagem."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "give-up",
+  "en": "give up",
+  "kind": "phrasal",
+  "verb": "give",
+  "particle": "up",
+  "pt": "desistir",
+  "explanationPt": "Give up = parar de tentar.",
+  "c": "",
+  "examples": [
+   {
+    "en": "Don't give up, your English is getting better.",
+    "pt": "Não desista, seu inglês está melhorando."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "show-up",
+  "en": "show up",
+  "kind": "phrasal",
+  "verb": "show",
+  "particle": "up",
+  "pt": "aparecer, comparecer",
+  "explanationPt": "Show up = chegar a um lugar (às vezes sem avisar).",
+  "c": "late",
+  "examples": [
+   {
+    "en": "Only two people showed up for the meeting.",
+    "pt": "Só duas pessoas apareceram na reunião."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "work-out",
+  "en": "work out",
+  "kind": "phrasal",
+  "verb": "work",
+  "particle": "out",
+  "pt": "dar certo; malhar; calcular",
+  "explanationPt": "It worked out = deu certo.",
+  "c": "",
+  "examples": [
+   {
+    "en": "Don't worry, it will work out.",
+    "pt": "Não se preocupe, vai dar certo."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "turn-on",
+  "en": "turn on",
+  "kind": "phrasal",
+  "verb": "turn",
+  "particle": "on",
+  "pt": "ligar (aparelho)",
+  "explanationPt": "Turn on = ligar. Turn off = desligar.",
+  "c": "the lights",
+  "examples": [
+   {
+    "en": "Can you turn on the heating?",
+    "pt": "Você pode ligar o aquecimento?"
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "turn-off",
+  "en": "turn off",
+  "kind": "phrasal",
+  "verb": "turn",
+  "particle": "off",
+  "pt": "desligar (aparelho)",
+  "explanationPt": "Turn off = desligar.",
+  "c": "the alarm",
+  "examples": [
+   {
+    "en": "Please turn off your phone.",
+    "pt": "Por favor, desligue o celular."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "hang-out",
+  "en": "hang out",
+  "kind": "phrasal",
+  "verb": "hang",
+  "particle": "out",
+  "pt": "sair, passar tempo junto",
+  "explanationPt": "Hang out = sair com amigos, sem compromisso.",
+  "c": "with the team",
+  "examples": [
+   {
+    "en": "We hung out at a bar after work.",
+    "pt": "Saímos num bar depois do trabalho."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "break-down",
+  "en": "break down",
+  "kind": "phrasal",
+  "verb": "break",
+  "particle": "down",
+  "pt": "quebrar, parar de funcionar",
+  "explanationPt": "Break down = um carro ou máquina parar.",
+  "c": "",
+  "examples": [
+   {
+    "en": "The pump broke down during the cycle.",
+    "pt": "A bomba quebrou durante o ciclo."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "deal-with",
+  "en": "deal with",
+  "kind": "phrasal",
+  "verb": "deal",
+  "particle": "with",
+  "pt": "lidar com",
+  "explanationPt": "Deal with = resolver ou cuidar de um problema.",
+  "c": "the problem",
+  "examples": [
+   {
+    "en": "I'll deal with the supplier.",
+    "pt": "Eu cuido do fornecedor."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "in-advance",
+  "en": "in advance",
+  "kind": "expression",
+  "pt": "com antecedência",
+  "explanationPt": "In advance = antes do tempo necessário.",
+  "examples": [
+   {
+    "en": "Book the hotel in advance.",
+    "pt": "Reserve o hotel com antecedência."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "just-in-case",
+  "en": "just in case",
+  "kind": "expression",
+  "pt": "só por garantia",
+  "explanationPt": "Just in case = para o caso de precisar.",
+  "examples": [
+   {
+    "en": "Take an umbrella, just in case.",
+    "pt": "Leve um guarda-chuva, só por garantia."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "on-time",
+  "en": "on time",
+  "kind": "expression",
+  "pt": "no horário, pontual",
+  "explanationPt": "On time = na hora marcada. In time = a tempo (antes do limite).",
+  "examples": [
+   {
+    "en": "The train arrived on time.",
+    "pt": "O trem chegou no horário."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "in-time",
+  "en": "in time",
+  "kind": "expression",
+  "pt": "a tempo",
+  "explanationPt": "In time = com tempo suficiente, antes que seja tarde.",
+  "examples": [
+   {
+    "en": "We arrived just in time for the meeting.",
+    "pt": "Chegamos bem a tempo da reunião."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "on-track",
+  "en": "on track",
+  "kind": "expression",
+  "pt": "dentro do previsto",
+  "explanationPt": "On track = seguindo o plano e o prazo.",
+  "examples": [
+   {
+    "en": "The project is on track.",
+    "pt": "O projeto está dentro do previsto."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "behind-schedule",
+  "en": "behind schedule",
+  "kind": "expression",
+  "pt": "atrasado (no cronograma)",
+  "explanationPt": "Behind schedule = mais devagar que o planejado. Ahead of schedule = adiantado.",
+  "examples": [
+   {
+    "en": "We're two days behind schedule.",
+    "pt": "Estamos dois dias atrasados no cronograma."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "out-of-range",
+  "en": "out of range",
+  "kind": "expression",
+  "pt": "fora da faixa",
+  "explanationPt": "Out of range = fora dos limites aceitáveis.",
+  "examples": [
+   {
+    "en": "One reading was out of range.",
+    "pt": "Uma leitura ficou fora da faixa."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "out-of-specification",
+  "en": "out of specification",
+  "kind": "expression",
+  "pt": "fora de especificação",
+  "explanationPt": "Out of specification (OOS) = resultado que não atende à especificação.",
+  "examples": [
+   {
+    "en": "One result was out of specification.",
+    "pt": "Um resultado ficou fora de especificação."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "root-cause",
+  "en": "root cause",
+  "kind": "expression",
+  "pt": "causa raiz",
+  "explanationPt": "Root cause = a causa principal de um problema.",
+  "examples": [
+   {
+    "en": "We found the root cause of the deviation.",
+    "pt": "Encontramos a causa raiz do desvio."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "cold-spot",
+  "en": "cold spot",
+  "kind": "collocation",
+  "pt": "ponto frio",
+  "explanationPt": "Cold spot = posição da câmara que aquece mais devagar.",
+  "examples": [
+   {
+    "en": "The cold spot is near the door.",
+    "pt": "O ponto frio fica perto da porta."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "hot-spot",
+  "en": "hot spot",
+  "kind": "collocation",
+  "pt": "ponto quente",
+  "explanationPt": "Hot spot = posição onde a temperatura é mais alta.",
+  "examples": [
+   {
+    "en": "We also look for the hot spot.",
+    "pt": "Também procuramos o ponto quente."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "full-load",
+  "en": "full load",
+  "kind": "collocation",
+  "pt": "carga máxima",
+  "explanationPt": "Full load = câmara totalmente carregada. Minimal load = carga mínima.",
+  "examples": [
+   {
+    "en": "The study is carried out with a full load.",
+    "pt": "O estudo é realizado com carga máxima."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "acceptance-criteria",
+  "en": "acceptance criteria",
+  "kind": "collocation",
+  "pt": "critérios de aceitação",
+  "explanationPt": "Acceptance criteria = os limites que o resultado precisa atender. Meet the criteria = atender aos critérios.",
+  "examples": [
+   {
+    "en": "All results met the acceptance criteria.",
+    "pt": "Todos os resultados atenderam aos critérios de aceitação."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "risk-analysis",
+  "en": "risk analysis",
+  "kind": "collocation",
+  "pt": "análise de risco",
+  "explanationPt": "Risk analysis / risk assessment = avaliação de risco.",
+  "examples": [
+   {
+    "en": "We discussed the deviation after a risk analysis.",
+    "pt": "Discutimos o desvio depois de uma análise de risco."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "data-logger",
+  "en": "data logger",
+  "kind": "collocation",
+  "pt": "registrador de dados",
+  "explanationPt": "Data logger = aparelho que registra a temperatura sozinho.",
+  "examples": [
+   {
+    "en": "Each data logger records the temperature.",
+    "pt": "Cada data logger registra a temperatura."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "temperature-mapping",
+  "en": "temperature mapping",
+  "kind": "collocation",
+  "pt": "mapeamento de temperatura",
+  "explanationPt": "Temperature mapping = estudo de distribuição de temperatura numa câmara.",
+  "examples": [
+   {
+    "en": "We carry out temperature mapping before validation.",
+    "pt": "Fazemos o mapeamento de temperatura antes da validação."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "corrective-action",
+  "en": "corrective action",
+  "kind": "collocation",
+  "pt": "ação corretiva",
+  "explanationPt": "Corrective action = o que se faz para corrigir um problema. Preventive action = ação preventiva.",
+  "examples": [
+   {
+    "en": "The corrective action was to replace the seal.",
+    "pt": "A ação corretiva foi substituir a vedação."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "raw-data",
+  "en": "raw data",
+  "kind": "collocation",
+  "pt": "dados brutos",
+  "explanationPt": "Raw data = dados originais, sem tratamento.",
+  "examples": [
+   {
+    "en": "The auditor asked for the raw data.",
+    "pt": "O auditor pediu os dados brutos."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "loading-pattern",
+  "en": "loading pattern",
+  "kind": "collocation",
+  "pt": "padrão de carga",
+  "explanationPt": "Loading pattern = como a carga é organizada na câmara.",
+  "examples": [
+   {
+    "en": "We changed the loading pattern.",
+    "pt": "Mudamos o padrão de carga."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "make-sure",
+  "en": "make sure",
+  "kind": "expression",
+  "pt": "garantir, ter certeza",
+  "explanationPt": "Make sure (that) = garantir que algo aconteça.",
+  "examples": [
+   {
+    "en": "Make sure the door is closed.",
+    "pt": "Garanta que a porta esteja fechada."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "keep-track-of",
+  "en": "keep track of",
+  "kind": "expression",
+  "pt": "acompanhar, controlar",
+  "explanationPt": "Keep track of = manter registro de algo.",
+  "examples": [
+   {
+    "en": "We keep track of every cycle.",
+    "pt": "Acompanhamos cada ciclo."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "take-place",
+  "en": "take place",
+  "kind": "expression",
+  "pt": "acontecer, ocorrer (evento)",
+  "explanationPt": "Take place = acontecer num lugar ou data.",
+  "examples": [
+   {
+    "en": "The audit will take place in March.",
+    "pt": "A auditoria vai acontecer em março."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "in-charge-of",
+  "en": "in charge of",
+  "kind": "expression",
+  "pt": "responsável por",
+  "explanationPt": "Be in charge of = ser o responsável.",
+  "examples": [
+   {
+    "en": "I'm in charge of thermal validation.",
+    "pt": "Sou responsável pela validação térmica."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "due-to",
+  "en": "due to",
+  "kind": "expression",
+  "pt": "devido a, por causa de",
+  "explanationPt": "Due to + substantivo, mais formal que because of.",
+  "examples": [
+   {
+    "en": "The delay was due to a broken valve.",
+    "pt": "O atraso foi por causa de uma válvula quebrada."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "according-to",
+  "en": "according to",
+  "kind": "expression",
+  "pt": "de acordo com",
+  "explanationPt": "According to the protocol = segundo o protocolo.",
+  "examples": [
+   {
+    "en": "According to the protocol, we need three cycles.",
+    "pt": "De acordo com o protocolo, precisamos de três ciclos."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "at-least",
+  "en": "at least",
+  "kind": "expression",
+  "pt": "pelo menos",
+  "explanationPt": "At least = no mínimo.",
+  "examples": [
+   {
+    "en": "We need at least three measurements.",
+    "pt": "Precisamos de pelo menos três medições."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "so-far",
+  "en": "so far",
+  "kind": "expression",
+  "pt": "até agora",
+  "explanationPt": "So far = até o momento (com Present Perfect).",
+  "examples": [
+   {
+    "en": "I've visited three cities so far.",
+    "pt": "Já visitei três cidades até agora."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "from-time-to-time",
+  "en": "from time to time",
+  "kind": "expression",
+  "pt": "de vez em quando",
+  "explanationPt": "From time to time = às vezes.",
+  "examples": [
+   {
+    "en": "From time to time I eat at the hotel.",
+    "pt": "De vez em quando como no hotel."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "by-the-way",
+  "en": "by the way",
+  "kind": "expression",
+  "pt": "aliás, a propósito",
+  "explanationPt": "By the way = para mudar de assunto ou acrescentar algo.",
+  "examples": [
+   {
+    "en": "By the way, I'm from the Brazil team.",
+    "pt": "Aliás, sou da equipe do Brasil."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "as-soon-as",
+  "en": "as soon as",
+  "kind": "expression",
+  "pt": "assim que",
+  "explanationPt": "As soon as + presente, mesmo falando do futuro.",
+  "examples": [
+   {
+    "en": "I'll call you as soon as I arrive.",
+    "pt": "Te ligo assim que eu chegar."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "as-well-as",
+  "en": "as well as",
+  "kind": "expression",
+  "pt": "assim como, além de",
+  "explanationPt": "As well as = e também.",
+  "examples": [
+   {
+    "en": "We checked the sensors as well as the batteries.",
+    "pt": "Conferimos os sensores e também as baterias."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "in-terms-of",
+  "en": "in terms of",
+  "kind": "expression",
+  "pt": "em termos de",
+  "explanationPt": "In terms of = quanto a, no que diz respeito a.",
+  "examples": [
+   {
+    "en": "In terms of quality, the results are good.",
+    "pt": "Em termos de qualidade, os resultados são bons."
+   }
+  ],
+  "tag": "trabalho"
+ },
+ {
+  "id": "keep-in-touch",
+  "en": "keep in touch",
+  "kind": "expression",
+  "pt": "manter contato",
+  "explanationPt": "Let's keep in touch = vamos manter contato.",
+  "examples": [
+   {
+    "en": "It was great to meet you. Let's keep in touch!",
+    "pt": "Foi ótimo te conhecer. Vamos manter contato!"
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "get-used-to",
+  "en": "get used to",
+  "kind": "expression",
+  "pt": "acostumar-se com",
+  "explanationPt": "Get used to + substantivo ou -ing.",
+  "examples": [
+   {
+    "en": "I'm getting used to the cold.",
+    "pt": "Estou me acostumando com o frio."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "used-to",
+  "en": "used to",
+  "kind": "expression",
+  "pt": "costumava",
+  "explanationPt": "Used to + verbo = hábito do passado.",
+  "examples": [
+   {
+    "en": "I used to work night shifts.",
+    "pt": "Eu costumava trabalhar no turno da noite."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "boarding-pass",
+  "en": "boarding pass",
+  "kind": "collocation",
+  "pt": "cartão de embarque",
+  "explanationPt": "Boarding pass = o documento para embarcar.",
+  "examples": [
+   {
+    "en": "Could you print my boarding pass?",
+    "pt": "Você pode imprimir meu cartão de embarque?"
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "baggage-claim",
+  "en": "baggage claim",
+  "kind": "collocation",
+  "pt": "esteira de bagagens",
+  "explanationPt": "Baggage claim = onde se retira a bagagem.",
+  "examples": [
+   {
+    "en": "We got our luggage at baggage claim.",
+    "pt": "Pegamos a bagagem na esteira."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "round-trip",
+  "en": "round trip",
+  "kind": "collocation",
+  "pt": "ida e volta",
+  "explanationPt": "Round trip (US) / return (UK).",
+  "examples": [
+   {
+    "en": "Is a round trip cheaper?",
+    "pt": "Ida e volta é mais barato?"
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "lost-and-found",
+  "en": "lost and found",
+  "kind": "collocation",
+  "pt": "achados e perdidos",
+  "explanationPt": "Lost and found = setor de objetos perdidos.",
+  "examples": [
+   {
+    "en": "Ask at the lost and found office.",
+    "pt": "Pergunte no setor de achados e perdidos."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "time-zone",
+  "en": "time zone",
+  "kind": "collocation",
+  "pt": "fuso horário",
+  "explanationPt": "Time zone = fuso horário.",
+  "examples": [
+   {
+    "en": "Germany is in a different time zone.",
+    "pt": "A Alemanha fica em outro fuso horário."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "day-off",
+  "en": "day off",
+  "kind": "collocation",
+  "pt": "dia de folga",
+  "explanationPt": "Have / take a day off = tirar folga.",
+  "examples": [
+   {
+    "en": "I'm going to take a day off on Friday.",
+    "pt": "Vou tirar folga na sexta."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "right-now",
+  "en": "right now",
+  "kind": "expression",
+  "pt": "agora mesmo",
+  "explanationPt": "Right now = neste momento.",
+  "examples": [
+   {
+    "en": "There are no tables available right now.",
+    "pt": "Não há mesas disponíveis agora."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "next-to",
+  "en": "next to",
+  "kind": "expression",
+  "pt": "ao lado de",
+  "explanationPt": "Next to = perto, colado em.",
+  "examples": [
+   {
+    "en": "The bus stop is next to the hotel.",
+    "pt": "O ponto de ônibus fica ao lado do hotel."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "around-the-corner",
+  "en": "around the corner",
+  "kind": "expression",
+  "pt": "logo ali na esquina",
+  "explanationPt": "Around the corner = muito perto.",
+  "examples": [
+   {
+    "en": "There is a bakery around the corner.",
+    "pt": "Tem uma padaria logo ali na esquina."
+   }
+  ],
+  "tag": "viagem"
+ },
+ {
+  "id": "a-lot-of",
+  "en": "a lot of",
+  "kind": "expression",
+  "pt": "muito(s), muita(s)",
+  "explanationPt": "A lot of = bastante, com contáveis e incontáveis.",
+  "examples": [
+   {
+    "en": "There were a lot of tourists.",
+    "pt": "Havia muitos turistas."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "instead-of",
+  "en": "instead of",
+  "kind": "expression",
+  "pt": "em vez de",
+  "explanationPt": "Instead of + substantivo ou -ing.",
+  "examples": [
+   {
+    "en": "Let's take the train instead of a taxi.",
+    "pt": "Vamos pegar o trem em vez de um táxi."
+   }
+  ],
+  "tag": "conversa"
+ },
+ {
+  "id": "better-safe-than-sorry",
+  "en": "better safe than sorry",
+  "kind": "expression",
+  "pt": "melhor prevenir do que remediar",
+  "explanationPt": "Expressão fixa.",
+  "examples": [
+   {
+    "en": "Let's repeat the test. Better safe than sorry.",
+    "pt": "Vamos repetir o teste. Melhor prevenir do que remediar."
+   }
+  ],
+  "tag": "conversa"
+ }
+]

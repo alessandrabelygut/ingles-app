@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { AppDB } from './schema'
-import { deleteWord, phrasesExportText, saveWord } from './words'
+import { deleteWord, phrasesExportText, saveLineTranslation, saveWord } from './words'
 import { importEpisode } from './series'
 
 const word = { term: 'arrived', lemma: 'arrive', translationPt: 'chegar', sentence: 'We arrived late.', isVerb: true, source: 'tap' as const }
@@ -28,6 +28,21 @@ describe('my words', () => {
     const ep = await importEpisode({ series: 'Show', season: 1, episode: 2 }, '1\n00:00:01,000 --> 00:00:02,000\nHello\n\n2\n00:00:02,000 --> 00:00:03,000\nthere.', 1, db)
     expect(ep.lines).toEqual([{ text: 'Hello there.', start: 1 }])
     await expect(importEpisode({ series: 'Show', season: 1, episode: 3 }, 'nothing', 1, db)).rejects.toThrow()
+    await db.delete()
+  })
+  it('saves an expression card under its dictionary form', async () => {
+    const db = new AppDB('t-' + Math.random())
+    await saveWord({ term: 'carried out by', lemma: 'carry out', translationPt: 'realizar', sentence: 'It was carried out by the team.', isVerb: true, source: 'tap', kind: 'expression', expressionId: 'carry-out' }, 1000, db)
+    expect(await db.cards.get('w-carry-out')).toMatchObject({ front: 'carry out', back: 'realizar' })
+    await db.delete()
+  })
+  it('keeps the learner\'s own translation of a subtitle line', async () => {
+    const db = new AppDB('t-' + Math.random())
+    await importEpisode({ series: 'Show', season: 1, episode: 1 }, '1\n00:00:01,000 --> 00:00:02,000\nSee you.', 1, db)
+    await saveLineTranslation('Show|1|1', 0, ' Até mais. ', db)
+    expect((await db.episodes.get('Show|1|1'))!.translations).toEqual({ 0: 'Até mais.' })
+    await saveLineTranslation('Show|1|1', 0, '', db)
+    expect((await db.episodes.get('Show|1|1'))!.translations).toEqual({})
     await db.delete()
   })
 })

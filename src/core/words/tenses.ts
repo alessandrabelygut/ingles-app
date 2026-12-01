@@ -78,13 +78,18 @@ function finish(text: string, question: boolean): string {
   return t + (question ? '?' : '.')
 }
 
-/** One sentence per tense for the verb. `complement` overrides the entry's default one. */
-export function tenseSentences(verb: VerbEntry, complement = verb.c ?? ''): TenseSentence[] {
+/**
+ * One sentence per tense for the verb. `complement` overrides the entry's default one.
+ * `particle` turns it into a phrasal verb: "carry" + "out" → "They carried out the mapping yesterday."
+ */
+export function tenseSentences(verb: VerbEntry, complement = verb.c ?? '', particle = ''): TenseSentence[] {
   const f = verbForms(verb)
   // "be" has no natural continuous forms in these templates (*we are being at the office).
   const usable = f.base === 'be' ? templates.filter((t) => !t.tense.includes('Continuous')) : templates
   return usable.map((t) => {
-    const { before, answer, after } = t.build(f, complement)
+    const built = t.build(f, complement)
+    const { before, after } = built
+    const answer = particle ? `${built.answer} ${particle}` : built.answer
     const question = t.tense.includes('pergunta')
     return { tense: t.tense, level: t.level, rulePt: t.rulePt, sentence: finish(join(before, answer, after), question), answer }
   })
@@ -102,11 +107,11 @@ export interface GapExercise {
 }
 
 /** Fill-in-the-gap exercises from tense sentences (one per tense). */
-export function gapExercises(verb: VerbEntry, sentences = tenseSentences(verb)): GapExercise[] {
+export function gapExercises(verb: VerbEntry, sentences = tenseSentences(verb), label = verb.v): GapExercise[] {
   return sentences.map((s, i) => {
     const idx = s.sentence.toLowerCase().indexOf(s.answer.toLowerCase())
     const gapped = s.sentence.slice(0, idx) + '_____' + s.sentence.slice(idx + s.answer.length)
-    return { id: `${verb.v}-${i}`, tense: s.tense, gapped, answer: s.sentence.slice(idx, idx + s.answer.length), hint: `${verb.v} · ${s.tense}`, full: s.sentence }
+    return { id: `${label}-${i}`, tense: s.tense, gapped, answer: s.sentence.slice(idx, idx + s.answer.length), hint: `${label} · ${s.tense}`, full: s.sentence }
   })
 }
 

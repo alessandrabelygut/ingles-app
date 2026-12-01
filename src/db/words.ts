@@ -31,7 +31,7 @@ export async function saveWord(word: NewWord, now = Date.now(), database: AppDB 
       id,
       origin: 'word',
       deckId: MY_WORDS_DECK,
-      front: record.isVerb ? record.lemma : record.term,
+      front: record.isVerb || record.kind === 'expression' ? record.lemma : record.term,
       back: record.translationPt,
       sentence,
     })
@@ -55,4 +55,16 @@ export async function addPhraseToLearn(pt: string, now = Date.now(), database: A
 /** Text file with the saved phrases, to send to whoever maintains the phrasebook. */
 export function phrasesExportText(rows: { pt: string; en?: string }[]): string {
   return ['Frases para aprender (Inglês na Prática)', '', ...rows.map((r, i) => `${i + 1}. ${r.pt}${r.en ? ` → ${r.en}` : ''}`)].join('\n')
+}
+
+/** Saves (or clears, when empty) the learner's own translation of a subtitle line. */
+export async function saveLineTranslation(episodeId: string, line: number, pt: string, database: AppDB = db) {
+  await database.transaction('rw', database.episodes, async () => {
+    const ep = await database.episodes.get(episodeId)
+    if (!ep) return
+    const translations = { ...ep.translations }
+    if (pt.trim()) translations[line] = pt.trim()
+    else delete translations[line]
+    await database.episodes.update(episodeId, { translations })
+  })
 }
