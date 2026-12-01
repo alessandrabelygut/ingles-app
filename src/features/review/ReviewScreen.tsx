@@ -1,10 +1,11 @@
+import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { checkAnswer } from '../../core/exercises/check'
 import { isNew } from '../../core/srs/queue'
 import type { Grade } from '../../core/srs/sm2'
 import { gradeCard } from '../../db/repo'
-import type { CardRecord } from '../../db/schema'
+import { db, type CardRecord } from '../../db/schema'
 import { loadSettings, saveSettings, type Settings } from '../../settings'
 import { ListenButton } from '../lesson/ExerciseView'
 import { useDailyQueue } from './useDailyQueue'
@@ -81,6 +82,7 @@ export function ReviewScreen() {
 function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGrade: (g: Grade) => void }) {
   const [revealed, setRevealed] = useState(false)
   const [typed, setTyped] = useState('')
+  const docName = useLiveQuery(async () => (card.docId ? (await db.documents.get(card.docId))?.name : undefined), [card.docId])
   const typedOk = mode === 'typing' && revealed
     ? checkAnswer({ id: card.id, type: 'fillBlank', prompt: '', explanationPt: '', sentence: '___', answer: card.front }, typed)
     : null
@@ -130,6 +132,7 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
             <p className="text-xl font-semibold">{mode === 'en-pt' ? card.back : card.front}</p>
             {mode !== 'en-pt' && <p>{card.sentence}</p>}
             {card.note && <p className="mt-1 text-sm">{card.note}</p>}
+            {docName && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">📄 {docName}</p>}
             {mode !== 'en-pt' && <div className="mt-2"><ListenButton text={card.sentence} /></div>}
           </div>
           <p className="text-center text-sm text-slate-600 dark:text-slate-400">Como foi?</p>
