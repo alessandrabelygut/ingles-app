@@ -94,17 +94,30 @@ export interface EpisodeGuess {
   series: string
   season: number
   episode: number
+  title?: string
 }
 
-/** Guesses series, season and episode from a file name like "Some.Show.S01E02.720p.srt" or "show 1x02.srt". */
+const releaseTag = /\b(\d{3,4}p|[xh]\.?26[45]|hevc|web(-?dl|rip)?|blu-?ray|brrip|hdtv|dvdrip|aac\d?|ac3|proper|repack|amzn|nf)\b/i
+
+/**
+ * Guesses series, season, episode and title from a file name, e.g.
+ * "Some Show S01E02 The Title (1080p x265).srt", "Some.Show.S01E02.720p.srt" or "some show 1x02.srt".
+ */
 export function guessEpisode(fileName: string): EpisodeGuess {
-  const name = fileName.replace(/\.[a-z0-9]{2,4}$/i, '').replace(/[._]+/g, ' ')
-  const m = name.match(/^(.*?)[\s-]*(?:s(\d{1,2})\s*e(\d{1,3})|(\d{1,2})x(\d{1,3}))/i)
-  const title = (s: string) => s.trim().replace(/\b\w/g, (c) => c.toUpperCase()) || 'Minha série'
+  let name = fileName.replace(/\.[a-z0-9]{2,4}$/i, '')
+  // Dot- or underscore-separated names ("Some.Show.S01E02"); names with spaces keep their dots ("2 A.M.").
+  name = name.includes(' ') ? name.replace(/_/g, ' ') : name.replace(/[._]+/g, ' ')
+  const title = (s: string) => s.trim().replace(/\s+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) || 'Minha série'
+  const m = name.match(/^(.*?)[\s-]*(?:s(\d{1,2})\s*e(\d{1,3})|(\d{1,2})x(\d{1,3}))(.*)$/i)
   if (!m) return { series: title(name), season: 1, episode: 1 }
+  let rest = m[6].replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
+  const tag = rest.search(releaseTag)
+  if (tag >= 0) rest = rest.slice(0, tag)
+  rest = rest.replace(/^[\s.-]+|[\s-]+$/g, '').replace(/\s+/g, ' ')
   return {
     series: title(m[1].replace(/[\s-]+$/, '')),
     season: Number(m[2] ?? m[4]),
     episode: Number(m[3] ?? m[5]),
+    ...(rest ? { title: rest } : {}),
   }
 }

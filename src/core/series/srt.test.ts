@@ -55,5 +55,8 @@ describe('srt import', () => {
     expect(guessEpisode('work.trip.diaries.S02E05.720p.srt')).toEqual({ series: 'Work Trip Diaries', season: 2, episode: 5 })
     expect(guessEpisode('my show 1x03.srt')).toEqual({ series: 'My Show', season: 1, episode: 3 })
     expect(guessEpisode('random.srt')).toEqual({ series: 'Random', season: 1, episode: 1 })
+    expect(guessEpisode('Some Show S01E18 Nothing Happens After 2 A.M. (1080p x265 Grp).srt')).toEqual({ series: 'Some Show', season: 1, episode: 18, title: 'Nothing Happens After 2 A.M.' })
+    expect(guessEpisode('Some Show S01E14  Zip, Zip (1080p).srt')).toMatchObject({ episode: 14, title: 'Zip, Zip' })
+    expect(guessEpisode('Some.Show.S02E03.Night.Train.720p.WEB.srt')).toEqual({ series: 'Some Show', season: 2, episode: 3, title: 'Night Train' })
   })
 })

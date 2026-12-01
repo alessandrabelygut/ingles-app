@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import dialoguesJson from '../../content/dialogues.json'
 import type { Dialogue } from '../../content/types'
 import { decodeSubtitle, guessEpisode } from '../../core/series/srt'
+import { baseName, readZip } from '../../core/series/zip'
 import { db, type EpisodeRecord } from '../../db/schema'
 import { importEpisode } from '../../db/series'
 
@@ -20,18 +21,33 @@ export function SeriesScreen() {
 
   const onFiles = async (files: FileList | null) => {
     if (!files?.length) return
-    const done: string[] = []
+    setMessage('Importando…')
+    // Plain .srt files and .srt files inside .zip archives (a whole season at once).
+    const subtitles: { name: string; buffer: ArrayBuffer }[] = []
     const failed: string[] = []
     for (const file of Array.from(files)) {
       try {
-        const meta = guessEpisode(file.name)
-        await importEpisode(meta, decodeSubtitle(await file.arrayBuffer()))
-        done.push(`${meta.series} ${code(meta)}`)
+        if (/\.zip$/i.test(file.name)) {
+          const entries = await readZip(await file.arrayBuffer(), (n) => /\.srt$/i.test(n) && !baseName(n).startsWith('.'))
+          if (!entries.length) failed.push(`${file.name} (sem .srt dentro)`)
+          for (const e of entries) subtitles.push({ name: baseName(e.name), buffer: e.data.buffer as ArrayBuffer })
+        } else {
+          subtitles.push({ name: file.name, buffer: await file.arrayBuffer() })
+        }
       } catch {
         failed.push(file.name)
       }
     }
-    setMessage([done.length ? `Importado: ${done.join(', ')}.` : '', failed.length ? `Não consegui ler: ${failed.join(', ')}.` : ''].join(' ').trim())
+    let done = 0
+    for (const sub of subtitles) {
+      try {
+        await importEpisode(guessEpisode(sub.name), decodeSubtitle(sub.buffer))
+        done++
+      } catch {
+        failed.push(sub.name)
+      }
+    }
+    setMessage([done ? `${done} ${done === 1 ? 'episódio importado' : 'episódios importados'}.` : '', failed.length ? `Não consegui ler: ${failed.join(', ')}.` : ''].join(' ').trim())
   }
 
   return (
@@ -43,10 +59,10 @@ export function SeriesScreen() {
       </header>
 
       <label className="flex min-h-14 cursor-pointer items-center justify-center rounded-2xl bg-indigo-700 text-lg font-extrabold text-white focus-within:outline-3 focus-within:outline-indigo-500 dark:bg-indigo-500 dark:text-slate-950">
-        📂 Importar legendas (.srt)
-        <input type="file" accept=".srt,.txt,text/plain" multiple className="sr-only" onChange={(e) => { void onFiles(e.target.files); e.target.value = '' }} />
+        📂 Importar legendas (.srt ou .zip)
+        <input type="file" accept=".srt,.zip,.txt,text/plain,application/zip" multiple className="sr-only" onChange={(e) => { void onFiles(e.target.files); e.target.value = '' }} />
       </label>
-      <p className="-mt-3 text-center text-xs text-slate-600 dark:text-slate-400">Pode escolher vários arquivos. Nome tipo “Serie.S01E02.srt” já separa série e episódio.</p>
+      <p className="-mt-3 text-center text-xs text-slate-600 dark:text-slate-400">Pode escolher vários arquivos ou um .zip com a temporada inteira. Nome tipo “Serie S01E02 Título.srt” já separa série, episódio e título.</p>
       {pasting ? <PasteForm onDone={(m) => { setPasting(false); setMessage(m) }} /> : (
         <button type="button" onClick={() => setPasting(true)} className="min-h-12 rounded-2xl bg-white font-extrabold ring-1 ring-slate-300 dark:bg-slate-900 dark:ring-slate-700">📋 Colar texto da legenda</button>
       )}
