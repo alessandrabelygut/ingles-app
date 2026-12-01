@@ -3,6 +3,7 @@ import type { Exercise } from '../../content/types'
 import { checkAnswer, shuffle } from '../../core/exercises/check'
 import { speak, speechAvailable } from '../../core/speech'
 import { loadSettings } from '../../settings'
+import { TappableText } from '../../components/TappableText'
 
 const formLabel = { affirmative: 'afirmativa', negative: 'negativa', question: 'pergunta', passive: 'voz passiva' }
 
@@ -57,7 +58,7 @@ function ChoiceExercise({ exercise: e, onAnswer, locked }: Props & { exercise: E
           {!speechAvailable() && <p className="text-sm">Áudio indisponível neste aparelho. Texto: “{e.audioText}”</p>}
         </div>
       )}
-      {sentence && <p className="rounded-2xl bg-white p-4 text-lg shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">{sentence}</p>}
+      {sentence && <p className="rounded-2xl bg-white p-4 text-lg shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800"><TappableText text={sentence} origin="Lição" /></p>}
       <div className="flex flex-col gap-3">
         {options.map((opt) => {
           const isPicked = picked === opt
@@ -97,7 +98,7 @@ function TypingExercise({ exercise: e, onAnswer, locked }: Props & { exercise: E
       <Prompt>{e.prompt}</Prompt>
       <p className="rounded-2xl bg-white p-4 text-lg shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
         {e.type === 'transform' && <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Para {formLabel[e.target]}</span>}
-        {shown}
+        {e.type === 'transform' ? <TappableText text={shown} origin="Lição" /> : shown}
       </p>
       <label className="flex flex-col gap-2">
         <span className="text-sm font-medium">Sua resposta</span>

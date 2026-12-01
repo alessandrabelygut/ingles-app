@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "just-arrived",
+  "pt": [
+   "acabamos de chegar",
+   "acabei de chegar",
+   "acabou de chegar"
+  ],
+  "en": "We have just arrived.",
+  "structure": "acabar de + verbo → have/has just + particípio",
+  "explanationPt": "“Acabar de” vira have/has just + particípio (Present Perfect). Ex.: acabei de comer = I have just eaten.",
+  "tag": "tempo"
+ },
+ {
+  "id": "just-finished",
+  "pt": [
+   "acabei de terminar o relatório",
+   "terminei agora o relatório"
+  ],
+  "en": "I have just finished the report.",
+  "structure": "acabar de + verbo → have just + particípio",
+  "explanationPt": "Mesmo padrão de “acabar de”: have just + particípio. O “just” fica entre have e o verbo.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "already-done",
+  "pt": [
+   "já fiz isso",
+   "eu já fiz"
+  ],
+  "en": "I have already done it.",
+  "structure": "já (fiz) → have already + particípio",
+  "explanationPt": "“Já” em frase afirmativa costuma ser already, entre have e o particípio.",
+  "tag": "tempo"
+ },
+ {
+  "id": "not-yet",
+  "pt": [
+   "ainda não terminei",
+   "ainda não acabei"
+  ],
+  "en": "I haven't finished yet.",
+  "structure": "ainda não → haven't + particípio + yet",
+  "explanationPt": "“Ainda não” = negativa do Present Perfect + yet no fim da frase.",
+  "tag": "tempo"
+ },
+ {
+  "id": "still-waiting",
+  "pt": [
+   "ainda estou esperando",
+   "continuo esperando"
+  ],
+  "en": "I am still waiting.",
+  "structure": "ainda (continua) → still",
+  "explanationPt": "Still indica que algo continua. Fica antes do verbo principal ou depois de am/is/are.",
+  "tag": "tempo"
+ },
+ {
+  "id": "been-here-since",
+  "pt": [
+   "estou aqui desde segunda",
+   "estou aqui desde segunda-feira"
+  ],
+  "en": "I have been here since Monday.",
+  "structure": "estar aqui desde → have been here since",
+  "explanationPt": "Em inglês, algo que começou no passado e continua usa Present Perfect, não o presente. Since + ponto no tempo.",
+  "tag": "tempo"
+ },
+ {
+  "id": "for-two-years",
+  "pt": [
+   "trabalho aqui há dois anos",
+   "trabalho nessa empresa faz dois anos"
+  ],
+  "en": "I have worked here for two years.",
+  "structure": "há (tempo) → have + particípio + for",
+  "explanationPt": "“Há dois anos” (e continua) = Present Perfect + for + período. Nunca “I work here for two years”.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "how-long",
+  "pt": [
+   "há quanto tempo você mora aqui",
+   "faz quanto tempo que você mora aqui"
+  ],
+  "en": "How long have you lived here?",
+  "structure": "há quanto tempo → How long have you + particípio",
+  "explanationPt": "Pergunta sobre duração até agora: How long + Present Perfect.",
+  "tag": "conversa"
+ },
+ {
+  "id": "ever-been",
+  "pt": [
+   "você já foi para a alemanha",
+   "você já esteve na alemanha"
+  ],
+  "en": "Have you ever been to Germany?",
+  "structure": "você já…? → Have you ever + particípio",
+  "explanationPt": "Experiência de vida: Have you ever…? Repare: been to (ir e voltar).",
+  "tag": "conversa"
+ },
+ {
+  "id": "never-been",
+  "pt": [
+   "nunca fui para a alemanha",
+   "eu nunca estive na alemanha"
+  ],
+  "en": "I have never been to Germany.",
+  "structure": "nunca fui → have never been to",
+  "explanationPt": "Experiência que nunca aconteceu: have never + particípio.",
+  "tag": "viagem"
+ },
+ {
+  "id": "used-to",
+  "pt": [
+   "eu costumava trabalhar à noite",
+   "antigamente eu trabalhava à noite"
+  ],
+  "en": "I used to work at night.",
+  "structure": "costumava → used to + verbo",
+  "explanationPt": "Hábito do passado que acabou: used to + verbo na forma básica.",
+  "tag": "tempo"
+ },
+ {
+  "id": "getting-used",
+  "pt": [
+   "estou me acostumando com o frio",
+   "estou acostumando com o frio"
+  ],
+  "en": "I am getting used to the cold.",
+  "structure": "acostumar-se com → get used to + substantivo/-ing",
+  "explanationPt": "Get used to = processo de se acostumar. Depois vem substantivo ou verbo -ing.",
+  "tag": "viagem"
+ },
+ {
+  "id": "used-to-it",
+  "pt": [
+   "já estou acostumada",
+   "estou acostumado com isso"
+  ],
+  "en": "I am used to it.",
+  "structure": "estar acostumado → be used to",
+  "explanationPt": "Be used to = já estar acostumado (estado).",
+  "tag": "conversa"
+ },
+ {
+  "id": "going-to",
+  "pt": [
+   "vou visitar a fábrica amanhã",
+   "amanhã vou visitar a fábrica"
+  ],
+  "en": "I am going to visit the factory tomorrow.",
+  "structure": "vou + verbo (plano) → am going to + verbo",
+  "explanationPt": "Plano já decidido: be going to + verbo.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "will-help",
+  "pt": [
+   "eu te ajudo",
+   "deixa que eu te ajudo"
+  ],
+  "en": "I will help you.",
+  "structure": "decisão na hora → will + verbo",
+  "explanationPt": "Oferecer ajuda ou decidir na hora: will + verbo (I'll help you).",
+  "tag": "conversa"
+ },
+ {
+  "id": "will-be-working",
+  "pt": [
+   "amanhã a essa hora vou estar trabalhando",
+   "amanhã nesse horário estarei trabalhando"
+  ],
+  "en": "This time tomorrow, I will be working.",
+  "structure": "estarei fazendo → will be + -ing",
+  "explanationPt": "Algo em andamento num momento do futuro: Future Continuous.",
+  "tag": "tempo"
+ },
+ {
+  "id": "was-doing-when",
+  "pt": [
+   "eu estava trabalhando quando você ligou",
+   "estava trabalhando quando ligaram"
+  ],
+  "en": "I was working when you called.",
+  "structure": "estava fazendo quando → was + -ing … when + passado",
+  "explanationPt": "Ação longa (Past Continuous) interrompida por uma curta (Simple Past).",
+  "tag": "tempo"
+ },
+ {
+  "id": "had-left",
+  "pt": [
+   "o trem já tinha saído quando chegamos",
+   "quando chegamos o trem já tinha saído"
+  ],
+  "en": "The train had already left when we arrived.",
+  "structure": "já tinha saído → had already + particípio",
+  "explanationPt": "Passado antes de outro passado: Past Perfect (had + particípio).",
+  "tag": "viagem"
+ },
+ {
+  "id": "have-been-trying",
+  "pt": [
+   "estou tentando falar com você o dia todo",
+   "fico tentando te ligar o dia todo"
+  ],
+  "en": "I have been trying to call you all day.",
+  "structure": "estou tentando (há um tempo) → have been + -ing",
+  "explanationPt": "Ação que vem acontecendo até agora: Present Perfect Continuous.",
+  "tag": "conversa"
+ },
+ {
+  "id": "about-to",
+  "pt": [
+   "estou prestes a sair",
+   "estou quase saindo"
+  ],
+  "en": "I am about to leave.",
+  "structure": "prestes a → be about to + verbo",
+  "explanationPt": "Algo que vai acontecer em instantes: be about to + verbo.",
+  "tag": "tempo"
+ },
+ {
+  "id": "could-you-repeat",
+  "pt": [
+   "você pode repetir",
+   "pode repetir por favor",
+   "poderia repetir"
+  ],
+  "en": "Could you repeat that, please?",
+  "structure": "você poderia…? → Could you + verbo?",
+  "explanationPt": "Pedido educado: Could you…? é mais gentil que Can you…?",
+  "tag": "conversa"
+ },
+ {
+  "id": "speak-slowly",
+  "pt": [
+   "pode falar mais devagar",
+   "você poderia falar mais devagar"
+  ],
+  "en": "Could you speak more slowly, please?",
+  "structure": "mais devagar → more slowly",
+  "explanationPt": "Slowly é advérbio (como você fala). More slowly = mais devagar.",
+  "tag": "conversa"
+ },
+ {
+  "id": "didnt-understand",
+  "pt": [
+   "não entendi",
+   "eu não entendi"
+  ],
+  "en": "Sorry, I didn't understand.",
+  "structure": "não entendi → I didn't understand",
+  "explanationPt": "Passado negativo: didn't + verbo na forma básica (understand, não understood).",
+  "tag": "conversa"
+ },
+ {
+  "id": "what-does-mean",
+  "pt": [
+   "o que significa isso",
+   "o que quer dizer essa palavra"
+  ],
+  "en": "What does this word mean?",
+  "structure": "o que significa…? → What does … mean?",
+  "explanationPt": "Pergunta no presente com does; o verbo mean fica na forma básica no fim.",
+  "tag": "conversa"
+ },
+ {
+  "id": "how-do-you-say",
+  "pt": [
+   "como se diz isso em inglês",
+   "como eu digo isso em inglês"
+  ],
+  "en": "How do you say this in English?",
+  "structure": "como se diz → How do you say…?",
+  "explanationPt": "Em inglês, o “se” impessoal vira you: How do you say…?",
+  "tag": "conversa"
+ },
+ {
+  "id": "id-like",
+  "pt": [
+   "eu gostaria de um café",
+   "queria um café"
+  ],
+  "en": "I would like a coffee, please.",
+  "structure": "eu gostaria / queria → I'd like",
+  "explanationPt": "Para pedir algo com educação: I'd like (I would like). “I want” soa direto demais.",
+  "tag": "restaurante"
+ },
+ {
+  "id": "can-i-have",
+  "pt": [
+   "pode me trazer a conta",
+   "a conta por favor",
+   "me vê a conta"
+  ],
+  "en": "Could I have the bill, please?",
+  "structure": "me traz…? → Could I have…?",
+  "explanationPt": "Pedir algo no restaurante: Could I have…? Bill = conta (no Reino Unido e na Europa).",
+  "tag": "restaurante"
+ },
+ {
+  "id": "do-you-mind",
+  "pt": [
+   "você se importa de abrir a janela",
+   "se importa de abrir a janela"
+  ],
+  "en": "Do you mind opening the window?",
+  "structure": "você se importa de…? → Do you mind + -ing?",
+  "explanationPt": "Depois de mind, o verbo vai para -ing.",
+  "tag": "conversa"
+ },
+ {
+  "id": "would-you-mind-if",
+  "pt": [
+   "você se importa se eu sentar aqui",
+   "posso sentar aqui"
+  ],
+  "en": "Do you mind if I sit here?",
+  "structure": "posso…? (educado) → Do you mind if I…?",
+  "explanationPt": "Pedir licença com educação: Do you mind if I + presente?",
+  "tag": "conversa"
+ },
+ {
+  "id": "can-you-help",
+  "pt": [
+   "você pode me ajudar",
+   "pode me ajudar por favor"
+  ],
+  "en": "Could you help me, please?",
+  "structure": "pode me ajudar → Could you help me?",
+  "explanationPt": "Could deixa o pedido mais educado.",
+  "tag": "conversa"
+ },
+ {
+  "id": "where-is",
+  "pt": [
+   "onde fica a estação",
+   "onde é a estação de trem"
+  ],
+  "en": "Where is the train station?",
+  "structure": "onde fica → Where is…?",
+  "explanationPt": "Onde fica = Where is. Para plural: Where are…?",
+  "tag": "viagem"
+ },
+ {
+  "id": "how-do-i-get",
+  "pt": [
+   "como chego ao hotel",
+   "como faço para chegar no hotel"
+  ],
+  "en": "How do I get to the hotel?",
+  "structure": "como chego → How do I get to…?",
+  "explanationPt": "Get to = chegar a um lugar.",
+  "tag": "viagem"
+ },
+ {
+  "id": "is-it-far",
+  "pt": [
+   "é longe daqui",
+   "fica longe daqui"
+  ],
+  "en": "Is it far from here?",
+  "structure": "é longe? → Is it far?",
+  "explanationPt": "Far = longe; near = perto.",
+  "tag": "viagem"
+ },
+ {
+  "id": "how-much",
+  "pt": [
+   "quanto custa",
+   "quanto é isso"
+  ],
+  "en": "How much is it?",
+  "structure": "quanto custa → How much is it? / How much does it cost?",
+  "explanationPt": "How much para preço; o verbo cost pede does na pergunta.",
+  "tag": "viagem"
+ },
+ {
+  "id": "pay-by-card",
+  "pt": [
+   "posso pagar com cartão",
+   "aceita cartão"
+  ],
+  "en": "Can I pay by card?",
+  "structure": "pagar com cartão → pay by card",
+  "explanationPt": "Pay by card / pay in cash. Repare: by card, in cash.",
+  "tag": "viagem"
+ },
+ {
+  "id": "table-for-two",
+  "pt": [
+   "uma mesa para dois por favor",
+   "mesa para duas pessoas"
+  ],
+  "en": "A table for two, please.",
+  "structure": "mesa para dois → a table for two",
+  "explanationPt": "Ao chegar no restaurante: A table for two, please.",
+  "tag": "restaurante"
+ },
+ {
+  "id": "allergic",
+  "pt": [
+   "sou alérgica a penicilina",
+   "tenho alergia a penicilina"
+  ],
+  "en": "I am allergic to penicillin.",
+  "structure": "ter alergia a → be allergic to",
+  "explanationPt": "Em inglês se usa o adjetivo: be allergic to.",
+  "tag": "saúde"
+ },
+ {
+  "id": "vegetarian",
+  "pt": [
+   "sou vegetariana",
+   "eu não como carne"
+  ],
+  "en": "I am vegetarian.",
+  "structure": "sou vegetariana → I am vegetarian",
+  "explanationPt": "Sem artigo: I am vegetarian (ou I'm a vegetarian).",
+  "tag": "restaurante"
+ },
+ {
+  "id": "recommend",
+  "pt": [
+   "o que você recomenda",
+   "o que me recomenda"
+  ],
+  "en": "What do you recommend?",
+  "structure": "o que você recomenda → What do you recommend?",
+  "explanationPt": "Pergunta no presente: do + you + verbo.",
+  "tag": "restaurante"
+ },
+ {
+  "id": "missed-train",
+  "pt": [
+   "perdi o trem",
+   "eu perdi meu trem"
+  ],
+  "en": "I missed my train.",
+  "structure": "perder (transporte) → miss",
+  "explanationPt": "Perder um transporte = miss. Perder um objeto = lose.",
+  "tag": "viagem"
+ },
+ {
+  "id": "lost-wallet",
+  "pt": [
+   "perdi minha carteira",
+   "eu perdi a carteira"
+  ],
+  "en": "I lost my wallet.",
+  "structure": "perder (objeto) → lose / lost",
+  "explanationPt": "Lose é irregular: lose – lost – lost.",
+  "tag": "viagem"
+ },
+ {
+  "id": "train-delayed",
+  "pt": [
+   "o trem está atrasado",
+   "o trem atrasou"
+  ],
+  "en": "The train is delayed.",
+  "structure": "está atrasado → is delayed",
+  "explanationPt": "Delayed é usado para transporte atrasado. Late também funciona: The train is late.",
+  "tag": "viagem"
+ },
+ {
+  "id": "flight-cancelled",
+  "pt": [
+   "meu voo foi cancelado",
+   "cancelaram meu voo"
+  ],
+  "en": "My flight was cancelled.",
+  "structure": "foi cancelado → was cancelled (voz passiva)",
+  "explanationPt": "Voz passiva no passado: was/were + particípio. O responsável não importa.",
+  "tag": "viagem"
+ },
+ {
+  "id": "check-in",
+  "pt": [
+   "quero fazer o check-in",
+   "gostaria de fazer o check-in"
+  ],
+  "en": "I would like to check in, please.",
+  "structure": "fazer o check-in → check in",
+  "explanationPt": "Como verbo, check in tem duas palavras; como substantivo, check-in.",
+  "tag": "hotel"
+ },
+ {
+  "id": "booking-name",
+  "pt": [
+   "tenho uma reserva em nome de",
+   "tenho reserva no nome de"
+  ],
+  "en": "I have a reservation under the name Silva.",
+  "structure": "em nome de → under the name",
+  "explanationPt": "Reserva em nome de alguém: under the name…",
+  "tag": "hotel"
+ },
+ {
+  "id": "checkout-time",
+  "pt": [
+   "que horas é o check-out",
+   "até que horas posso ficar no quarto"
+  ],
+  "en": "What time is check-out?",
+  "structure": "que horas é…? → What time is…?",
+  "explanationPt": "What time = que horas.",
+  "tag": "hotel"
+ },
+ {
+  "id": "room-not-clean",
+  "pt": [
+   "o quarto não está limpo",
+   "meu quarto está sujo"
+  ],
+  "en": "My room is not clean.",
+  "structure": "não está limpo → is not clean",
+  "explanationPt": "Reclamar com educação: Sorry, but my room is not clean.",
+  "tag": "hotel"
+ },
+ {
+  "id": "wifi-not-working",
+  "pt": [
+   "o wifi não está funcionando",
+   "a internet não funciona"
+  ],
+  "en": "The internet isn't working.",
+  "structure": "não está funcionando → isn't working",
+  "explanationPt": "Para algo que parou de funcionar: isn't working (Present Continuous).",
+  "tag": "hotel"
+ },
+ {
+  "id": "one-way-ticket",
+  "pt": [
+   "uma passagem só de ida para munique",
+   "quero uma passagem de ida para munique"
+  ],
+  "en": "A one-way ticket to Munich, please.",
+  "structure": "só ida / ida e volta → one-way / return",
+  "explanationPt": "One-way = só ida; return (UK) ou round-trip (US) = ida e volta.",
+  "tag": "viagem"
+ },
+ {
+  "id": "which-platform",
+  "pt": [
+   "de qual plataforma sai o trem",
+   "qual é a plataforma"
+  ],
+  "en": "Which platform does the train leave from?",
+  "structure": "de qual…? → Which … from?",
+  "explanationPt": "Em inglês a preposição vai para o fim da pergunta: leave from.",
+  "tag": "viagem"
+ },
+ {
+  "id": "change-trains",
+  "pt": [
+   "preciso trocar de trem",
+   "tenho que fazer baldeação"
+  ],
+  "en": "Do I need to change trains?",
+  "structure": "trocar de trem → change trains",
+  "explanationPt": "Change trains (no plural): trocar de trem.",
+  "tag": "viagem"
+ },
+ {
+  "id": "lost-luggage",
+  "pt": [
+   "minha mala não chegou",
+   "minha bagagem não chegou"
+  ],
+  "en": "My suitcase didn't arrive.",
+  "structure": "não chegou → didn't arrive",
+  "explanationPt": "Passado negativo: didn't + verbo na forma básica.",
+  "tag": "viagem"
+ },
+ {
+  "id": "call-taxi",
+  "pt": [
+   "pode chamar um táxi para mim",
+   "chama um táxi pra mim"
+  ],
+  "en": "Could you call a taxi for me?",
+  "structure": "chamar um táxi → call a taxi",
+  "explanationPt": "Call = ligar/chamar.",
+  "tag": "viagem"
+ },
+ {
+  "id": "take-long",
+  "pt": [
+   "quanto tempo leva",
+   "demora quanto tempo"
+  ],
+  "en": "How long does it take?",
+  "structure": "quanto tempo leva → How long does it take?",
+  "explanationPt": "Para duração de trajeto: take (It takes 20 minutes).",
+  "tag": "viagem"
+ },
+ {
+  "id": "weather-cold",
+  "pt": [
+   "está muito frio hoje",
+   "faz muito frio hoje"
+  ],
+  "en": "It is very cold today.",
+  "structure": "faz frio / está frio → it is cold",
+  "explanationPt": "Clima sempre com it: it's cold, it's raining.",
+  "tag": "viagem"
+ },
+ {
+  "id": "raining",
+  "pt": [
+   "está chovendo",
+   "tá chovendo"
+  ],
+  "en": "It is raining.",
+  "structure": "está chovendo → it is raining",
+  "explanationPt": "Tempo atual: it's + verbo -ing.",
+  "tag": "viagem"
+ },
+ {
+  "id": "first-time",
+  "pt": [
+   "é minha primeira vez na alemanha",
+   "é a primeira vez que venho à alemanha"
+  ],
+  "en": "It is my first time in Germany.",
+  "structure": "primeira vez → my first time",
+  "explanationPt": "It's my first time in/at…",
+  "tag": "viagem"
+ },
+ {
+  "id": "jet-lag",
+  "pt": [
+   "estou cansada por causa do fuso",
+   "estou com jet lag"
+  ],
+  "en": "I am tired because of the jet lag.",
+  "structure": "por causa de → because of",
+  "explanationPt": "Because of + substantivo; because + frase.",
+  "tag": "viagem"
+ },
+ {
+  "id": "meeting-postponed",
+  "pt": [
+   "a reunião foi adiada",
+   "adiaram a reunião"
+  ],
+  "en": "The meeting was postponed.",
+  "structure": "foi adiado → was postponed",
+  "explanationPt": "Adiar = postpone (ou put off). Voz passiva: was postponed.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "reschedule",
+  "pt": [
+   "podemos remarcar a reunião",
+   "dá para remarcar a reunião"
+  ],
+  "en": "Can we reschedule the meeting?",
+  "structure": "remarcar → reschedule",
+  "explanationPt": "Re- + schedule = marcar de novo.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "send-report",
+  "pt": [
+   "vou te enviar o relatório amanhã",
+   "mando o relatório amanhã"
+  ],
+  "en": "I will send you the report tomorrow.",
+  "structure": "te envio → I'll send you",
+  "explanationPt": "Send + pessoa + coisa: send you the report.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "as-soon-as",
+  "pt": [
+   "assim que eu terminar te aviso",
+   "te aviso assim que terminar"
+  ],
+  "en": "I will let you know as soon as I finish.",
+  "structure": "assim que → as soon as (+ presente)",
+  "explanationPt": "Depois de as soon as, use o presente mesmo falando do futuro.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "let-you-know",
+  "pt": [
+   "eu te aviso",
+   "te dou um retorno"
+  ],
+  "en": "I will let you know.",
+  "structure": "te aviso → I'll let you know",
+  "explanationPt": "Let someone know = avisar alguém.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "in-charge",
+  "pt": [
+   "sou responsável pela validação",
+   "eu cuido da validação"
+  ],
+  "en": "I am responsible for the validation.",
+  "structure": "ser responsável por → be responsible for",
+  "explanationPt": "Responsible for + substantivo ou -ing. Também: I'm in charge of…",
+  "tag": "trabalho"
+ },
+ {
+  "id": "temperature-out-of-range",
+  "pt": [
+   "a temperatura saiu da faixa",
+   "a temperatura ficou fora da faixa"
+  ],
+  "en": "The temperature went out of range.",
+  "structure": "sair da faixa → go out of range",
+  "explanationPt": "Out of range = fora da faixa aceitável.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "sensors-placed",
+  "pt": [
+   "os sensores foram posicionados nos cantos",
+   "colocamos os sensores nos cantos"
+  ],
+  "en": "The sensors were placed in the corners.",
+  "structure": "foram colocados → were placed",
+  "explanationPt": "Voz passiva no relatório: o foco é no que foi feito, não em quem fez.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "test-passed",
+  "pt": [
+   "o teste foi aprovado",
+   "o teste passou"
+  ],
+  "en": "The test passed.",
+  "structure": "o teste passou → the test passed",
+  "explanationPt": "Pass = ser aprovado; fail = reprovar. Também: The results met the criteria.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "test-failed",
+  "pt": [
+   "o teste falhou",
+   "o teste reprovou"
+  ],
+  "en": "The test failed.",
+  "structure": "falhar → fail",
+  "explanationPt": "Fail é regular: fail – failed – failed.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "need-to-repeat",
+  "pt": [
+   "precisamos repetir o teste",
+   "temos que refazer o teste"
+  ],
+  "en": "We need to repeat the test.",
+  "structure": "precisar + verbo → need to + verbo",
+  "explanationPt": "Need to + verbo = precisar fazer algo.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "have-to",
+  "pt": [
+   "tenho que assinar o relatório",
+   "preciso assinar o relatório"
+  ],
+  "en": "I have to sign the report.",
+  "structure": "ter que → have to",
+  "explanationPt": "Obrigação: have to + verbo. Must é mais forte e formal.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "dont-have-to",
+  "pt": [
+   "não precisa assinar",
+   "você não precisa assinar"
+  ],
+  "en": "You don't have to sign it.",
+  "structure": "não precisa → don't have to",
+  "explanationPt": "Don't have to = não é necessário. Mustn't = é proibido.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "mustnt",
+  "pt": [
+   "não pode abrir a porta durante o ciclo",
+   "é proibido abrir a porta durante o ciclo"
+  ],
+  "en": "You mustn't open the door during the cycle.",
+  "structure": "não pode (proibido) → mustn't",
+  "explanationPt": "Mustn't = proibição.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "had-it-calibrated",
+  "pt": [
+   "mandamos calibrar os sensores",
+   "os sensores foram calibrados por um técnico"
+  ],
+  "en": "We had the sensors calibrated.",
+  "structure": "mandar fazer → have something done",
+  "explanationPt": "Causativa: have + objeto + particípio = alguém fez por você.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "what-happened",
+  "pt": [
+   "o que aconteceu",
+   "o que houve"
+  ],
+  "en": "What happened?",
+  "structure": "o que aconteceu → What happened?",
+  "explanationPt": "Quando what é o sujeito, não se usa did: What happened? (não What did happen?).",
+  "tag": "conversa"
+ },
+ {
+  "id": "root-cause",
+  "pt": [
+   "qual foi a causa raiz",
+   "qual a causa do problema"
+  ],
+  "en": "What was the root cause?",
+  "structure": "causa raiz → root cause",
+  "explanationPt": "Termo comum em investigação de desvios.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "deviation-detected",
+  "pt": [
+   "detectamos um desvio",
+   "encontramos um desvio"
+  ],
+  "en": "We detected a deviation.",
+  "structure": "detectar → detect",
+  "explanationPt": "Detect / find a deviation = encontrar um desvio.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "readings-stable",
+  "pt": [
+   "as leituras estão estáveis",
+   "os valores estão estáveis"
+  ],
+  "en": "The readings are stable.",
+  "structure": "as leituras → the readings",
+  "explanationPt": "Readings = valores lidos pelos sensores.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "agree",
+  "pt": [
+   "concordo com você",
+   "eu concordo"
+  ],
+  "en": "I agree with you.",
+  "structure": "concordar → agree (sem be)",
+  "explanationPt": "Nunca “I am agree”. Agree já é verbo: I agree.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "disagree-politely",
+  "pt": [
+   "não tenho certeza se concordo",
+   "não sei se concordo"
+  ],
+  "en": "I am not sure I agree.",
+  "structure": "discordar com educação → I'm not sure I agree",
+  "explanationPt": "Forma suave de discordar no trabalho.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "in-my-opinion",
+  "pt": [
+   "na minha opinião",
+   "eu acho que"
+  ],
+  "en": "In my opinion, we should wait.",
+  "structure": "na minha opinião → in my opinion",
+  "explanationPt": "Também: I think…, I believe…",
+  "tag": "trabalho"
+ },
+ {
+  "id": "should-have",
+  "pt": [
+   "deveríamos ter testado antes",
+   "devíamos ter testado antes"
+  ],
+  "en": "We should have tested it earlier.",
+  "structure": "deveria ter feito → should have + particípio",
+  "explanationPt": "Arrependimento ou crítica: should have + particípio.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "could-have",
+  "pt": [
+   "poderia ter sido pior",
+   "podia ter sido pior"
+  ],
+  "en": "It could have been worse.",
+  "structure": "poderia ter → could have + particípio",
+  "explanationPt": "Possibilidade no passado que não aconteceu.",
+  "tag": "conversa"
+ },
+ {
+  "id": "if-had-known",
+  "pt": [
+   "se eu soubesse teria avisado",
+   "se eu soubesse eu teria te avisado"
+  ],
+  "en": "If I had known, I would have told you.",
+  "structure": "se eu soubesse, teria… → If I had known, I would have…",
+  "explanationPt": "Third Conditional: passado que não aconteceu.",
+  "tag": "conversa"
+ },
+ {
+  "id": "if-i-were",
+  "pt": [
+   "se eu fosse você eu esperaria",
+   "no seu lugar eu esperaria"
+  ],
+  "en": "If I were you, I would wait.",
+  "structure": "se eu fosse você → If I were you",
+  "explanationPt": "Conselho com Second Conditional. Usa-se were para todas as pessoas.",
+  "tag": "conversa"
+ },
+ {
+  "id": "if-rains",
+  "pt": [
+   "se chover a gente fica em casa",
+   "se chover ficamos no hotel"
+  ],
+  "en": "If it rains, we will stay at the hotel.",
+  "structure": "se + presente, will → First Conditional",
+  "explanationPt": "Situação real no futuro: If + presente, will + verbo.",
+  "tag": "viagem"
+ },
+ {
+  "id": "he-said",
+  "pt": [
+   "ele disse que estava cansado",
+   "ele falou que estava cansado"
+  ],
+  "en": "He said that he was tired.",
+  "structure": "ele disse que → he said (that)",
+  "explanationPt": "Discurso indireto: o tempo verbal recua (is → was).",
+  "tag": "conversa"
+ },
+ {
+  "id": "she-told-me",
+  "pt": [
+   "ela me disse que o trem atrasou",
+   "ela me falou que o trem atrasou"
+  ],
+  "en": "She told me that the train was delayed.",
+  "structure": "me disse → told me",
+  "explanationPt": "Tell pede a pessoa: tell me; say não: say that…",
+  "tag": "conversa"
+ },
+ {
+  "id": "asked-me-to",
+  "pt": [
+   "ele me pediu para enviar o relatório",
+   "me pediram para mandar o relatório"
+  ],
+  "en": "He asked me to send the report.",
+  "structure": "pedir para alguém fazer → ask someone to + verbo",
+  "explanationPt": "Pedido no discurso indireto: asked me to + verbo.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "there-is",
+  "pt": [
+   "tem uma farmácia aqui perto",
+   "há uma farmácia perto daqui"
+  ],
+  "en": "There is a pharmacy near here.",
+  "structure": "tem / há (existe) → there is / there are",
+  "explanationPt": "“Tem” no sentido de existir é there is (singular) / there are (plural), nunca “have”.",
+  "tag": "viagem"
+ },
+ {
+  "id": "there-was",
+  "pt": [
+   "tinha muita gente na estação",
+   "havia muita gente na estação"
+  ],
+  "en": "There were a lot of people at the station.",
+  "structure": "tinha / havia → there was / there were",
+  "explanationPt": "Passado de there is/are.",
+  "tag": "viagem"
+ },
+ {
+  "id": "some-any",
+  "pt": [
+   "você tem alguma pergunta",
+   "alguma dúvida"
+  ],
+  "en": "Do you have any questions?",
+  "structure": "algum (pergunta) → any",
+  "explanationPt": "Any em perguntas e negativas; some em afirmativas e ofertas.",
+  "tag": "conversa"
+ },
+ {
+  "id": "too-expensive",
+  "pt": [
+   "é caro demais",
+   "está caro demais"
+  ],
+  "en": "It is too expensive.",
+  "structure": "demais → too + adjetivo",
+  "explanationPt": "Too = excesso (negativo). Very = muito.",
+  "tag": "viagem"
+ },
+ {
+  "id": "not-enough-time",
+  "pt": [
+   "não temos tempo suficiente",
+   "não dá tempo"
+  ],
+  "en": "We don't have enough time.",
+  "structure": "suficiente → enough",
+  "explanationPt": "Enough vem antes do substantivo (enough time) e depois do adjetivo (big enough).",
+  "tag": "trabalho"
+ },
+ {
+  "id": "better-than",
+  "pt": [
+   "esse é melhor que o outro",
+   "este é melhor do que aquele"
+  ],
+  "en": "This one is better than the other one.",
+  "structure": "melhor que → better than",
+  "explanationPt": "Comparativo irregular: good – better – the best.",
+  "tag": "conversa"
+ },
+ {
+  "id": "the-best",
+  "pt": [
+   "foi a melhor viagem da minha vida",
+   "a melhor viagem da minha vida"
+  ],
+  "en": "It was the best trip of my life.",
+  "structure": "o melhor → the best",
+  "explanationPt": "Superlativo com the.",
+  "tag": "viagem"
+ },
+ {
+  "id": "as-as",
+  "pt": [
+   "não é tão difícil quanto parece",
+   "não é tão difícil como parece"
+  ],
+  "en": "It isn't as hard as it looks.",
+  "structure": "tão … quanto → as … as",
+  "explanationPt": "Comparação de igualdade: as + adjetivo + as.",
+  "tag": "conversa"
+ },
+ {
+  "id": "feel-sick",
+  "pt": [
+   "não estou me sentindo bem",
+   "estou passando mal"
+  ],
+  "en": "I am not feeling well.",
+  "structure": "não estou me sentindo bem → I'm not feeling well",
+  "explanationPt": "Feel well = sentir-se bem.",
+  "tag": "saúde"
+ },
+ {
+  "id": "headache",
+  "pt": [
+   "estou com dor de cabeça",
+   "tenho dor de cabeça"
+  ],
+  "en": "I have a headache.",
+  "structure": "estar com dor de … → have a …ache",
+  "explanationPt": "Have a headache / a sore throat / a fever.",
+  "tag": "saúde"
+ },
+ {
+  "id": "sore-throat",
+  "pt": [
+   "estou com dor de garganta",
+   "minha garganta está doendo"
+  ],
+  "en": "I have a sore throat.",
+  "structure": "dor de garganta → sore throat",
+  "explanationPt": "Sore = dolorido.",
+  "tag": "saúde"
+ },
+ {
+  "id": "need-doctor",
+  "pt": [
+   "preciso de um médico",
+   "preciso ver um médico"
+  ],
+  "en": "I need to see a doctor.",
+  "structure": "preciso de → need / need to",
+  "explanationPt": "Need + substantivo; need to + verbo.",
+  "tag": "saúde"
+ },
+ {
+  "id": "it-hurts",
+  "pt": [
+   "está doendo aqui",
+   "dói aqui"
+  ],
+  "en": "It hurts here.",
+  "structure": "doer → hurt",
+  "explanationPt": "Hurt é irregular e igual nas três formas: hurt – hurt – hurt.",
+  "tag": "saúde"
+ },
+ {
+  "id": "nice-to-meet",
+  "pt": [
+   "prazer em te conhecer",
+   "muito prazer"
+  ],
+  "en": "Nice to meet you.",
+  "structure": "prazer → Nice to meet you",
+  "explanationPt": "Resposta comum: Nice to meet you too.",
+  "tag": "conversa"
+ },
+ {
+  "id": "what-do-you-do",
+  "pt": [
+   "com o que você trabalha",
+   "o que você faz da vida"
+  ],
+  "en": "What do you do?",
+  "structure": "com o que trabalha → What do you do?",
+  "explanationPt": "Pergunta sobre profissão. Resposta: I work in…, I'm a…",
+  "tag": "conversa"
+ },
+ {
+  "id": "i-work-in",
+  "pt": [
+   "trabalho com validação",
+   "eu trabalho na área de validação"
+  ],
+  "en": "I work in validation.",
+  "structure": "trabalhar com (área) → work in",
+  "explanationPt": "Work in + área; work for + empresa; work with + pessoas/ferramentas.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "looking-forward",
+  "pt": [
+   "estou ansiosa para a viagem",
+   "mal posso esperar pela viagem"
+  ],
+  "en": "I am looking forward to the trip.",
+  "structure": "estar ansioso (positivo) por → look forward to",
+  "explanationPt": "Depois de look forward to: substantivo ou -ing.",
+  "tag": "viagem"
+ },
+ {
+  "id": "depends",
+  "pt": [
+   "depende",
+   "isso depende"
+  ],
+  "en": "It depends.",
+  "structure": "depende → it depends",
+  "explanationPt": "Sempre com it. Depende de = depends on.",
+  "tag": "conversa"
+ },
+ {
+  "id": "no-problem",
+  "pt": [
+   "sem problema",
+   "de nada"
+  ],
+  "en": "No problem.",
+  "structure": "sem problema → no problem",
+  "explanationPt": "Também: You're welcome (de nada).",
+  "tag": "conversa"
+ },
+ {
+  "id": "excuse-me",
+  "pt": [
+   "com licença",
+   "licença"
+  ],
+  "en": "Excuse me.",
+  "structure": "com licença → excuse me",
+  "explanationPt": "Para chamar atenção ou passar por alguém.",
+  "tag": "conversa"
+ },
+ {
+  "id": "my-fault",
+  "pt": [
+   "foi culpa minha",
+   "a culpa foi minha"
+  ],
+  "en": "It was my fault.",
+  "structure": "culpa → fault",
+  "explanationPt": "My fault = minha culpa.",
+  "tag": "conversa"
+ },
+ {
+  "id": "hurry",
+  "pt": [
+   "estou com pressa",
+   "estou atrasada"
+  ],
+  "en": "I am in a hurry.",
+  "structure": "estar com pressa → be in a hurry",
+  "explanationPt": "Atrasado = late; com pressa = in a hurry.",
+  "tag": "conversa"
+ },
+ {
+  "id": "take-photo",
+  "pt": [
+   "pode tirar uma foto da gente",
+   "você tira uma foto nossa"
+  ],
+  "en": "Could you take a photo of us?",
+  "structure": "tirar foto → take a photo",
+  "explanationPt": "Take a photo (não make).",
+  "tag": "viagem"
+ },
+ {
+  "id": "make-mistake",
+  "pt": [
+   "cometi um erro",
+   "errei"
+  ],
+  "en": "I made a mistake.",
+  "structure": "cometer um erro → make a mistake",
+  "explanationPt": "Make a mistake (não do).",
+  "tag": "conversa"
+ },
+ {
+  "id": "do-favor",
+  "pt": [
+   "pode me fazer um favor",
+   "me faz um favor"
+  ],
+  "en": "Could you do me a favour?",
+  "structure": "fazer um favor → do someone a favour",
+  "explanationPt": "Do a favour (não make).",
+  "tag": "conversa"
+ },
+ {
+  "id": "may-rain",
+  "pt": [
+   "pode ser que chova",
+   "talvez chova"
+  ],
+  "en": "It might rain.",
+  "structure": "pode ser que / talvez → might",
+  "explanationPt": "Possibilidade: may / might + verbo.",
+  "tag": "viagem"
+ },
+ {
+  "id": "must-be",
+  "pt": [
+   "deve ser o sensor",
+   "deve ser problema no sensor"
+  ],
+  "en": "It must be the sensor.",
+  "structure": "deve ser (dedução) → must be",
+  "explanationPt": "Dedução com certeza: must be. Dúvida: might be.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "cant-be",
+  "pt": [
+   "não pode ser",
+   "impossível ser isso"
+  ],
+  "en": "It can't be.",
+  "structure": "não pode ser → can't be",
+  "explanationPt": "Dedução negativa: can't be.",
+  "tag": "conversa"
+ },
+ {
+  "id": "set-up",
+  "pt": [
+   "vamos montar o teste",
+   "vamos preparar o teste"
+  ],
+  "en": "Let's set up the test.",
+  "structure": "montar / preparar → set up",
+  "explanationPt": "Phrasal verb: set up = montar, configurar.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "figure-out",
+  "pt": [
+   "vamos descobrir o que aconteceu",
+   "temos que descobrir o problema"
+  ],
+  "en": "Let's figure out what happened.",
+  "structure": "descobrir (entender) → figure out",
+  "explanationPt": "Phrasal verb comum para resolver e entender um problema.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "look-into",
+  "pt": [
+   "vou verificar isso",
+   "vou investigar isso"
+  ],
+  "en": "I will look into it.",
+  "structure": "investigar → look into",
+  "explanationPt": "Look into = analisar, investigar.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "run-out",
+  "pt": [
+   "acabou a bateria",
+   "minha bateria acabou"
+  ],
+  "en": "My battery ran out.",
+  "structure": "acabar (estoque) → run out",
+  "explanationPt": "Run out = acabar. Run out of = ficar sem algo.",
+  "tag": "viagem"
+ },
+ {
+  "id": "pick-up",
+  "pt": [
+   "você pode me buscar no aeroporto",
+   "pode me pegar no aeroporto"
+  ],
+  "en": "Could you pick me up at the airport?",
+  "structure": "buscar alguém → pick someone up",
+  "explanationPt": "O pronome fica no meio: pick me up.",
+  "tag": "viagem"
+ },
+ {
+  "id": "find-out",
+  "pt": [
+   "descobri que o voo foi cancelado",
+   "fiquei sabendo que o voo foi cancelado"
+  ],
+  "en": "I found out that the flight was cancelled.",
+  "structure": "descobrir / ficar sabendo → find out",
+  "explanationPt": "Find out = descobrir uma informação.",
+  "tag": "viagem"
+ },
+ {
+  "id": "turn-off",
+  "pt": [
+   "pode desligar o alarme",
+   "desliga o alarme"
+  ],
+  "en": "Could you turn off the alarm?",
+  "structure": "desligar → turn off",
+  "explanationPt": "Turn on = ligar; turn off = desligar.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "fill-in",
+  "pt": [
+   "preencha o formulário",
+   "tem que preencher o formulário"
+  ],
+  "en": "Please fill in the form.",
+  "structure": "preencher → fill in",
+  "explanationPt": "Fill in (UK) / fill out (US) a form.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "so-do-i",
+  "pt": [
+   "eu também",
+   "eu também acho"
+  ],
+  "en": "Me too.",
+  "structure": "eu também → me too / so do I",
+  "explanationPt": "Me too é informal; So do I segue o verbo da frase anterior.",
+  "tag": "conversa"
+ },
+ {
+  "id": "neither-do-i",
+  "pt": [
+   "eu também não",
+   "nem eu"
+  ],
+  "en": "Me neither.",
+  "structure": "eu também não → me neither / neither do I",
+  "explanationPt": "Concordar com uma negativa.",
+  "tag": "conversa"
+ },
+ {
+  "id": "question-tag",
+  "pt": [
+   "é bonito, né",
+   "bonito, não é"
+  ],
+  "en": "It's beautiful, isn't it?",
+  "structure": "né / não é? → question tag",
+  "explanationPt": "O “né” vira question tag: verbo auxiliar ao contrário + pronome.",
+  "tag": "conversa"
+ },
+ {
+  "id": "how-was",
+  "pt": [
+   "como foi a viagem",
+   "como foi sua viagem"
+  ],
+  "en": "How was your trip?",
+  "structure": "como foi → How was…?",
+  "explanationPt": "Passado de be: was.",
+  "tag": "conversa"
+ },
+ {
+  "id": "what-time-meeting",
+  "pt": [
+   "que horas é a reunião",
+   "a reunião é que horas"
+  ],
+  "en": "What time is the meeting?",
+  "structure": "que horas → What time…?",
+  "explanationPt": "Resposta: It's at 10 a.m.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "on-time",
+  "pt": [
+   "o trem chegou no horário",
+   "chegou na hora certa"
+  ],
+  "en": "The train arrived on time.",
+  "structure": "no horário → on time",
+  "explanationPt": "On time = pontual; in time = a tempo.",
+  "tag": "viagem"
+ },
+ {
+  "id": "next-week",
+  "pt": [
+   "semana que vem",
+   "na próxima semana"
+  ],
+  "en": "Next week.",
+  "structure": "semana que vem → next week",
+  "explanationPt": "Sem preposição: next week, last week (não “in the next week”).",
+  "tag": "tempo"
+ },
+ {
+  "id": "two-days-ago",
+  "pt": [
+   "dois dias atrás",
+   "há dois dias"
+  ],
+  "en": "Two days ago.",
+  "structure": "há (tempo, passado) → ago",
+  "explanationPt": "Ago vem depois do período e pede Simple Past: I arrived two days ago.",
+  "tag": "tempo"
+ },
+ {
+  "id": "as-far-as-i-know",
+  "pt": [
+   "até onde eu sei",
+   "que eu saiba"
+  ],
+  "en": "As far as I know, the test passed.",
+  "structure": "até onde sei → as far as I know",
+  "explanationPt": "Expressão útil para não se comprometer.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "could-you-send",
+  "pt": [
+   "você poderia me mandar os dados",
+   "pode me enviar os dados"
+  ],
+  "en": "Could you send me the data?",
+  "structure": "me manda → Could you send me…?",
+  "explanationPt": "Pedido educado por e-mail ou reunião.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "attached",
+  "pt": [
+   "segue em anexo o relatório",
+   "o relatório está em anexo"
+  ],
+  "en": "Please find the report attached.",
+  "structure": "segue em anexo → please find … attached",
+  "explanationPt": "Fórmula comum em e-mails formais. Também: I've attached the report.",
+  "tag": "trabalho"
+ },
+ {
+  "id": "sorry-late",
+  "pt": [
+   "desculpa o atraso",
+   "desculpe pelo atraso"
+  ],
+  "en": "Sorry I'm late.",
+  "structure": "desculpe o atraso → sorry I'm late",
+  "explanationPt": "Também: Sorry for the delay (por e-mail).",
+  "tag": "conversa"
+ },
+ {
+  "id": "can-you-show",
+  "pt": [
+   "pode me mostrar no mapa",
+   "me mostra no mapa"
+  ],
+  "en": "Could you show me on the map?",
+  "structure": "mostrar → show",
+  "explanationPt": "Show me = me mostre.",
+  "tag": "viagem"
+ }
+]

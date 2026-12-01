@@ -140,3 +140,13 @@ export interface GlossaryEntry {
   example: string
   category: 'travel' | 'work' | 'grammar' | 'daily'
 }
+
+/** Short original dialogue in a natural, series-like style (written for the app). */
+export interface Dialogue {
+  id: string
+  title: string
+  setting: string
+  theme: Theme
+  source: 'original'
+  lines: { speaker: string; text: string; pt: string }[]
+}

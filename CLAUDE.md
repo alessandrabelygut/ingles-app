@@ -16,8 +16,8 @@ pdf.js and mammoth for reading documents · Vitest for unit tests · Playwright 
 - `npm run preview` — serve the build (port 4173)
 
 ## Folder structure
-- `src/content/` — ALL study content as JSON (levels, units, missions, grammar guide, glossary). `types.ts` is the schema; `validate.ts` + `content.test.ts` check every file.
-- `src/core/` — pure logic, no React: `srs/sm2.ts` + `srs/queue.ts`, `progress/levelProgress.ts`, `exercises/` (answer check, lesson session), `missions/rules.ts`, `documents/` (extraction, frequent terms), `guide/search.ts`, `backup/`. Every module here has unit tests.
+- `src/content/` — ALL study content as JSON (levels, units, missions, grammar guide, glossary, `dictionary.json` + `verbs.json` = offline EN→PT lexicon, `phrasebook.json` = "Como eu digo?" structures, `dialogues.json` = original series-style dialogues). `dictionary.test.ts` checks every word of the course sentences, phrasebook and dialogues is in the lexicon. `types.ts` is the schema; `validate.ts` + `content.test.ts` check every file.
+- `src/core/` — pure logic, no React: `srs/sm2.ts` + `srs/queue.ts`, `progress/levelProgress.ts`, `exercises/` (answer check, lesson session), `missions/rules.ts`, `documents/` (extraction, frequent terms), `words/` (lemma lookup, verb tenses, gap exercises), `phrasebook/` (PT search), `series/` (.srt parsing, episode practice), `guide/search.ts`, `backup/`. Every module here has unit tests.
 - `src/db/` — Dexie schema and repositories.
 - `src/features/<screen>/` — screens (home, path, lesson, review, missions, documents, guide, backup, settings).
 - `src/components/` — shared UI. `src/i18n/pt-BR.ts` — interface strings.
@@ -31,6 +31,7 @@ pdf.js and mammoth for reading documents · Vitest for unit tests · Playwright 
 - **Content lives in JSON**, separate from code. Adding a unit = adding a JSON file in `src/content/units/`; it must pass `npm test`.
 - **Words always inside real sentences.** Every exercise has `explanationPt`, shown when the learner gets it wrong.
 - **Lessons ≤ 5 minutes.** One task per screen, big buttons, WCAG AA contrast, dark mode.
+- **Series:** learners import their own .srt subtitles; they stay in IndexedDB. Never commit real subtitles or quote them in tests (use invented samples).
 - **Copyright:** the published course book is used for structure only (topic order, level). Never copy its sentences, dialogues or exercises. The learner's own worksheets may be used directly (`source: "own-worksheet"`).
 - **Confidentiality:** work documents are confidential. Never commit them, and never put company names, equipment IDs, document numbers or people's names in content. Use general technical terms with original sentences.
 - **Document privacy:** imported documents, recordings and progress stay on the device (IndexedDB). Tell the user so in the UI.

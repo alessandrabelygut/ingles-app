@@ -8,10 +8,12 @@ import { useDailyQueue } from '../review/useDailyQueue'
 import { LevelBar } from '../level/LevelBar'
 
 const tiles = [
+  { to: '/palavras', icon: '⭐', label: 'Minhas palavras' },
+  { to: '/como-digo', icon: '💬', label: 'Como eu digo?' },
+  { to: '/series', icon: '🎬', label: 'Séries' },
   { to: '/missoes', icon: '🧭', label: 'Missões' },
   { to: '/documentos', icon: '📄', label: 'Meus documentos' },
   { to: '/guia', icon: '📘', label: 'Guia' },
-  { to: '/ajustes', icon: '⚙️', label: 'Ajustes' },
 ]
 
 export function HomeScreen() {
@@ -23,9 +25,12 @@ export function HomeScreen() {
   const due = queue?.length ?? 0
   return (
     <main className="flex flex-col gap-5">
-      <header>
-        <p className="text-sm font-bold uppercase tracking-widest text-indigo-700 dark:text-indigo-300">{t.appName}</p>
-        <h1 className="mt-1 text-3xl font-black">{t.home.greeting}</h1>
+      <header className="flex items-start justify-between gap-3">
+        <div>
+          <p className="text-sm font-bold uppercase tracking-widest text-indigo-700 dark:text-indigo-300">{t.appName}</p>
+          <h1 className="mt-1 text-3xl font-black">{t.home.greeting}</h1>
+        </div>
+        <Link to="/ajustes" aria-label="Ajustes" className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white text-xl ring-1 ring-slate-200 hover:ring-indigo-400 dark:bg-slate-900 dark:ring-slate-800">⚙️</Link>
       </header>
       <LevelBar streak={streak} />
       <BigButton to="/trilha">{t.home.continue} →</BigButton>

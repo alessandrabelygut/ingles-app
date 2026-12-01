@@ -9,6 +9,7 @@ import { db, type CardRecord } from '../../db/schema'
 import { loadSettings, saveSettings, type Settings } from '../../settings'
 import { ListenButton } from '../lesson/ExerciseView'
 import { useDailyQueue } from './useDailyQueue'
+import { TappableText } from '../../components/TappableText'
 
 type Mode = Settings['defaultCardMode']
 const modes: { id: Mode; label: string }[] = [
@@ -92,11 +93,12 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
       <div className="flex min-h-48 flex-col justify-center gap-3 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
         {isNew(card) && <span className="self-start rounded-full bg-violet-100 px-2.5 py-0.5 text-xs font-semibold text-violet-900 dark:bg-violet-900/60 dark:text-violet-100">Novo</span>}
         {card.origin === 'document' && <span className="self-start text-xs text-slate-500 dark:text-slate-400">Dos seus documentos</span>}
+        {card.origin === 'word' && <Link to={`/palavra/${encodeURIComponent(card.id)}`} className="self-start text-xs font-bold text-indigo-700 underline dark:text-indigo-300">⭐ Minhas palavras · abrir card</Link>}
         {mode === 'en-pt' ? (
           <>
             <p className="text-3xl font-black">{card.front}</p>
             <div className="ticket-tear my-2" aria-hidden />
-            <p className="text-lg text-slate-700 dark:text-slate-300">{card.sentence}</p>
+            <p className="text-lg text-slate-700 dark:text-slate-300"><TappableText text={card.sentence} origin="Revisão" /></p>
             <div><ListenButton text={card.sentence} /></div>
           </>
         ) : (
@@ -132,7 +134,7 @@ function CardView({ card, mode, onGrade }: { card: CardRecord; mode: Mode; onGra
             {typedOk === true && <p className="font-bold">Acertou!</p>}
             {typedOk === false && <p className="font-bold">Quase! Você escreveu “{typed || '…'}”.</p>}
             <p className="text-xl font-semibold">{mode === 'en-pt' ? card.back : card.front}</p>
-            {mode !== 'en-pt' && <p>{card.sentence}</p>}
+            {mode !== 'en-pt' && <p><TappableText text={card.sentence} origin="Revisão" /></p>}
             {card.note && <p className="mt-1 text-sm">{card.note}</p>}
             {docName && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">📄 {docName}</p>}
             {mode !== 'en-pt' && <div className="mt-2"><ListenButton text={card.sentence} /></div>}
