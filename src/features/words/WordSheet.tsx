@@ -110,8 +110,8 @@ function WordPanel({ token, part, onPick, base, onClose }: { token: Token; part:
         <div className={panel}>{explainWord(found).map((line) => <p key={line}>{line}</p>)}</div>
       ) : (
         <label className="flex flex-col gap-2">
-          <span>Essa palavra não está no dicionário do app. Se souber, escreva o significado:</span>
-          <input value={manualPt} onChange={(e) => setManualPt(e.target.value)} placeholder="tradução (opcional)" className={input} />
+          <span>Essa palavra não está no dicionário do app. Escreva o significado para poder salvar:</span>
+          <input value={manualPt} onChange={(e) => setManualPt(e.target.value)} placeholder="tradução em português" aria-label="Tradução da palavra" className={input} />
           <GoogleTranslateLink text={token.norm} />
         </label>
       )}
@@ -164,6 +164,16 @@ function PassagePanel({ tokens, start, end, match, base, onClose }: { tokens: To
 function SaveArea({ id, onSave, disabled, onClose, label = '⭐ Salvar em Minhas palavras' }: { id: string; onSave: () => Promise<unknown>; disabled: boolean; onClose: () => void; label?: string }) {
   const saved = useLiveQuery(() => db.myWords.get(id), [id])
   const [justSaved, setJustSaved] = useState(false)
+  const [error, setError] = useState('')
+  const run = async () => {
+    try {
+      setError('')
+      await onSave()
+      setJustSaved(true)
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e))
+    }
+  }
   return (
     <>
       {saved && !justSaved && <p className="text-sm text-slate-600 dark:text-slate-400">Já está em Minhas palavras.</p>}
@@ -174,10 +184,14 @@ function SaveArea({ id, onSave, disabled, onClose, label = '⭐ Salvar em Minhas
           Abrir card
         </Link>
       ) : (
-        <button type="button" disabled={disabled} onClick={async () => { await onSave(); setJustSaved(true) }}
+        <button type="button" disabled={disabled} onClick={run}
           className="min-h-14 rounded-2xl bg-indigo-700 px-3 text-lg font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">
           {label}
         </button>
+      )}
+      {error && <p role="alert" className="text-sm font-bold text-rose-800 dark:text-rose-300">Não consegui salvar neste aparelho: {error}</p>}
+      {!saved && disabled && (
+        <p className="text-center text-sm font-bold text-slate-700 dark:text-slate-300">Escreva a tradução acima para liberar o botão Salvar.</p>
       )}
     </>
   )
