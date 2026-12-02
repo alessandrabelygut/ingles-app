@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { lexicon } from '../../content/lexicon'
-import { lookup } from '../../core/words/lexicon'
+import { lookup, spellingSuggestions } from '../../core/words/lexicon'
 import { tenseSentences } from '../../core/words/tenses'
 import { sentencesWith } from '../../content/sentences'
 import { expressions, kindLabelPt } from '../../content/expressions'
@@ -114,7 +114,15 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
       </label>
       {term.trim() && !suggestion && !expr && !pt.trim() && (
         <div className="flex flex-col gap-1 rounded-2xl bg-indigo-50 p-3 text-sm text-indigo-950 dark:bg-indigo-950 dark:text-indigo-50">
-          <p><strong>“{term.trim()}”</strong> não está no dicionário do app. Escreva a tradução para liberar o botão Salvar.</p>
+          {!multi && spellingSuggestions(lexicon, term).length > 0 && (
+            <p className="flex flex-wrap items-center gap-2">
+              Você quis dizer:
+              {spellingSuggestions(lexicon, term).map((w) => (
+                <button key={w} type="button" onClick={() => setTerm(w)} className="min-h-10 rounded-xl bg-white px-3 font-extrabold ring-1 ring-indigo-300 dark:bg-slate-900 dark:ring-indigo-800">{w}</button>
+              ))}
+            </p>
+          )}
+          <p><strong>“{term.trim()}”</strong> não está no dicionário do app. Se a escrita estiver certa, escreva a tradução para liberar o botão Salvar.</p>
           <GoogleTranslateLink text={term.trim()} label="Ver a tradução no Google (online)" />
         </div>
       )}

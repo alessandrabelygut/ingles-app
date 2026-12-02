@@ -64,3 +64,13 @@ describe('verbForms', () => {
     expect(verbForms({ v: 'catch', pt: '', past: 'caught', pp: 'caught' })).toMatchObject({ past: 'caught', third: 'catches', irregular: true })
   })
 })
+
+describe('spelling suggestions', () => {
+  it('suggests the closest dictionary words for a misspelling', async () => {
+    const { lexicon } = await import('../../content/lexicon')
+    const { spellingSuggestions } = await import('./lexicon')
+    expect(spellingSuggestions(lexicon, 'wheather')[0]).toBe('weather')
+    expect(spellingSuggestions(lexicon, 'recieve')).toContain('receive')
+    expect(spellingSuggestions(lexicon, 'weather')).toEqual([])
+  })
+})
