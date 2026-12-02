@@ -7,6 +7,7 @@ import { tenseSentences } from '../../core/words/tenses'
 import { sentencesWith } from '../../content/sentences'
 import { expressions, kindLabelPt } from '../../content/expressions'
 import { translationOf } from '../../content/translate'
+import { GoogleTranslateLink } from '../../components/Translation'
 import { expressionForSelection, findExpressions, tokenize } from '../../core/words/expressions'
 import { db } from '../../db/schema'
 import { saveWord, wordId } from '../../db/words'
@@ -60,6 +61,7 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
   const [term, setTerm] = useState('')
   const [pt, setPt] = useState('')
   const [sentence, setSentence] = useState('')
+  const [error, setError] = useState('')
   const found = useMemo(() => (term.trim() && !term.trim().includes(' ') ? lookup(lexicon, term.trim()) : null), [term])
   const suggestion = found && found.form !== 'contraction' ? found : null
   const multi = term.trim().includes(' ')
@@ -68,29 +70,37 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
     const toks = tokenize(lexicon, term.trim())
     return expressionForSelection(findExpressions(lexicon, expressions, toks), 0, toks.length - 1)?.entry ?? null
   }, [term, multi])
+  const submit = async () => {
+    const t = term.trim()
+    if (!t) return
+    if (multi) {
+      const lemma = expr?.en ?? t.toLowerCase()
+      const s = sentence.trim() || expr?.examples[0].en || sentencesWith(t)[0]
+      await saveWord({ term: t.toLowerCase(), lemma, translationPt: pt.trim() || expr?.pt || '', sentence: s, sentencePt: s ? translationOf(s) : undefined, isVerb: expr?.kind === 'phrasal', kind: 'expression', expressionId: expr?.id, source: 'manual', origin: 'Dia a dia' })
+      onDone()
+      navigate(`/palavra/${encodeURIComponent(wordId(lemma))}`)
+      return
+    }
+    const lemma = suggestion?.lemma ?? t.toLowerCase()
+    // Without her own sentence, the review card still shows the word inside a real sentence.
+    const example = suggestion?.verb
+      ? tenseSentences(suggestion.verb).find((s) => s.tense === 'Simple Past')?.sentence
+      : sentencesWith(t)[0]
+    await saveWord({ term: t.toLowerCase(), lemma, translationPt: pt.trim() || suggestion?.pt || '', sentence: sentence.trim() || example, isVerb: Boolean(suggestion?.verb), source: 'manual', origin: 'Dia a dia' })
+    onDone()
+    navigate(`/palavra/${encodeURIComponent(wordId(lemma))}`)
+  }
   const input = 'min-h-12 rounded-2xl bg-slate-50 px-4 ring-1 ring-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 dark:bg-slate-950 dark:ring-slate-700'
   return (
     <form className="flex flex-col gap-3 rounded-3xl bg-white p-5 ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800"
       onSubmit={async (e) => {
         e.preventDefault()
-        const t = term.trim()
-        if (!t) return
-        if (multi) {
-          const lemma = expr?.en ?? t.toLowerCase()
-          const s = sentence.trim() || expr?.examples[0].en || sentencesWith(t)[0]
-          await saveWord({ term: t.toLowerCase(), lemma, translationPt: pt.trim() || expr?.pt || '', sentence: s, sentencePt: s ? translationOf(s) : undefined, isVerb: expr?.kind === 'phrasal', kind: 'expression', expressionId: expr?.id, source: 'manual', origin: 'Dia a dia' })
-          onDone()
-          navigate(`/palavra/${encodeURIComponent(wordId(lemma))}`)
-          return
+        try {
+          setError('')
+          await submit()
+        } catch (err) {
+          setError(err instanceof Error ? err.message : String(err))
         }
-        const lemma = suggestion?.lemma ?? t.toLowerCase()
-        // Without her own sentence, the review card still shows the word inside a real sentence.
-        const example = suggestion?.verb
-          ? tenseSentences(suggestion.verb).find((s) => s.tense === 'Simple Past')?.sentence
-          : sentencesWith(t)[0]
-        await saveWord({ term: t.toLowerCase(), lemma, translationPt: pt.trim() || suggestion?.pt || '', sentence: sentence.trim() || example, isVerb: Boolean(suggestion?.verb), source: 'manual', origin: 'Dia a dia' })
-        onDone()
-        navigate(`/palavra/${encodeURIComponent(wordId(lemma))}`)
       }}>
       <label className="flex flex-col gap-1">
         <span className="font-bold">Palavra ou expressão em inglês</span>
@@ -102,10 +112,17 @@ function AddWordForm({ onDone }: { onDone: () => void }) {
         <span className="font-bold">Tradução {suggestion || expr ? '(opcional)' : ''}</span>
         <input value={pt} onChange={(e) => setPt(e.target.value)} className={input} placeholder={suggestion?.pt ?? expr?.pt ?? 'em português'} />
       </label>
+      {term.trim() && !suggestion && !expr && !pt.trim() && (
+        <div className="flex flex-col gap-1 rounded-2xl bg-indigo-50 p-3 text-sm text-indigo-950 dark:bg-indigo-950 dark:text-indigo-50">
+          <p><strong>“{term.trim()}”</strong> não está no dicionário do app. Escreva a tradução para liberar o botão Salvar.</p>
+          <GoogleTranslateLink text={term.trim()} label="Ver a tradução no Google (online)" />
+        </div>
+      )}
       <label className="flex flex-col gap-1">
         <span className="font-bold">Frase onde você viu (opcional)</span>
         <input value={sentence} onChange={(e) => setSentence(e.target.value)} className={input} placeholder="ex.: We arrived late." />
       </label>
+      {error && <p role="alert" className="text-sm font-bold text-rose-800 dark:text-rose-300">Não consegui salvar neste aparelho: {error}</p>}
       <div className="grid grid-cols-2 gap-3">
         <button type="button" onClick={onDone} className="min-h-14 rounded-2xl bg-white font-extrabold ring-1 ring-slate-300 dark:bg-slate-900 dark:ring-slate-700">Cancelar</button>
         <button type="submit" disabled={!term.trim() || (!suggestion && !expr && !pt.trim())} className="min-h-14 rounded-2xl bg-indigo-700 font-extrabold text-white disabled:opacity-40 dark:bg-indigo-500 dark:text-slate-950">Salvar</button>
