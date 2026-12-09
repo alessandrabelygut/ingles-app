@@ -13,11 +13,12 @@ pdf.js and mammoth for reading documents · Vitest for unit tests · Playwright 
 - `npm test` — unit tests (Vitest)
 - `npm run build` — type check + production build
 - `npx eslint .` — lint
+- `npm run add-words -- palavras-novas.json` — add the learner's exported new words to `dictionary.json` / `verbs.json` (then review meanings and irregular forms)
 - `npm run preview` — serve the build (port 4173)
 
 ## Folder structure
 - `src/content/` — ALL study content as JSON (levels, units, missions, grammar guide, glossary, `dictionary.json` + `verbs.json` = offline EN→PT lexicon, `phrasebook.json` = "Como eu digo?" structures, `dialogues.json` = original series-style dialogues, `expressions.json` = bank of phrasal verbs / expressions / collocations, `translations.json` = hand-written PT translation of every course sentence, read through `translate.ts`). `dictionary.test.ts` checks every word of the course sentences, phrasebook, dialogues and expression examples is in the lexicon, and that every course sentence has a translation. New course sentences need an entry in `translations.json`. `types.ts` is the schema; `validate.ts` + `content.test.ts` check every file.
-- `src/core/` — pure logic, no React: `srs/sm2.ts` + `srs/queue.ts`, `progress/levelProgress.ts`, `exercises/` (answer check, lesson session), `missions/rules.ts`, `documents/` (extraction, frequent terms), `words/` (lemma lookup, verb tenses, gap exercises, multi-word expressions), `phrasebook/` (PT search), `series/` (.srt parsing, episode practice), `guide/search.ts`, `backup/`. Every module here has unit tests.
+- `src/core/` — pure logic, no React: `srs/sm2.ts` + `srs/queue.ts`, `progress/levelProgress.ts`, `exercises/` (answer check, lesson session), `missions/rules.ts`, `documents/` (extraction, frequent terms), `words/` (lemma lookup, verb tenses, gap exercises, multi-word expressions, `learnerWords.ts` = the learner's own word bank merged over the built-in lexicon via `useLexicon()`), `phrasebook/` (PT search), `series/` (.srt parsing, episode practice), `guide/search.ts`, `backup/`. Every module here has unit tests.
 - `src/db/` — Dexie schema and repositories.
 - `src/features/<screen>/` — screens (home, path, lesson, review, missions, documents, guide, backup, settings).
 - `src/components/` — shared UI. `src/i18n/pt-BR.ts` — interface strings.

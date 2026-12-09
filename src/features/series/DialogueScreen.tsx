@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import dialoguesJson from '../../content/dialogues.json'
-import { lexicon } from '../../content/lexicon'
+import { useLexicon } from '../words/useLexicon'
 import stopwordsJson from '../../content/stopwords-en.json'
 import type { Dialogue } from '../../content/types'
 import { episodePractice } from '../../core/series/practice'
@@ -20,7 +20,8 @@ export function DialogueScreen() {
   const [showPt, setShowPt] = useState(false)
   const [practice, setPractice] = useState(false)
   const saved = useLiveQuery(async () => new Set((await db.myWords.toArray()).flatMap((w) => [w.lemma, w.term])), [])
-  const exercises = useMemo(() => (d && saved ? episodePractice(d.lines.map((l) => l.text), lexicon, saved, stopwords, 6) : []), [d, saved])
+  const lexicon = useLexicon()
+  const exercises = useMemo(() => (d && saved ? episodePractice(d.lines.map((l) => l.text), lexicon, saved, stopwords, 6) : []), [d, saved, lexicon])
   if (!d) return <p className="pt-10 text-center">Diálogo não encontrado. <Link to="/series" className="underline">Voltar</Link></p>
   const speakers = [...new Set(d.lines.map((l) => l.speaker))]
 

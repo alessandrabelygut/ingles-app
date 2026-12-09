@@ -29,6 +29,8 @@ export interface Lexicon {
   verbs: Map<string, VerbEntry>
   /** Irregular past / participle form → verb base. */
   irregular: Map<string, { base: string; form: WordForm }>
+  /** Lemmas the learner added herself ("Minhas palavras"), on top of the built-in dictionary. */
+  learner?: Set<string>
 }
 
 export function buildLexicon(words: Record<string, string>, verbs: VerbEntry[]): Lexicon {
