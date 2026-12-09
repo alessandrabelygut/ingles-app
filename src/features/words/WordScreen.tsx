@@ -7,7 +7,7 @@ import { explainWord, verbNote } from '../../core/words/explain'
 import { lookup, verbForms, type VerbEntry } from '../../core/words/lexicon'
 import { gapExercises, tenseSentences, wordGapExercises } from '../../core/words/tenses'
 import { db, type MyWordRecord } from '../../db/schema'
-import { deleteWord } from '../../db/words'
+import { deleteWord, setWordTranslation } from '../../db/words'
 import { GapPractice } from '../../components/GapPractice'
 import { ListenAllButton, SpeakIcon } from '../../components/Listen'
 import { TappableText } from '../../components/TappableText'
@@ -43,7 +43,7 @@ function WordView({ word }: { word: MyWordRecord }) {
   const tenses = useMemo(() => (verb ? tenseSentences(verb, complement) : []), [verb, complement])
   const examples = useMemo(() => (verb ? [] : sentencesWith(word.isVerb ? word.lemma : word.term, word.sentence ? [word.sentence] : [])), [verb, word])
   const exercises = useMemo(() => (verb ? gapExercises(verb, tenses) : wordGapExercises(word.term, examples)), [verb, tenses, word.term, examples])
-  const intro = found && found.form !== 'contraction' ? explainWord(found) : [`“${word.term}” = ${word.translationPt || '(sem tradução)'}.`]
+  const intro = found && found.form !== 'contraction' ? explainWord(found) : word.translationPt.trim() ? [`“${word.term}” = ${word.translationPt}.`] : []
   const forms = verb ? verbForms(verb) : null
 
   return (
@@ -60,6 +60,7 @@ function WordView({ word }: { word: MyWordRecord }) {
           <SpeakIcon text={word.isVerb ? word.lemma : word.term} />
         </div>
         <p className="text-lg text-slate-300">{word.translationPt}</p>
+        <TranslationEditor word={word} />
         <div className="ticket-tear my-4" style={{ '--tear-color': 'var(--color-slate-600)' } as React.CSSProperties} aria-hidden />
         <div className="flex flex-col gap-1.5">{intro.map((l) => <p key={l}>{l}</p>)}</div>
       </section>
@@ -163,6 +164,45 @@ function ComplementField({ word, fallback }: { word: MyWordRecord; fallback: str
           className="min-h-12 rounded-2xl bg-white px-4 ring-1 ring-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 dark:bg-slate-900 dark:ring-slate-700" />
       </label>
       <button type="submit" className="mt-6 min-h-12 rounded-2xl bg-slate-900 px-4 font-extrabold text-slate-50 dark:bg-slate-100 dark:text-slate-900">Usar</button>
+    </form>
+  )
+}
+
+/** Write the translation of a word saved "para traduzir depois", or correct one. */
+function TranslationEditor({ word }: { word: MyWordRecord }) {
+  const missing = !word.translationPt.trim()
+  const [open, setOpen] = useState(missing)
+  const [pt, setPt] = useState(word.translationPt)
+  const [error, setError] = useState('')
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="mt-1 min-h-10 text-sm font-bold text-indigo-300 underline">
+        Corrigir a tradução
+      </button>
+    )
+  }
+  return (
+    <form className="mt-3 flex flex-col gap-2"
+      onSubmit={async (e) => {
+        e.preventDefault()
+        try {
+          setError('')
+          await setWordTranslation(word.id, pt)
+          setOpen(false)
+        } catch (err) {
+          setError(err instanceof Error ? err.message : String(err))
+        }
+      }}>
+      {missing && <p className="text-amber-200">Guardada sem tradução. Escreva o significado para ela virar card de revisão.</p>}
+      <input value={pt} onChange={(e) => setPt(e.target.value)} aria-label="Tradução em português" placeholder="tradução em português"
+        className="min-h-12 rounded-2xl bg-slate-50 px-4 text-slate-900 ring-1 ring-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-400" />
+      <div className="grid grid-cols-2 gap-2">
+        {!missing ? (
+          <button type="button" onClick={() => { setPt(word.translationPt); setOpen(false) }} className="min-h-12 rounded-2xl font-extrabold ring-1 ring-slate-500">Cancelar</button>
+        ) : <span />}
+        <button type="submit" disabled={!pt.trim()} className="min-h-12 rounded-2xl bg-indigo-500 font-extrabold text-slate-950 disabled:opacity-40">Salvar tradução</button>
+      </div>
+      {error && <p role="alert" className="text-sm font-bold text-rose-300">Não consegui salvar neste aparelho: {error}</p>}
     </form>
   )
 }

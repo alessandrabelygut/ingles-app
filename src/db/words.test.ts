@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { AppDB } from './schema'
-import { deleteWord, phrasesExportText, saveLineTranslation, saveWord } from './words'
+import { deleteWord, importLearnerWords, phrasesExportText, saveLineTranslation, saveWord, setWordTranslation } from './words'
 import { importEpisode } from './series'
 
 const word = { term: 'arrived', lemma: 'arrive', translationPt: 'chegar', sentence: 'We arrived late.', isVerb: true, source: 'tap' as const }
@@ -18,6 +18,31 @@ describe('my words', () => {
     expect(await db.myWords.count()).toBe(1)
     await deleteWord('w-arrive', db)
     expect(await db.cards.count()).toBe(0)
+    await db.delete()
+  })
+  it('keeps a word saved without translation, and makes its card once the translation is written', async () => {
+    const db = new AppDB('t-' + Math.random())
+    await saveWord({ term: 'gauge', lemma: 'gauge', translationPt: '', sentence: 'Check the gauge.', isVerb: false, source: 'tap' }, 1000, db)
+    expect(await db.myWords.get('w-gauge')).toMatchObject({ translationPt: '' })
+    expect(await db.cards.count()).toBe(0)
+    await setWordTranslation('w-gauge', ' medidor ', db)
+    expect(await db.cards.get('w-gauge')).toMatchObject({ back: 'medidor', sentence: 'Check the gauge.' })
+    expect(await db.myWords.get('w-gauge')).toMatchObject({ translationPt: 'medidor', createdAt: 1000 })
+    await db.delete()
+  })
+  it('imports a word list without touching words already saved', async () => {
+    const db = new AppDB('t-' + Math.random())
+    await saveWord({ term: 'gauge', lemma: 'gauge', translationPt: 'manômetro', isVerb: false, source: 'tap' }, 1000, db)
+    await saveWord({ term: 'probe', lemma: 'probe', translationPt: '', isVerb: false, source: 'tap' }, 1000, db)
+    const added = await importLearnerWords([
+      { term: 'gauge', lemma: 'gauge', translationPt: 'medidor', isVerb: false },
+      { term: 'probe', lemma: 'probe', translationPt: 'sonda', isVerb: false },
+      { term: 'calibrated', lemma: 'calibrate', translationPt: 'calibrar', isVerb: true },
+    ], 2000, db)
+    expect(added).toBe(1)
+    expect((await db.myWords.get('w-gauge'))?.translationPt).toBe('manômetro')
+    expect((await db.myWords.get('w-probe'))?.translationPt).toBe('sonda')
+    expect(await db.cards.get('w-calibrate')).toMatchObject({ front: 'calibrate', back: 'calibrar' })
     await db.delete()
   })
   it('exports phrases as text', () => {

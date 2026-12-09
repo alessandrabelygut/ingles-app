@@ -2,7 +2,6 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { expressions, kindLabelPt } from '../../content/expressions'
-import { lexicon } from '../../content/lexicon'
 import { translationOf } from '../../content/translate'
 import { explainWord } from '../../core/words/explain'
 import {
@@ -11,6 +10,7 @@ import {
 } from '../../core/words/expressions'
 import { db } from '../../db/schema'
 import { saveWord, wordId, type NewWord } from '../../db/words'
+import { useLexicon } from './useLexicon'
 import { SpeakIcon } from '../../components/Listen'
 import { GoogleTranslateLink, TranslationToggle } from '../../components/Translation'
 
@@ -22,8 +22,9 @@ const input = 'min-h-12 rounded-2xl bg-white px-4 ring-1 ring-slate-300 focus:ou
  * selection to a passage ("carried out by"). Words and passages can be saved to "Minhas palavras".
  */
 export function WordSheet({ sentence, index, origin, sentencePt, onClose }: { sentence: string; index: number; origin?: string; sentencePt?: string; onClose: () => void }) {
-  const tokens = useMemo(() => tokenize(lexicon, sentence), [sentence])
-  const matches = useMemo(() => findExpressions(lexicon, expressions, tokens), [tokens])
+  const lexicon = useLexicon()
+  const tokens = useMemo(() => tokenize(lexicon, sentence), [lexicon, sentence])
+  const matches = useMemo(() => findExpressions(lexicon, expressions, tokens), [lexicon, tokens])
   const [[start, end], setRange] = useState<[number, number]>([index, index])
   const single = start === end
   const shown = single ? tokens[start].norm : passageText(tokens, start, end)
@@ -76,7 +77,7 @@ export function WordSheet({ sentence, index, origin, sentencePt, onClose }: { se
         </div>
 
         {single ? (
-          <WordPanel key={start} token={tokens[start]} part={expressionsAt(matches, start)} onPick={(m) => setRange([m.start, m.end])} base={base} onClose={onClose} />
+          <WordPanel key={start} token={tokens[start]} mine={Boolean(tokens[start].found && lexicon.learner?.has(tokens[start].found!.lemma))} part={expressionsAt(matches, start)} onPick={(m) => setRange([m.start, m.end])} base={base} onClose={onClose} />
         ) : (
           <PassagePanel key={`${start}-${end}`} tokens={tokens} start={start} end={end} match={expressionForSelection(matches, start, end)} base={base} onClose={onClose} />
         )}
@@ -92,11 +93,12 @@ export function WordSheet({ sentence, index, origin, sentencePt, onClose }: { se
 
 type Base = Pick<NewWord, 'sentence' | 'sentencePt' | 'origin' | 'source'>
 
-function WordPanel({ token, part, onPick, base, onClose }: { token: Token; part: ExpressionMatch[]; onPick: (m: ExpressionMatch) => void; base: Base; onClose: () => void }) {
+function WordPanel({ token, mine, part, onPick, base, onClose }: { token: Token; mine: boolean; part: ExpressionMatch[]; onPick: (m: ExpressionMatch) => void; base: Base; onClose: () => void }) {
   const found = token.found
   const lemma = found && found.form !== 'contraction' ? found.lemma : token.norm
   const [manualPt, setManualPt] = useState('')
-  const save = () => saveWord({ ...base, term: token.norm, lemma, translationPt: found?.pt ?? manualPt.trim(), isVerb: Boolean(found?.verb) })
+  const [isVerb, setIsVerb] = useState(false)
+  const save = () => saveWord({ ...base, term: token.norm, lemma, translationPt: found?.pt ?? manualPt.trim(), isVerb: found ? Boolean(found.verb) : isVerb })
   return (
     <>
       {part.map((m) => (
@@ -107,15 +109,23 @@ function WordPanel({ token, part, onPick, base, onClose }: { token: Token; part:
         </button>
       ))}
       {found ? (
-        <div className={panel}>{explainWord(found).map((line) => <p key={line}>{line}</p>)}</div>
+        <div className={panel}>
+          {mine && <p className="text-xs font-bold uppercase tracking-widest text-emerald-800 dark:text-emerald-300">📒 Do seu banco de palavras</p>}
+          {explainWord(found).map((line) => <p key={line}>{line}</p>)}
+        </div>
       ) : (
-        <label className="flex flex-col gap-2">
-          <span>Essa palavra não está no dicionário do app. Escreva o significado para poder salvar:</span>
-          <input value={manualPt} onChange={(e) => setManualPt(e.target.value)} placeholder="tradução em português" aria-label="Tradução da palavra" className={input} />
+        <div className="flex flex-col gap-2">
+          <p><strong>“{token.norm}”</strong> não está no dicionário do app. Guarde a palavra: ela entra no seu banco de palavras e o app passa a reconhecê-la em todas as frases.</p>
+          <input value={manualPt} onChange={(e) => setManualPt(e.target.value)} placeholder="tradução (opcional)" aria-label="Tradução da palavra" className={input} />
+          <label className="flex min-h-11 items-center gap-3">
+            <input type="checkbox" checked={isVerb} onChange={(e) => setIsVerb(e.target.checked)} className="size-5 accent-indigo-700" />
+            <span>É um verbo</span>
+          </label>
           <GoogleTranslateLink text={token.norm} />
-        </label>
+        </div>
       )}
-      <SaveArea id={wordId(lemma)} onSave={save} disabled={!found && !manualPt.trim()} onClose={onClose} />
+      <SaveArea id={wordId(lemma)} onSave={save} disabled={false} onClose={onClose}
+        label={found ? undefined : manualPt.trim() ? '📒 Guardar palavra nova' : '📒 Guardar para traduzir depois'} />
     </>
   )
 }
@@ -161,7 +171,8 @@ function PassagePanel({ tokens, start, end, match, base, onClose }: { tokens: To
   )
 }
 
-function SaveArea({ id, onSave, disabled, onClose, label = '⭐ Salvar em Minhas palavras' }: { id: string; onSave: () => Promise<unknown>; disabled: boolean; onClose: () => void; label?: string }) {
+function SaveArea({ id, onSave, disabled, onClose, label }: { id: string; onSave: () => Promise<unknown>; disabled: boolean; onClose: () => void; label?: string }) {
+  label ??= '⭐ Salvar em Minhas palavras'
   const saved = useLiveQuery(() => db.myWords.get(id), [id])
   const [justSaved, setJustSaved] = useState(false)
   const [error, setError] = useState('')
@@ -177,7 +188,11 @@ function SaveArea({ id, onSave, disabled, onClose, label = '⭐ Salvar em Minhas
   return (
     <>
       {saved && !justSaved && <p className="text-sm text-slate-600 dark:text-slate-400">Já está em Minhas palavras.</p>}
-      {justSaved && <p className="font-bold text-emerald-700 dark:text-emerald-400" role="status">Salvo! Vai aparecer na sua revisão.</p>}
+      {justSaved && (
+        <p className="font-bold text-emerald-700 dark:text-emerald-400" role="status">
+          {saved && !saved.translationPt.trim() ? 'Guardada! Abra o card para escrever a tradução quando descobrir.' : 'Salvo! Vai aparecer na sua revisão.'}
+        </p>
+      )}
       {saved ? (
         <Link to={`/palavra/${encodeURIComponent(id)}`} onClick={onClose}
           className="flex min-h-14 items-center justify-center rounded-2xl bg-indigo-700 text-lg font-extrabold text-white dark:bg-indigo-500 dark:text-slate-950">

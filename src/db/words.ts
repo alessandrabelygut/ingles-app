@@ -1,4 +1,5 @@
 import { newCardState } from '../core/srs/sm2'
+import type { LearnerWord } from '../core/words/learnerWords'
 import { db, type AppDB, type MyWordRecord } from './schema'
 
 export const MY_WORDS_DECK = 'my-words'
@@ -17,6 +18,7 @@ export type NewWord = Omit<MyWordRecord, 'id' | 'createdAt'>
 /**
  * Saves a word to "Minhas palavras" and creates its review card (due today).
  * Saving the same dictionary form again updates the entry and keeps the card's progress.
+ * A word saved without a translation ("traduzir depois") gets its card once the translation is written.
  */
 export async function saveWord(word: NewWord, now = Date.now(), database: AppDB = db): Promise<MyWordRecord> {
   const id = wordId(word.lemma)
@@ -24,6 +26,7 @@ export async function saveWord(word: NewWord, now = Date.now(), database: AppDB 
     const prev = await database.myWords.get(id)
     const record: MyWordRecord = { ...prev, ...word, sentence: word.sentence ?? prev?.sentence, id, createdAt: prev?.createdAt ?? now }
     await database.myWords.put(record)
+    if (!record.translationPt.trim()) return record
     const card = await database.cards.get(id)
     const sentence = record.sentence ?? record.lemma
     await database.cards.put({
@@ -37,6 +40,31 @@ export async function saveWord(word: NewWord, now = Date.now(), database: AppDB 
     })
     return record
   })
+}
+
+/** Writes (or corrects) the translation of a saved word; creates its review card if it had none. */
+export async function setWordTranslation(id: string, translationPt: string, database: AppDB = db) {
+  const prev = await database.myWords.get(id)
+  if (!prev) return
+  await saveWord({ ...prev, translationPt: translationPt.trim() }, prev.createdAt, database)
+}
+
+/**
+ * Adds words from a "palavras novas" file (another device, or a list sent back).
+ * Words already saved keep their entry; only a missing translation is filled in. Returns how many were added.
+ */
+export async function importLearnerWords(words: LearnerWord[], now = Date.now(), database: AppDB = db): Promise<number> {
+  let added = 0
+  for (const w of words) {
+    const prev = await database.myWords.get(wordId(w.lemma))
+    if (prev && (prev.translationPt.trim() || !w.translationPt.trim())) continue
+    if (prev) await setWordTranslation(prev.id, w.translationPt, database)
+    else {
+      await saveWord({ term: w.term, lemma: w.lemma, translationPt: w.translationPt, sentence: w.sentence, isVerb: w.isVerb, source: 'manual', origin: 'Lista importada' }, now, database)
+      added++
+    }
+  }
+  return added
 }
 
 export async function deleteWord(id: string, database: AppDB = db) {

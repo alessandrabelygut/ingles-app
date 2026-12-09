@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { lexicon } from '../../content/lexicon'
+import { useLexicon } from '../words/useLexicon'
 import stopwordsJson from '../../content/stopwords-en.json'
 import { episodePractice } from '../../core/series/practice'
 import { db, type EpisodeRecord } from '../../db/schema'
@@ -31,12 +31,13 @@ function EpisodeView({ ep }: { ep: EpisodeRecord }) {
   const [page, setPage] = useState(() => Math.floor(Math.min(ep.position, ep.lines.length - 1) / PAGE))
   const [practice, setPractice] = useState(false)
   const saved = useLiveQuery(async () => new Set((await db.myWords.toArray()).flatMap((w) => [w.lemma, w.term])), [])
+  const lexicon = useLexicon()
   const pages = Math.ceil(ep.lines.length / PAGE)
   const lines = ep.lines.slice(page * PAGE, (page + 1) * PAGE)
   const origin = `${ep.series} T${ep.season}E${String(ep.episode).padStart(2, '0')}`
   const exercises = useMemo(
     () => (practice && saved ? episodePractice(ep.lines.slice(0, Math.max(PAGE, ep.position + 1)).map((l) => l.text), lexicon, saved, stopwords, 8) : []),
-    [practice, saved, ep],
+    [practice, saved, ep, lexicon],
   )
 
   const goTo = (p: number) => {
